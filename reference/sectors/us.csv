@@ -212,8 +212,10 @@ BLDR,Industrials,Building Products & Equipment,2026-11-24,ok
 BLLN,Healthcare,Diagnostics & Research,2026-11-24,ok
 BLMN,Consumer Cyclical,Restaurants,2026-11-24,ok
 BLSH,Technology,Software - Infrastructure,2026-11-24,ok
+BLSM,,,2026-11-30,none
 BLTE,Healthcare,Biotechnology,2026-11-24,ok
 BLZE,Technology,Software - Infrastructure,2026-11-24,ok
+BMA,,,2026-11-30,none
 BMI,Technology,Scientific & Technical Instruments,2026-11-24,ok
 BMNR,Financial Services,Capital Markets,2026-11-24,ok
 BNAI,Technology,Software - Infrastructure,2026-11-24,ok
@@ -283,6 +285,7 @@ CGEM,Healthcare,Biotechnology,2026-11-24,ok
 CGNT,Technology,Software - Infrastructure,2026-11-24,ok
 CGNX,Technology,Scientific & Technical Instruments,2026-11-24,ok
 CGON,Healthcare,Biotechnology,2026-11-24,ok
+CHA,,,2026-11-30,none
 CHOW,Technology,Software - Infrastructure,2026-11-24,ok
 CHPT,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 CHTR,Communication Services,Telecom Services,2026-11-24,ok
@@ -486,6 +489,7 @@ FICO,Technology,Software - Application,2026-11-24,ok
 FIG,Technology,Software - Application,2026-11-24,ok
 FIGR,Financial Services,Capital Markets,2026-11-24,ok
 FIGS,Consumer Cyclical,Apparel Manufacturing,2026-11-24,ok
+FINV,,,2026-11-30,none
 FIP,Industrials,Conglomerates,2026-11-24,ok
 FIRY,Communication Services,Electronic Gaming & Multimedia,2026-11-24,ok
 FIVN,Technology,Software - Infrastructure,2026-11-24,ok
@@ -587,6 +591,7 @@ GTM,Technology,Software - Application,2026-11-24,ok
 GTN,Communication Services,Broadcasting,2026-11-24,ok
 HAWK,Industrials,Aerospace & Defense,2026-11-24,ok
 HBM,Basic Materials,Copper,2026-11-24,ok
+HCAI,,,2026-11-30,none
 HELP,Healthcare,Biotechnology,2026-11-24,ok
 HIHO,Industrials,Metal Fabrication,2026-11-24,ok
 HIMS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
@@ -651,6 +656,7 @@ INFQ,Technology,Software - Infrastructure,2026-11-24,ok
 INGM,,,2026-11-25,none
 INHD,Basic Materials,Steel,2026-11-24,ok
 INIO,Industrials,Specialty Industrial Machinery,2026-11-24,ok
+INLF,,,2026-11-30,none
 INNV,Healthcare,Medical Care Facilities,2026-11-24,ok
 INO,Healthcare,Biotechnology,2026-11-24,ok
 INOD,Technology,Information Technology Services,2026-11-24,ok
@@ -713,6 +719,7 @@ KPLT,Technology,Software - Infrastructure,2026-11-24,ok
 KREF,Real Estate,REIT - Mortgage,2026-11-24,ok
 KRMN,Industrials,Aerospace & Defense,2026-11-24,ok
 KRNT,Industrials,Specialty Industrial Machinery,2026-11-24,ok
+KROS,,,2026-11-30,none
 KRRO,Healthcare,Biotechnology,2026-11-24,ok
 KRSA,Healthcare,Biotechnology,2026-11-24,ok
 KRT,Consumer Cyclical,Packaging & Containers,2026-11-24,ok
@@ -744,6 +751,7 @@ LFTO,Communication Services,Advertising Agencies,2026-11-24,ok
 LFUS,Technology,Electronic Components,2026-11-24,ok
 LGIH,Consumer Cyclical,Residential Construction,2026-11-24,ok
 LGN,Industrials,Engineering & Construction,2026-11-24,ok
+LICN,,,2026-11-30,none
 LIF,Technology,Software - Application,2026-11-24,ok
 LIFE,Financial Services,Insurance Brokers,2026-11-24,ok
 LILA,Communication Services,Telecom Services,2026-11-24,ok
@@ -819,6 +827,7 @@ MLTX,Healthcare,Biotechnology,2026-11-24,ok
 MLYS,Healthcare,Biotechnology,2026-11-24,ok
 MMED,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
 MMYT,Consumer Cyclical,Travel Services,2026-11-24,ok
+MNDR,,,2026-11-30,none
 MNDY,Technology,Software - Application,2026-11-24,ok
 MNKD,Healthcare,Biotechnology,2026-11-24,ok
 MNPR,Healthcare,Biotechnology,2026-11-24,ok
@@ -872,6 +881,7 @@ NEXN,Communication Services,Advertising Agencies,2026-11-24,ok
 NEXR,Consumer Cyclical,Internet Retail,2026-11-24,ok
 NEXT,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 NG,Basic Materials,Gold,2026-11-24,ok
+NGL,,,2026-11-30,none
 NGNE,Healthcare,Biotechnology,2026-11-24,ok
 NGS,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 NHP,Real Estate,REIT - Healthcare Facilities,2026-11-24,ok
@@ -1170,6 +1180,7 @@ SHOP,Technology,Software - Application,2026-11-24,ok
 SI,,,2026-11-24,none
 SIBN,Healthcare,Medical Devices,2026-11-24,ok
 SIDU,,,2026-11-27,none
+SIG,,,2026-11-30,none
 SILC,Technology,Communication Equipment,2026-11-24,ok
 SIMO,Technology,Semiconductors,2026-11-24,ok
 SIND,Basic Materials,Other Precious Metals & Mining,2026-11-24,ok
@@ -1181,8 +1192,10 @@ SKYA,Technology,Software - Infrastructure,2026-11-24,ok
 SKYD,Communication Services,Entertainment,2026-11-24,ok
 SLDB,Healthcare,Biotechnology,2026-11-24,ok
 SLDP,Consumer Cyclical,Auto Parts,2026-11-24,ok
+SLGL,,,2026-11-30,none
 SLS,Healthcare,Biotechnology,2026-11-24,ok
 SMCI,Technology,Computer Hardware,2026-11-24,ok
+SMHI,,,2026-11-30,none
 SMMT,Healthcare,Biotechnology,2026-11-24,ok
 SMPL,Consumer Defensive,Packaged Foods,2026-11-24,ok
 SMR,Industrials,Specialty Industrial Machinery,2026-11-24,ok
@@ -1318,6 +1331,7 @@ TWLO,Technology,Software - Infrastructure,2026-11-24,ok
 TWST,Healthcare,Biotechnology,2026-11-24,ok
 TXG,Healthcare,Medical Devices,2026-11-24,ok
 TXN,,,2026-11-25,none
+TXR,,,2026-11-30,none
 TYRA,Healthcare,Biotechnology,2026-11-24,ok
 U,Technology,Software - Application,2026-11-24,ok
 UA,Consumer Cyclical,Apparel Manufacturing,2026-11-24,ok
@@ -1398,6 +1412,7 @@ WFF,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 WGO,Consumer Cyclical,Recreational Vehicles,2026-11-24,ok
 WGS,Healthcare,Diagnostics & Research,2026-11-24,ok
 WHD,,,2026-11-25,none
+WHLR,,,2026-11-30,none
 WHR,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
 WING,Consumer Cyclical,Restaurants,2026-11-24,ok
 WIX,Technology,Software - Infrastructure,2026-11-24,ok
