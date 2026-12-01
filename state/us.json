@@ -1,35 +1,16 @@
 {
-  "active_count": 5755,
-  "as_of": "2026-11-30",
+  "active_count": 5745,
+  "as_of": "2026-12-01",
   "breakouts": [
-    "FENC"
+    "IRWD",
+    "CARL"
   ],
   "market": "us",
-  "updated_at": "2026-11-30T22:06:07+00:00",
+  "updated_at": "2026-12-01T22:07:43+00:00",
   "watchlist": {
     "ADMA": {
       "first_seen": "2026-11-20",
       "trigger": 14.315
-    },
-    "APPN": {
-      "first_seen": "2026-11-13",
-      "trigger": 57.26
-    },
-    "ARDT": {
-      "first_seen": "2026-11-25",
-      "trigger": 18.38
-    },
-    "ASUR": {
-      "first_seen": "2026-11-30",
-      "trigger": 11.23
-    },
-    "ATEN": {
-      "first_seen": "2026-11-24",
-      "trigger": 33.97
-    },
-    "AXGN": {
-      "first_seen": "2026-11-16",
-      "trigger": 61.2
     },
     "BOBS": {
       "first_seen": "2026-11-25",
@@ -37,11 +18,7 @@
     },
     "BRBR": {
       "first_seen": "2026-11-27",
-      "trigger": 16.185
-    },
-    "CARL": {
-      "first_seen": "2026-11-27",
-      "trigger": 19.87
+      "trigger": 16.47
     },
     "CBLL": {
       "first_seen": "2026-11-27",
@@ -51,9 +28,9 @@
       "first_seen": "2026-11-25",
       "trigger": 93.95
     },
-    "CRCT": {
-      "first_seen": "2026-11-27",
-      "trigger": 9.19
+    "CHTR": {
+      "first_seen": "2026-12-01",
+      "trigger": 156.56
     },
     "CRTO": {
       "first_seen": "2026-11-25",
@@ -61,11 +38,11 @@
     },
     "EVC": {
       "first_seen": "2026-11-27",
-      "trigger": 9.72
+      "trigger": 9.675
     },
     "EVMN": {
       "first_seen": "2026-11-25",
-      "trigger": 8.535
+      "trigger": 8.78
     },
     "FLGT": {
       "first_seen": "2026-11-27",
@@ -73,23 +50,15 @@
     },
     "FUN": {
       "first_seen": "2026-11-17",
-      "trigger": 12.31
+      "trigger": 12.39
     },
-    "GDYN": {
-      "first_seen": "2026-11-30",
-      "trigger": 14.56
-    },
-    "HAWK": {
-      "first_seen": "2026-11-23",
-      "trigger": 19.28
+    "IBEX": {
+      "first_seen": "2026-12-01",
+      "trigger": 59.43
     },
     "IRLA": {
       "first_seen": "2026-11-27",
       "trigger": 45.185
-    },
-    "IRWD": {
-      "first_seen": "2026-11-27",
-      "trigger": 5.4
     },
     "LMRI": {
       "first_seen": "2026-11-20",
@@ -105,23 +74,23 @@
     },
     "LXEO": {
       "first_seen": "2026-11-27",
-      "trigger": 4.3
-    },
-    "LYEL": {
-      "first_seen": "2026-11-27",
-      "trigger": 16.59
-    },
-    "NUAI": {
-      "first_seen": "2026-11-25",
-      "trigger": 4.98
+      "trigger": 4.16
     },
     "OBIO": {
       "first_seen": "2026-11-24",
       "trigger": 7.825
     },
+    "OTLY": {
+      "first_seen": "2026-12-01",
+      "trigger": 16.23
+    },
+    "PAR": {
+      "first_seen": "2026-12-01",
+      "trigger": 24.8
+    },
     "PLX": {
       "first_seen": "2026-11-27",
-      "trigger": 3.33
+      "trigger": 3.37
     },
     "PRCT": {
       "first_seen": "2026-11-24",
@@ -129,7 +98,11 @@
     },
     "PXLW": {
       "first_seen": "2026-11-23",
-      "trigger": 7.09
+      "trigger": 7.115
+    },
+    "RBLX": {
+      "first_seen": "2026-12-01",
+      "trigger": 59.06
     },
     "REF": {
       "first_seen": "2026-11-27",
@@ -157,7 +130,7 @@
     },
     "TMDX": {
       "first_seen": "2026-11-30",
-      "trigger": 98.78
+      "trigger": 99.0
     },
     "TREE": {
       "first_seen": "2026-11-25",
@@ -167,25 +140,25 @@
       "first_seen": "2026-11-25",
       "trigger": 38.97
     },
+    "TTD": {
+      "first_seen": "2026-12-01",
+      "trigger": 15.87
+    },
     "TTEC": {
       "first_seen": "2026-11-30",
-      "trigger": 3.8
+      "trigger": 3.89
     },
     "U": {
       "first_seen": "2026-11-30",
-      "trigger": 53.785
-    },
-    "UPBD": {
-      "first_seen": "2026-11-25",
-      "trigger": 28.86
+      "trigger": 53.73
     },
     "VIA": {
       "first_seen": "2026-11-27",
       "trigger": 48.36
     },
-    "WWW": {
-      "first_seen": "2026-11-23",
-      "trigger": 26.25
+    "VYX": {
+      "first_seen": "2026-12-01",
+      "trigger": 11.18
     }
   },
   "wide_breakouts": []
