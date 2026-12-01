@@ -1,16 +1,12 @@
 {
-  "active_count": 2430,
-  "as_of": "2026-11-30",
+  "active_count": 2425,
+  "as_of": "2026-12-01",
   "breakouts": [
-    "SANSERA.NS"
+    "JYOTICNC.NS"
   ],
   "market": "india",
-  "updated_at": "2026-11-30T12:32:48+00:00",
+  "updated_at": "2026-12-01T12:32:54+00:00",
   "watchlist": {
-    "AARTIDRUGS.NS": {
-      "first_seen": "2026-11-13",
-      "trigger": 527.5
-    },
     "AARTIPHARM.NS": {
       "first_seen": "2026-11-19",
       "trigger": 1047.25
@@ -31,49 +27,41 @@
       "first_seen": "2026-11-30",
       "trigger": 1112.0
     },
+    "AMANTA.NS": {
+      "first_seen": "2026-12-01",
+      "trigger": 245.7
+    },
+    "ANGELONE.NS": {
+      "first_seen": "2026-12-01",
+      "trigger": 396.95
+    },
     "ANUP.NS": {
       "first_seen": "2026-11-19",
       "trigger": 1834.0
-    },
-    "APLLTD.NS": {
-      "first_seen": "2026-11-17",
-      "trigger": 1075.0
     },
     "ARIS.NS": {
       "first_seen": "2026-11-30",
       "trigger": 202.0
     },
+    "AVTNPL.NS": {
+      "first_seen": "2026-12-01",
+      "trigger": 108.45
+    },
     "BOROLTD.NS": {
       "first_seen": "2026-11-17",
       "trigger": 346.95
     },
-    "BPLPHARMA.NS": {
-      "first_seen": "2026-11-27",
-      "trigger": 2492.8
-    },
-    "CEMPRO.NS": {
-      "first_seen": "2026-11-25",
-      "trigger": 1457.2
-    },
     "CHEMPLASTS.NS": {
       "first_seen": "2026-11-13",
-      "trigger": 262.69
+      "trigger": 264.0
     },
     "COMSYN.NS": {
       "first_seen": "2026-11-26",
       "trigger": 289.97
     },
-    "ENGINERSIN.NS": {
-      "first_seen": "2026-11-13",
-      "trigger": 323.65
-    },
-    "FILATEX.NS": {
-      "first_seen": "2026-11-23",
-      "trigger": 119.78
-    },
-    "GRWRHITECH.NS": {
-      "first_seen": "2026-11-30",
-      "trigger": 8079.5
+    "FIEMIND.NS": {
+      "first_seen": "2026-12-01",
+      "trigger": 2247.3
     },
     "GYFTR.NS": {
       "first_seen": "2026-11-18",
@@ -91,10 +79,6 @@
       "first_seen": "2026-11-18",
       "trigger": 179.57
     },
-    "JYOTICNC.NS": {
-      "first_seen": "2026-11-16",
-      "trigger": 1110.2
-    },
     "KALYANKJIL.NS": {
       "first_seen": "2026-11-30",
       "trigger": 729.35
@@ -111,17 +95,21 @@
       "first_seen": "2026-11-19",
       "trigger": 773.4
     },
-    "KOPRAN.NS": {
-      "first_seen": "2026-11-23",
-      "trigger": 294.0
-    },
     "KPL.NS": {
       "first_seen": "2026-11-23",
       "trigger": 4299.0
     },
+    "KRISHANA.NS": {
+      "first_seen": "2026-12-01",
+      "trigger": 256.61
+    },
     "KSHINTL.NS": {
       "first_seen": "2026-11-26",
       "trigger": 1091.8
+    },
+    "LUMAXTECH.NS": {
+      "first_seen": "2026-12-01",
+      "trigger": 2537.8
     },
     "MARATHON.NS": {
       "first_seen": "2026-11-23",
@@ -129,23 +117,15 @@
     },
     "MARSONS.NS": {
       "first_seen": "2026-11-23",
-      "trigger": 172.78
+      "trigger": 172.48
     },
     "MAXESTATES.NS": {
       "first_seen": "2026-11-26",
       "trigger": 622.2
     },
-    "MBEL.NS": {
-      "first_seen": "2026-11-13",
-      "trigger": 300.5
-    },
     "MOLBIO.NS": {
       "first_seen": "2026-11-25",
       "trigger": 1580.0
-    },
-    "MOTILALOFS.NS": {
-      "first_seen": "2026-11-20",
-      "trigger": 1277.8
     },
     "NEOGEN.NS": {
       "first_seen": "2026-11-25",
@@ -161,23 +141,15 @@
     },
     "SAILIFE.NS": {
       "first_seen": "2026-11-19",
-      "trigger": 1948.7
+      "trigger": 1874.4
     },
     "SAMBHV.NS": {
       "first_seen": "2026-11-30",
       "trigger": 181.98
     },
-    "SAREGAMA.NS": {
-      "first_seen": "2026-11-13",
-      "trigger": 693.4
-    },
     "SHADOWFAX.NS": {
       "first_seen": "2026-11-26",
-      "trigger": 315.25
-    },
-    "SHARDAMOTR.NS": {
-      "first_seen": "2026-11-30",
-      "trigger": 1058.95
+      "trigger": 318.9
     },
     "SIMPLEXINF.NS": {
       "first_seen": "2026-11-30",
@@ -191,9 +163,9 @@
       "first_seen": "2026-11-30",
       "trigger": 1334.0
     },
-    "SUNTV.NS": {
-      "first_seen": "2026-11-20",
-      "trigger": 713.85
+    "SUNSHINE.NS": {
+      "first_seen": "2026-12-01",
+      "trigger": 555.55
     },
     "SYMBIOTEC.NS": {
       "first_seen": "2026-11-13",
@@ -213,12 +185,6 @@
     }
   },
   "wide_breakouts": [
-    "KITEX.NS",
-    "PDSL.NS",
-    "MOMSBELIEF.NS",
-    "ICIL.NS",
-    "IGIL.NS",
-    "EIMCOELECO.NS",
-    "CUPID.NS"
+    "SHARDAMOTR.NS"
   ]
 }
