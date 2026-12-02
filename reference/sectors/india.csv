@@ -50,6 +50,7 @@ APOLLO.NS,Industrials,Aerospace & Defense,2026-11-24,ok
 APOLLOPIPE.NS,Industrials,Building Products & Equipment,2026-11-24,ok
 APTUS.NS,Financial Services,Mortgage Finance,2026-11-24,ok
 ARCIL.NS,Financial Services,Asset Management,2026-11-24,ok
+ARFIN.NS,Basic Materials,Aluminum,2026-12-02,ok
 ARIS.NS,Industrials,Engineering & Construction,2026-11-24,ok
 ARMANFIN.NS,Financial Services,Credit Services,2026-11-24,ok
 ARMEE.NS,Technology,Information Technology Services,2026-11-24,ok
@@ -94,6 +95,7 @@ BLACKBUCK.NS,Technology,Software - Application,2026-11-24,ok
 BLEL.NS,Basic Materials,Steel,2026-11-24,ok
 BLS.NS,Industrials,Specialty Business Services,2026-11-24,ok
 BLSE.NS,Industrials,Specialty Business Services,2026-11-24,ok
+BLSPOLY.NS,Industrials,Electrical Equipment & Parts,2026-12-02,ok
 BLUEJET.NS,Healthcare,Biotechnology,2026-11-24,ok
 BLUESTARCO.NS,,,2026-11-24,none
 BLUESTONE.NS,Consumer Cyclical,Luxury Goods,2026-11-24,ok
@@ -140,6 +142,7 @@ CYIENTDLM.NS,Industrials,Aerospace & Defense,2026-11-24,ok
 DALMIASUG.NS,Consumer Defensive,Confectioners,2026-11-24,ok
 DAMCAPITAL.NS,,,2026-11-24,none
 DATAPATTNS.NS,Industrials,Aerospace & Defense,2026-11-24,ok
+DBOL.NS,Consumer Defensive,Farm Products,2026-12-02,ok
 DCAL.NS,,,2026-11-24,none
 DCBBANK.NS,,,2026-11-24,none
 DCXINDIA.NS,Industrials,Aerospace & Defense,2026-11-24,ok
@@ -156,6 +159,7 @@ DHOOTTRANS.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
 DIACABS.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 DIVGIITTS.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
 DODLA.NS,Consumer Defensive,Food Distribution,2026-11-24,ok
+DOMS.NS,Industrials,Business Equipment & Supplies,2026-12-02,ok
 DREDGECORP.NS,Industrials,Engineering & Construction,2026-11-24,ok
 DSSL.NS,,,2026-11-24,none
 DYCL.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
@@ -484,6 +488,7 @@ QUICKHEAL.NS,Technology,Software - Application,2026-11-24,ok
 RACLGEAR.NS,Consumer Cyclical,Auto Parts,2026-12-01,ok
 RAILTEL.NS,Communication Services,Telecom Services,2026-11-24,ok
 RAIN.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
+RAMCOCEM.NS,Basic Materials,Building Materials,2026-12-02,ok
 RAMKY.NS,Industrials,Engineering & Construction,2026-11-24,ok
 RAMRAT.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 RANEHOLDIN.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
@@ -545,6 +550,7 @@ SEIL.NS,,,2026-11-24,none
 SEJALLTD.NS,Industrials,Building Products & Equipment,2026-11-24,ok
 SENORES.NS,Healthcare,Drug Manufacturers - General,2026-11-24,ok
 SETL.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
+SFCTECH.NS,Industrials,Pollution & Treatment Controls,2026-12-02,ok
 SFL.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
 SGFIN.NS,Financial Services,Capital Markets,2026-11-24,ok
 SGMART.NS,Industrials,Industrial Distribution,2026-11-24,ok
@@ -640,6 +646,7 @@ TGVSL.NS,Basic Materials,Chemicals,2026-11-24,ok
 THANGAMAYL.NS,Consumer Cyclical,Luxury Goods,2026-11-24,ok
 THELEELA.NS,Consumer Cyclical,Lodging,2026-11-24,ok
 THOMASCOOK.NS,Consumer Cyclical,Travel Services,2026-11-24,ok
+THOMASCOTT.NS,Consumer Cyclical,Textile Manufacturing,2026-12-02,ok
 THYROCARE.NS,Healthcare,Diagnostics & Research,2026-11-24,ok
 TI.NS,Consumer Defensive,Beverages - Wineries & Distilleries,2026-11-24,ok
 TIIL.NS,Industrials,Tools & Accessories,2026-11-24,ok

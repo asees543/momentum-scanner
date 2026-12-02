@@ -1,12 +1,14 @@
 {
-  "active_count": 2425,
-  "as_of": "2026-12-01",
-  "breakouts": [
-    "JYOTICNC.NS"
-  ],
+  "active_count": 2424,
+  "as_of": "2026-12-02",
+  "breakouts": [],
   "market": "india",
-  "updated_at": "2026-12-01T12:32:54+00:00",
+  "updated_at": "2026-12-02T11:19:13+00:00",
   "watchlist": {
+    "AARTIDRUGS.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 518.0
+    },
     "AARTIPHARM.NS": {
       "first_seen": "2026-11-19",
       "trigger": 1047.25
@@ -17,7 +19,7 @@
     },
     "AGIIL.NS": {
       "first_seen": "2026-11-18",
-      "trigger": 326.18
+      "trigger": 330.0
     },
     "AJMERA.NS": {
       "first_seen": "2026-11-27",
@@ -39,9 +41,13 @@
       "first_seen": "2026-11-19",
       "trigger": 1834.0
     },
+    "APLLTD.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 1060.0
+    },
     "ARIS.NS": {
       "first_seen": "2026-11-30",
-      "trigger": 202.0
+      "trigger": 209.68
     },
     "AVTNPL.NS": {
       "first_seen": "2026-12-01",
@@ -53,15 +59,15 @@
     },
     "CHEMPLASTS.NS": {
       "first_seen": "2026-11-13",
-      "trigger": 264.0
+      "trigger": 274.5
     },
     "COMSYN.NS": {
       "first_seen": "2026-11-26",
       "trigger": 289.97
     },
-    "FIEMIND.NS": {
-      "first_seen": "2026-12-01",
-      "trigger": 2247.3
+    "DEEPAKFERT.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 1542.0
     },
     "GYFTR.NS": {
       "first_seen": "2026-11-18",
@@ -78,6 +84,14 @@
     "IXIGO.NS": {
       "first_seen": "2026-11-18",
       "trigger": 179.57
+    },
+    "JLHL.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 357.6
+    },
+    "JYOTICNC.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 1148.9
     },
     "KALYANKJIL.NS": {
       "first_seen": "2026-11-30",
@@ -103,25 +117,21 @@
       "first_seen": "2026-12-01",
       "trigger": 256.61
     },
-    "KSHINTL.NS": {
-      "first_seen": "2026-11-26",
-      "trigger": 1091.8
-    },
     "LUMAXTECH.NS": {
       "first_seen": "2026-12-01",
       "trigger": 2537.8
     },
-    "MARATHON.NS": {
-      "first_seen": "2026-11-23",
-      "trigger": 454.3
-    },
     "MARSONS.NS": {
       "first_seen": "2026-11-23",
-      "trigger": 172.48
+      "trigger": 171.0
     },
-    "MAXESTATES.NS": {
-      "first_seen": "2026-11-26",
-      "trigger": 622.2
+    "MILKYMIST.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 372.0
+    },
+    "MMFL.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 677.75
     },
     "MOLBIO.NS": {
       "first_seen": "2026-11-25",
@@ -129,19 +139,15 @@
     },
     "NEOGEN.NS": {
       "first_seen": "2026-11-25",
-      "trigger": 2970.0
-    },
-    "PARAGMILK.NS": {
-      "first_seen": "2026-11-18",
-      "trigger": 351.0
+      "trigger": 3009.8999
     },
     "RPEL.NS": {
       "first_seen": "2026-11-20",
-      "trigger": 2050.8999
+      "trigger": 2034.0
     },
     "SAILIFE.NS": {
       "first_seen": "2026-11-19",
-      "trigger": 1874.4
+      "trigger": 1883.9
     },
     "SAMBHV.NS": {
       "first_seen": "2026-11-30",
@@ -149,31 +155,23 @@
     },
     "SHADOWFAX.NS": {
       "first_seen": "2026-11-26",
-      "trigger": 318.9
+      "trigger": 320.0
     },
     "SIMPLEXINF.NS": {
       "first_seen": "2026-11-30",
       "trigger": 306.0
     },
-    "STYLEBAAZA.NS": {
-      "first_seen": "2026-11-26",
-      "trigger": 545.0
-    },
-    "SUDEEPPHRM.NS": {
-      "first_seen": "2026-11-30",
-      "trigger": 1334.0
-    },
     "SUNSHINE.NS": {
       "first_seen": "2026-12-01",
       "trigger": 555.55
     },
-    "SYMBIOTEC.NS": {
-      "first_seen": "2026-11-13",
-      "trigger": 1664.9
+    "THOMASCOOK.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 155.0
     },
-    "VRLLOG.NS": {
-      "first_seen": "2026-11-13",
-      "trigger": 350.3
+    "TIMEX.NS": {
+      "first_seen": "2026-12-02",
+      "trigger": 796.2
     },
     "WELSPUNLIV.NS": {
       "first_seen": "2026-11-25",
@@ -184,7 +182,5 @@
       "trigger": 1308.7
     }
   },
-  "wide_breakouts": [
-    "SHARDAMOTR.NS"
-  ]
+  "wide_breakouts": []
 }
