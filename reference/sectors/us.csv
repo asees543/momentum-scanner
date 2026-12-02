@@ -246,9 +246,11 @@ BULL,Technology,Software - Application,2026-11-24,ok
 BUR,Financial Services,Asset Management,2026-11-24,ok
 BUUU,Industrials,Specialty Business Services,2026-11-24,ok
 BV,Industrials,Specialty Business Services,2026-11-24,ok
+BVN,,,2026-12-02,none
 BVS,Healthcare,Medical Devices,2026-11-24,ok
 BW,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 BXC,Industrials,Industrial Distribution,2026-11-24,ok
+BYAH,,,2026-12-02,none
 BYND,Consumer Defensive,Packaged Foods,2026-11-24,ok
 BZ,,,2026-11-27,none
 CABA,Healthcare,Biotechnology,2026-11-24,ok
@@ -275,6 +277,7 @@ CCSI,Technology,Software - Infrastructure,2026-11-24,ok
 CDE,Basic Materials,Gold,2026-11-24,ok
 CDNA,Healthcare,Diagnostics & Research,2026-11-24,ok
 CDNL,Industrials,Engineering & Construction,2026-11-24,ok
+CDRE,,,2026-12-02,none
 CDW,,,2026-11-24,none
 CDZI,Industrials,Pollution & Treatment Controls,2026-11-24,ok
 CELC,Healthcare,Biotechnology,2026-11-24,ok
@@ -365,6 +368,7 @@ CTNM,Healthcare,Biotechnology,2026-11-24,ok
 CTOS,Industrials,Rental & Leasing Services,2026-11-24,ok
 CTRI,Utilities,Utilities - Regulated Gas,2026-11-24,ok
 CTRN,Consumer Cyclical,Apparel Retail,2026-11-24,ok
+CTVA,,,2026-12-02,none
 CTY,Healthcare,Biotechnology,2026-11-24,ok
 CUE,Healthcare,Biotechnology,2026-11-24,ok
 CVEO,Consumer Cyclical,Lodging,2026-11-24,ok
@@ -408,6 +412,7 @@ DJT,Communication Services,Internet Content & Information,2026-11-24,ok
 DK,Energy,Oil & Gas Refining & Marketing,2026-11-24,ok
 DKI,Communication Services,Electronic Gaming & Multimedia,2026-11-24,ok
 DKNG,Consumer Cyclical,Gambling,2026-11-24,ok
+DLX,,,2026-12-02,none
 DMRA,Healthcare,Biotechnology,2026-11-24,ok
 DNA,Healthcare,Biotechnology,2026-11-24,ok
 DNLI,,,2026-11-25,none
@@ -484,6 +489,7 @@ EXPE,Consumer Cyclical,Travel Services,2026-11-24,ok
 EXTR,Technology,Communication Equipment,2026-11-24,ok
 EXYN,Technology,Software - Infrastructure,2026-11-24,ok
 EYE,Consumer Cyclical,Specialty Retail,2026-11-24,ok
+EZGO,,,2026-12-02,none
 FCEL,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 FCUV,Technology,Scientific & Technical Instruments,2026-11-24,ok
 FDMT,Healthcare,Biotechnology,2026-11-24,ok
@@ -582,6 +588,7 @@ GPCR,Healthcare,Biotechnology,2026-11-24,ok
 GPGI,Industrials,Metal Fabrication,2026-11-24,ok
 GPI,Consumer Cyclical,Auto & Truck Dealerships,2026-11-24,ok
 GPN,Industrials,Specialty Business Services,2026-11-24,ok
+GPRE,,,2026-12-02,none
 GPRK,,,2026-11-27,none
 GRAL,Healthcare,Diagnostics & Research,2026-11-24,ok
 GRDN,,,2026-12-01,none
@@ -803,6 +810,7 @@ LYFT,,,2026-11-24,none
 LYNX,Industrials,Aerospace & Defense,2026-11-24,ok
 LYTS,Industrials,Business Equipment & Supplies,2026-11-24,ok
 LZ,Industrials,Specialty Business Services,2026-11-24,ok
+M,,,2026-12-02,none
 MAGN,,,2026-11-24,none
 MAIR,Industrials,Building Products & Equipment,2026-11-24,ok
 MAMA,Consumer Defensive,Packaged Foods,2026-11-24,ok
@@ -822,6 +830,7 @@ MCHP,Technology,Semiconductors,2026-11-24,ok
 MDA,Industrials,Aerospace & Defense,2026-11-24,ok
 MDB,Technology,Software - Infrastructure,2026-11-24,ok
 MDGL,Healthcare,Biotechnology,2026-11-24,ok
+MDWD,,,2026-12-02,none
 MDXG,Healthcare,Biotechnology,2026-11-24,ok
 MEC,Industrials,Metal Fabrication,2026-11-24,ok
 MEDS,Healthcare,Medical Distribution,2026-11-24,ok
@@ -829,6 +838,7 @@ MEI,Technology,Electronic Components,2026-11-24,ok
 METC,Basic Materials,Coking Coal,2026-11-24,ok
 MF,Communication Services,Advertising Agencies,2026-11-24,ok
 MFP,Industrials,Specialty Industrial Machinery,2026-11-24,ok
+MGN,,,2026-12-02,none
 MGNI,,,2026-11-24,none
 MGTX,Healthcare,Biotechnology,2026-11-24,ok
 MH,Consumer Defensive,Education & Training Services,2026-11-24,ok
@@ -877,6 +887,7 @@ MXL,Technology,Semiconductors,2026-11-24,ok
 MYGN,Healthcare,Diagnostics & Research,2026-11-24,ok
 MYRG,Industrials,Engineering & Construction,2026-11-24,ok
 NAMS,Healthcare,Biotechnology,2026-11-24,ok
+NATR,,,2026-12-02,none
 NAUT,Healthcare,Biotechnology,2026-11-24,ok
 NAVI,Financial Services,Credit Services,2026-11-24,ok
 NAVN,Technology,Software - Application,2026-11-24,ok
@@ -900,10 +911,12 @@ NHP,Real Estate,REIT - Healthcare Facilities,2026-11-24,ok
 NIO,,,2026-12-01,none
 NIQ,,,2026-11-25,none
 NKTR,,,2026-11-25,none
+NLST,,,2026-12-02,none
 NMAX,Communication Services,Broadcasting,2026-11-24,ok
 NN,Technology,Software - Infrastructure,2026-11-24,ok
 NNBR,Industrials,Conglomerates,2026-11-24,ok
 NNE,Industrials,Specialty Industrial Machinery,2026-11-24,ok
+NOAH,,,2026-12-02,none
 NOVT,Technology,Scientific & Technical Instruments,2026-11-24,ok
 NOW,,,2026-11-24,none
 NPCE,Healthcare,Medical Devices,2026-11-24,ok
@@ -1241,6 +1254,7 @@ SRRK,Healthcare,Biotechnology,2026-11-24,ok
 SRTA,Healthcare,Medical Care Facilities,2026-11-24,ok
 SRZN,Healthcare,Biotechnology,2026-11-24,ok
 SSMR,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
+SSP,,,2026-12-02,none
 SSRM,,,2026-11-25,none
 SSTK,Communication Services,Internet Content & Information,2026-11-24,ok
 SSYS,Technology,Computer Hardware,2026-11-24,ok
@@ -1286,6 +1300,7 @@ TBN,Energy,Oil & Gas E&P,2026-11-24,ok
 TCMD,,,2026-11-24,none
 TCRT,Healthcare,Biotechnology,2026-11-24,ok
 TDAY,Communication Services,Publishing,2026-11-24,ok
+TDIC,,,2026-12-02,none
 TDOC,Healthcare,Health Information Services,2026-11-24,ok
 TDS,Communication Services,Telecom Services,2026-11-24,ok
 TDUP,Consumer Cyclical,Internet Retail,2026-11-24,ok
@@ -1342,6 +1357,7 @@ TTMI,Technology,Electronic Components,2026-11-24,ok
 TTWO,Communication Services,Electronic Gaming & Multimedia,2026-11-24,ok
 TVTX,Healthcare,Biotechnology,2026-11-24,ok
 TWFG,Financial Services,Insurance Brokers,2026-11-24,ok
+TWG,,,2026-12-02,none
 TWI,Industrials,Farm & Heavy Construction Machinery,2026-11-24,ok
 TWLO,Technology,Software - Infrastructure,2026-11-24,ok
 TWST,Healthcare,Biotechnology,2026-11-24,ok
@@ -1435,6 +1451,7 @@ WING,Consumer Cyclical,Restaurants,2026-11-24,ok
 WIX,Technology,Software - Infrastructure,2026-11-24,ok
 WLDN,Industrials,Engineering & Construction,2026-11-24,ok
 WLFC,Industrials,Rental & Leasing Services,2026-11-24,ok
+WLTH,,,2026-12-02,none
 WNC,Industrials,Farm & Heavy Construction Machinery,2026-11-24,ok
 WOLF,Technology,Semiconductors,2026-11-24,ok
 WOOF,Consumer Cyclical,Specialty Retail,2026-11-24,ok
