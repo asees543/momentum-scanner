@@ -268,6 +268,7 @@ HUHTAMAKI.NS,Consumer Cyclical,Packaging & Containers,2026-11-24,ok
 ICIL.NS,Consumer Cyclical,Textile Manufacturing,2026-11-24,ok
 IDEAFORGE.NS,Industrials,Aerospace & Defense,2026-11-24,ok
 IGIL.NS,Basic Materials,Other Precious Metals & Mining,2026-11-24,ok
+IGLSPIRITS.NS,Consumer Defensive,Beverages - Wineries & Distilleries,2026-12-03,ok
 IIFL.NS,Financial Services,Credit Services,2026-11-24,ok
 IKIO.NS,Technology,Electronic Components,2026-11-24,ok
 INDIACEM.NS,Basic Materials,Building Materials,2026-11-24,ok
@@ -324,6 +325,7 @@ KARURVYSYA.NS,Financial Services,Banks - Regional,2026-11-24,ok
 KAYNES.NS,,,2026-11-24,none
 KDDL.NS,Consumer Cyclical,Luxury Goods,2026-11-24,ok
 KEC.NS,Industrials,Engineering & Construction,2026-11-24,ok
+KECL.NS,Industrials,Specialty Industrial Machinery,2026-12-03,ok
 KENNAMET.NS,Industrials,Tools & Accessories,2026-11-24,ok
 KERNEX.NS,Technology,Software - Application,2026-11-24,ok
 KIRIINDUS.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
@@ -391,11 +393,13 @@ MBAPL.NS,,,2026-11-24,none
 MBEL.NS,Industrials,Engineering & Construction,2026-11-24,ok
 MCX.NS,,,2026-11-26,none
 MEDIASSIST.NS,Healthcare,Healthcare Plans,2026-11-24,ok
+MEESHO.NS,Consumer Cyclical,Internet Retail,2026-12-03,ok
 MENONBE.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
 MIDHANI.NS,Basic Materials,Steel,2026-11-24,ok
 MIIL.NS,Real Estate,Real Estate - Development,2026-11-27,ok
 MILKYMIST.NS,,,2026-11-24,none
 MINDACORP.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
+MKJEWELS.NS,Consumer Cyclical,Luxury Goods,2026-12-03,ok
 MMFL.NS,Industrials,Metal Fabrication,2026-11-24,ok
 MOBIKWIK.NS,Technology,Software - Infrastructure,2026-11-24,ok
 MOLBIO.NS,Healthcare,Medical Devices,2026-11-24,ok
@@ -489,6 +493,7 @@ RACLGEAR.NS,Consumer Cyclical,Auto Parts,2026-12-01,ok
 RAILTEL.NS,Communication Services,Telecom Services,2026-11-24,ok
 RAIN.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 RAMCOCEM.NS,Basic Materials,Building Materials,2026-12-02,ok
+RAMCOSYS.NS,Technology,Software - Application,2026-12-03,ok
 RAMKY.NS,Industrials,Engineering & Construction,2026-11-24,ok
 RAMRAT.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 RANEHOLDIN.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
@@ -585,6 +590,7 @@ SMT.NS,,,2026-11-24,none
 SOBHA.NS,Real Estate,Real Estate - Development,2026-11-24,ok
 SOLARA.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 SOLARWORLD.NS,Technology,Solar,2026-11-27,ok
+SOLEX.NS,Technology,Solar,2026-12-03,ok
 SOMANYCERA.NS,Industrials,Building Products & Equipment,2026-11-24,ok
 SONA.NS,,,2026-11-24,none
 SONATSOFTW.NS,Technology,Information Technology Services,2026-11-24,ok
@@ -697,6 +703,7 @@ VMART.NS,Consumer Cyclical,Department Stores,2026-11-24,ok
 VOLTAS.NS,,,2026-11-26,none
 VRLLOG.NS,Industrials,Trucking,2026-11-24,ok
 VSSL.NS,Basic Materials,Steel,2026-11-24,ok
+WAAREERTL.NS,Industrials,Engineering & Construction,2026-12-03,ok
 WABAG.NS,Industrials,Engineering & Construction,2026-11-24,ok
 WALCHANNAG.NS,Industrials,Engineering & Construction,2026-11-24,ok
 WANBURY.NS,,,2026-11-24,none
