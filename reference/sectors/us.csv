@@ -274,6 +274,7 @@ CCB,Financial Services,Banks - Regional,2026-11-24,ok
 CCCC,Healthcare,Biotechnology,2026-11-24,ok
 CCOI,Communication Services,Telecom Services,2026-11-24,ok
 CCSI,Technology,Software - Infrastructure,2026-11-24,ok
+CCTG,,,2026-12-03,none
 CDE,Basic Materials,Gold,2026-11-24,ok
 CDNA,Healthcare,Diagnostics & Research,2026-11-24,ok
 CDNL,Industrials,Engineering & Construction,2026-11-24,ok
@@ -497,6 +498,7 @@ FEIM,Technology,Communication Equipment,2026-11-24,ok
 FENC,Healthcare,Biotechnology,2026-11-24,ok
 FET,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 FF,Basic Materials,Specialty Chemicals,2026-11-24,ok
+FGL,,,2026-12-03,none
 FICO,Technology,Software - Application,2026-11-24,ok
 FIG,Technology,Software - Application,2026-11-24,ok
 FIGR,Financial Services,Capital Markets,2026-11-24,ok
@@ -565,6 +567,7 @@ GH,Healthcare,Diagnostics & Research,2026-11-24,ok
 GHM,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 GHRS,Healthcare,Biotechnology,2026-11-24,ok
 GILT,Technology,Communication Equipment,2026-11-24,ok
+GIXI,,,2026-12-03,none
 GKOS,Healthcare,Medical Devices,2026-11-24,ok
 GLAS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 GLBE,,,2026-11-25,none
@@ -688,6 +691,7 @@ IONS,Healthcare,Biotechnology,2026-11-24,ok
 IOVA,Healthcare,Biotechnology,2026-11-24,ok
 IPGP,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 IPX,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
+IQMX,,,2026-12-03,none
 IRD,Healthcare,Biotechnology,2026-11-24,ok
 IREN,Financial Services,Capital Markets,2026-11-24,ok
 IRLA,Healthcare,Biotechnology,2026-11-24,ok
@@ -886,6 +890,7 @@ MWH,Utilities,Utilities - Renewable,2026-11-24,ok
 MXL,Technology,Semiconductors,2026-11-24,ok
 MYGN,Healthcare,Diagnostics & Research,2026-11-24,ok
 MYRG,Industrials,Engineering & Construction,2026-11-24,ok
+NABL,,,2026-12-03,none
 NAMS,Healthcare,Biotechnology,2026-11-24,ok
 NATR,,,2026-12-02,none
 NAUT,Healthcare,Biotechnology,2026-11-24,ok
@@ -997,6 +1002,7 @@ OSS,Technology,Computer Hardware,2026-11-24,ok
 OTLY,Consumer Defensive,Packaged Foods,2026-11-24,ok
 OUST,Technology,Electronic Components,2026-11-24,ok
 OVID,Healthcare,Biotechnology,2026-11-24,ok
+OXLC,,,2026-12-03,none
 OXM,Consumer Cyclical,Apparel Manufacturing,2026-11-24,ok
 P,Technology,Computer Hardware,2026-11-24,ok
 PACB,Healthcare,Medical Devices,2026-11-24,ok
@@ -1024,6 +1030,7 @@ PESI,Industrials,Waste Management,2026-11-24,ok
 PGEN,Healthcare,Biotechnology,2026-11-24,ok
 PGY,Technology,Software - Infrastructure,2026-11-24,ok
 PHAT,Healthcare,Biotechnology,2026-11-24,ok
+PHR,,,2026-12-03,none
 PI,Technology,Semiconductors,2026-11-24,ok
 PICS,Technology,Software - Infrastructure,2026-11-24,ok
 PINS,,,2026-11-24,none
@@ -1098,6 +1105,7 @@ QUAD,Industrials,Specialty Business Services,2026-11-24,ok
 QUBT,Technology,Computer Hardware,2026-11-24,ok
 QUIT,Healthcare,Biotechnology,2026-11-24,ok
 QURE,Healthcare,Biotechnology,2026-11-24,ok
+QXL,,,2026-12-03,none
 QXO,Industrials,Industrial Distribution,2026-11-24,ok
 RAL,Technology,Electronic Components,2026-11-24,ok
 RAPP,Healthcare,Biotechnology,2026-11-24,ok
@@ -1403,6 +1411,7 @@ VEON,Communication Services,Telecom Services,2026-11-24,ok
 VERA,Healthcare,Biotechnology,2026-11-24,ok
 VFF,Consumer Defensive,Farm Products,2026-11-24,ok
 VG,Energy,Oil & Gas Midstream,2026-11-24,ok
+VGAS,,,2026-12-03,none
 VIA,Technology,Software - Application,2026-11-24,ok
 VIAV,Technology,Communication Equipment,2026-11-24,ok
 VICR,Technology,Electronic Components,2026-11-24,ok

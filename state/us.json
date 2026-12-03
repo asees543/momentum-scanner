@@ -1,41 +1,51 @@
 {
-  "active_count": 5756,
-  "as_of": "2026-12-02",
-  "breakouts": [],
+  "active_count": 5764,
+  "as_of": "2026-12-03",
+  "breakouts": [
+    "DMRA"
+  ],
   "market": "us",
-  "updated_at": "2026-12-02T22:07:55+00:00",
+  "updated_at": "2026-12-03T21:44:49+00:00",
   "watchlist": {
     "ADMA": {
       "first_seen": "2026-11-20",
       "trigger": 14.315
     },
-    "APP": {
-      "first_seen": "2026-12-02",
-      "trigger": 438.21
-    },
-    "ARQT": {
-      "first_seen": "2026-12-02",
-      "trigger": 30.89
+    "AMLX": {
+      "first_seen": "2026-12-03",
+      "trigger": 33.63
     },
     "ATEN": {
       "first_seen": "2026-12-02",
-      "trigger": 34.4618
+      "trigger": 34.46
+    },
+    "AVEX": {
+      "first_seen": "2026-12-03",
+      "trigger": 17.12
     },
     "AZTA": {
       "first_seen": "2026-12-02",
       "trigger": 51.46
     },
-    "BOBS": {
-      "first_seen": "2026-11-25",
-      "trigger": 21.46
+    "BGS": {
+      "first_seen": "2026-12-03",
+      "trigger": 4.18
     },
     "BRBR": {
       "first_seen": "2026-11-27",
-      "trigger": 16.47
+      "trigger": 16.95
     },
-    "CBLL": {
-      "first_seen": "2026-11-27",
-      "trigger": 30.128
+    "BRVE": {
+      "first_seen": "2026-12-03",
+      "trigger": 27.629
+    },
+    "CAR": {
+      "first_seen": "2026-12-03",
+      "trigger": 149.53
+    },
+    "CBRS": {
+      "first_seen": "2026-12-03",
+      "trigger": 131.3
     },
     "CGON": {
       "first_seen": "2026-11-25",
@@ -49,6 +59,14 @@
       "first_seen": "2026-12-02",
       "trigger": 18.52
     },
+    "COHR": {
+      "first_seen": "2026-12-03",
+      "trigger": 276.75
+    },
+    "COTY": {
+      "first_seen": "2026-12-03",
+      "trigger": 4.5699
+    },
     "CRCT": {
       "first_seen": "2026-12-02",
       "trigger": 9.455
@@ -57,13 +75,25 @@
       "first_seen": "2026-11-25",
       "trigger": 21.14
     },
-    "DMRA": {
-      "first_seen": "2026-12-02",
-      "trigger": 27.595
+    "DCTH": {
+      "first_seen": "2026-12-03",
+      "trigger": 20.77
+    },
+    "DPC": {
+      "first_seen": "2026-12-03",
+      "trigger": 37.875
     },
     "ENGN": {
       "first_seen": "2026-12-02",
       "trigger": 2.21
+    },
+    "ERAS": {
+      "first_seen": "2026-12-03",
+      "trigger": 18.9
+    },
+    "ETRA": {
+      "first_seen": "2026-12-03",
+      "trigger": 10.89
     },
     "EVC": {
       "first_seen": "2026-11-27",
@@ -71,15 +101,23 @@
     },
     "EVMN": {
       "first_seen": "2026-11-25",
-      "trigger": 8.89
+      "trigger": 9.0
     },
     "EWTX": {
       "first_seen": "2026-12-02",
-      "trigger": 49.9075
+      "trigger": 49.915
+    },
+    "FENC": {
+      "first_seen": "2026-12-03",
+      "trigger": 15.405
     },
     "FIRY": {
       "first_seen": "2026-12-02",
       "trigger": 17.54
+    },
+    "FOSL": {
+      "first_seen": "2026-12-03",
+      "trigger": 9.97
     },
     "FUN": {
       "first_seen": "2026-11-17",
@@ -89,37 +127,57 @@
       "first_seen": "2026-12-02",
       "trigger": 52.18
     },
+    "GPGI": {
+      "first_seen": "2026-12-03",
+      "trigger": 16.37
+    },
+    "GRDN": {
+      "first_seen": "2026-12-03",
+      "trigger": 53.84
+    },
+    "ICMB": {
+      "first_seen": "2026-12-03",
+      "trigger": 1.04
+    },
+    "IRLA": {
+      "first_seen": "2026-12-03",
+      "trigger": 50.55
+    },
+    "KOD": {
+      "first_seen": "2026-12-03",
+      "trigger": 121.65
+    },
     "KSS": {
       "first_seen": "2026-12-02",
       "trigger": 28.78
     },
-    "KVYO": {
-      "first_seen": "2026-12-02",
-      "trigger": 25.235
-    },
     "LMRI": {
       "first_seen": "2026-11-20",
-      "trigger": 15.7
+      "trigger": 15.22
     },
-    "LVWR": {
-      "first_seen": "2026-12-02",
-      "trigger": 2.32
+    "LRMR": {
+      "first_seen": "2026-12-03",
+      "trigger": 3.7
     },
     "LXEO": {
       "first_seen": "2026-11-27",
-      "trigger": 4.35
+      "trigger": 4.41
     },
     "MAZE": {
       "first_seen": "2026-12-02",
       "trigger": 38.0
     },
-    "NAMS": {
-      "first_seen": "2026-12-02",
-      "trigger": 25.76
+    "NUAI": {
+      "first_seen": "2026-12-03",
+      "trigger": 5.605
     },
-    "OBIO": {
-      "first_seen": "2026-11-24",
-      "trigger": 7.825
+    "OABI": {
+      "first_seen": "2026-12-03",
+      "trigger": 5.47
+    },
+    "OPTX": {
+      "first_seen": "2026-12-03",
+      "trigger": 9.59
     },
     "OTLY": {
       "first_seen": "2026-12-01",
@@ -139,15 +197,11 @@
     },
     "PXLW": {
       "first_seen": "2026-11-23",
-      "trigger": 7.19
+      "trigger": 7.2
     },
     "RBLX": {
       "first_seen": "2026-12-01",
       "trigger": 59.06
-    },
-    "REF": {
-      "first_seen": "2026-11-27",
-      "trigger": 21.63
     },
     "RYTM": {
       "first_seen": "2026-11-25",
@@ -165,6 +219,14 @@
       "first_seen": "2026-11-25",
       "trigger": 56.04
     },
+    "TANH": {
+      "first_seen": "2026-12-03",
+      "trigger": 46.82
+    },
+    "TGTX": {
+      "first_seen": "2026-12-03",
+      "trigger": 71.65
+    },
     "TMDX": {
       "first_seen": "2026-11-30",
       "trigger": 99.0
@@ -179,23 +241,27 @@
     },
     "TTEC": {
       "first_seen": "2026-11-30",
-      "trigger": 3.9
+      "trigger": 4.43
     },
     "TTWO": {
       "first_seen": "2026-12-02",
-      "trigger": 244.535
+      "trigger": 244.54
     },
-    "UIS": {
-      "first_seen": "2026-12-02",
-      "trigger": 2.93
+    "UNCY": {
+      "first_seen": "2026-12-03",
+      "trigger": 4.396
     },
     "VIA": {
       "first_seen": "2026-11-27",
       "trigger": 48.36
     },
-    "VYX": {
-      "first_seen": "2026-12-01",
-      "trigger": 11.18
+    "VRDN": {
+      "first_seen": "2026-12-03",
+      "trigger": 40.0
+    },
+    "VTSI": {
+      "first_seen": "2026-12-03",
+      "trigger": 4.63
     }
   },
   "wide_breakouts": []
