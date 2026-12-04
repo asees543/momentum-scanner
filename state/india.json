@@ -1,9 +1,11 @@
 {
-  "active_count": 2425,
-  "as_of": "2026-12-03",
-  "breakouts": [],
+  "active_count": 2421,
+  "as_of": "2026-12-04",
+  "breakouts": [
+    "PARAGMILK.NS"
+  ],
   "market": "india",
-  "updated_at": "2026-12-03T12:32:53+00:00",
+  "updated_at": "2026-12-04T12:32:45+00:00",
   "watchlist": {
     "AARTIDRUGS.NS": {
       "first_seen": "2026-12-02",
@@ -29,21 +31,13 @@
       "first_seen": "2026-11-19",
       "trigger": 1820.8
     },
-    "APLLTD.NS": {
-      "first_seen": "2026-12-02",
-      "trigger": 1057.6
-    },
     "ARIS.NS": {
       "first_seen": "2026-11-30",
       "trigger": 210.0
     },
     "AVTNPL.NS": {
       "first_seen": "2026-12-01",
-      "trigger": 108.45
-    },
-    "BOROLTD.NS": {
-      "first_seen": "2026-11-17",
-      "trigger": 346.95
+      "trigger": 109.25
     },
     "CHEMPLASTS.NS": {
       "first_seen": "2026-11-13",
@@ -53,10 +47,6 @@
       "first_seen": "2026-11-26",
       "trigger": 289.97
     },
-    "CUPID.NS": {
-      "first_seen": "2026-12-03",
-      "trigger": 439.0
-    },
     "DEEPAKFERT.NS": {
       "first_seen": "2026-12-02",
       "trigger": 1542.0
@@ -65,13 +55,25 @@
       "first_seen": "2026-12-03",
       "trigger": 2931.8
     },
+    "FILATEX.NS": {
+      "first_seen": "2026-12-04",
+      "trigger": 123.03
+    },
+    "GMMPFAUDLR.NS": {
+      "first_seen": "2026-12-04",
+      "trigger": 1530.5
+    },
+    "GREAVESCOT.NS": {
+      "first_seen": "2026-12-04",
+      "trigger": 366.2
+    },
     "HINDOILEXP.NS": {
       "first_seen": "2026-11-25",
       "trigger": 235.0
     },
     "ICIL.NS": {
       "first_seen": "2026-12-03",
-      "trigger": 680.0
+      "trigger": 685.0
     },
     "INDOMIM.NS": {
       "first_seen": "2026-12-03",
@@ -80,10 +82,6 @@
     "IREDA.NS": {
       "first_seen": "2026-11-27",
       "trigger": 133.6
-    },
-    "IXIGO.NS": {
-      "first_seen": "2026-11-18",
-      "trigger": 179.57
     },
     "JLHL.NS": {
       "first_seen": "2026-12-02",
@@ -103,7 +101,7 @@
     },
     "KMEW.NS": {
       "first_seen": "2026-11-19",
-      "trigger": 754.8
+      "trigger": 748.9
     },
     "KOPRAN.NS": {
       "first_seen": "2026-12-03",
@@ -111,7 +109,7 @@
     },
     "KPL.NS": {
       "first_seen": "2026-11-23",
-      "trigger": 4299.0
+      "trigger": 4298.3999
     },
     "LUMAXTECH.NS": {
       "first_seen": "2026-12-01",
@@ -127,7 +125,7 @@
     },
     "MMFL.NS": {
       "first_seen": "2026-12-02",
-      "trigger": 677.75
+      "trigger": 689.5
     },
     "MOLBIO.NS": {
       "first_seen": "2026-11-25",
@@ -135,11 +133,7 @@
     },
     "NEOGEN.NS": {
       "first_seen": "2026-11-25",
-      "trigger": 3009.8999
-    },
-    "PARAGMILK.NS": {
-      "first_seen": "2026-12-03",
-      "trigger": 353.0
+      "trigger": 3040.0
     },
     "PDSL.NS": {
       "first_seen": "2026-12-03",
@@ -149,9 +143,9 @@
       "first_seen": "2026-12-03",
       "trigger": 1554.6
     },
-    "RPEL.NS": {
-      "first_seen": "2026-11-20",
-      "trigger": 2034.0
+    "RAYMOND.NS": {
+      "first_seen": "2026-12-04",
+      "trigger": 1349.7
     },
     "RUBICON.NS": {
       "first_seen": "2026-12-03",
@@ -165,9 +159,17 @@
       "first_seen": "2026-11-30",
       "trigger": 181.98
     },
+    "SANSERA.NS": {
+      "first_seen": "2026-12-04",
+      "trigger": 5147.8999
+    },
     "SHADOWFAX.NS": {
       "first_seen": "2026-11-26",
-      "trigger": 320.0
+      "trigger": 321.75
+    },
+    "SHARDAMOTR.NS": {
+      "first_seen": "2026-12-04",
+      "trigger": 1149.4
     },
     "SIMPLEXINF.NS": {
       "first_seen": "2026-11-30",
@@ -183,11 +185,7 @@
     },
     "SUNTV.NS": {
       "first_seen": "2026-12-03",
-      "trigger": 713.85
-    },
-    "SYMBIOTEC.NS": {
-      "first_seen": "2026-12-03",
-      "trigger": 1654.9
+      "trigger": 706.95
     },
     "TECHNOCRAF.NS": {
       "first_seen": "2026-12-03",
@@ -201,10 +199,6 @@
       "first_seen": "2026-12-03",
       "trigger": 218.6
     },
-    "TIMEX.NS": {
-      "first_seen": "2026-12-02",
-      "trigger": 796.2
-    },
     "WELSPUNLIV.NS": {
       "first_seen": "2026-11-25",
       "trigger": 293.9
@@ -215,6 +209,6 @@
     }
   },
   "wide_breakouts": [
-    "MARSONS.NS"
+    "RPEL.NS"
   ]
 }
