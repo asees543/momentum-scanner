@@ -211,6 +211,7 @@ BKD,Healthcare,Medical Care Facilities,2026-11-24,ok
 BKKT,Technology,Software - Infrastructure,2026-11-24,ok
 BKSY,Industrials,Specialty Business Services,2026-11-24,ok
 BKTI,Technology,Communication Equipment,2026-11-24,ok
+BKV,,,2026-12-07,none
 BKYI,Industrials,Security & Protection Services,2026-11-24,ok
 BL,Technology,Software - Application,2026-11-24,ok
 BLDP,Industrials,Electrical Equipment & Parts,2026-11-24,ok
@@ -296,6 +297,7 @@ CGNT,Technology,Software - Infrastructure,2026-11-24,ok
 CGNX,Technology,Scientific & Technical Instruments,2026-11-24,ok
 CGON,Healthcare,Biotechnology,2026-11-24,ok
 CHA,,,2026-11-30,none
+CHGA,,,2026-12-07,none
 CHOW,Technology,Software - Infrastructure,2026-11-24,ok
 CHPT,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 CHSN,,,2026-12-04,none
@@ -448,6 +450,7 @@ EBS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 ECC,Financial Services,Asset Management,2026-11-24,ok
 ECG,Industrials,Engineering & Construction,2026-11-24,ok
 ECHO,Communication Services,Telecom Services,2026-11-24,ok
+EDHL,,,2026-12-07,none
 EDIT,Healthcare,Biotechnology,2026-11-24,ok
 EDRY,Industrials,Marine Shipping,2026-11-24,ok
 EDSA,Healthcare,Biotechnology,2026-11-24,ok
@@ -498,6 +501,7 @@ EXYN,Technology,Software - Infrastructure,2026-11-24,ok
 EYE,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 EZGO,,,2026-12-02,none
 FCEL,Industrials,Electrical Equipment & Parts,2026-11-24,ok
+FCHL,,,2026-12-07,none
 FCUV,Technology,Scientific & Technical Instruments,2026-11-24,ok
 FDMT,Healthcare,Biotechnology,2026-11-24,ok
 FEIM,Technology,Communication Equipment,2026-11-24,ok
@@ -512,6 +516,7 @@ FIGS,Consumer Cyclical,Apparel Manufacturing,2026-11-24,ok
 FINV,,,2026-11-30,none
 FIP,Industrials,Conglomerates,2026-11-24,ok
 FIRY,Communication Services,Electronic Gaming & Multimedia,2026-11-24,ok
+FISN,,,2026-12-07,none
 FIVN,Technology,Software - Infrastructure,2026-11-24,ok
 FIX,Industrials,Engineering & Construction,2026-11-24,ok
 FLEX,Technology,Electronic Components,2026-11-24,ok
@@ -592,6 +597,7 @@ GNRC,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 GO,,,2026-11-24,none
 GOGO,Communication Services,Telecom Services,2026-11-24,ok
 GORO,Basic Materials,Gold,2026-11-24,ok
+GOSS,,,2026-12-07,none
 GOVX,,,2026-12-04,none
 GP,Industrials,Farm & Heavy Construction Machinery,2026-11-24,ok
 GPCR,Healthcare,Biotechnology,2026-11-24,ok
@@ -675,6 +681,7 @@ IMOS,Technology,Semiconductors,2026-11-24,ok
 IMRX,Healthcare,Biotechnology,2026-11-24,ok
 IMSR,Utilities,Utilities - Regulated Electric,2026-11-24,ok
 IMTX,Healthcare,Biotechnology,2026-11-24,ok
+IMUX,,,2026-12-07,none
 IMXI,Technology,Software - Infrastructure,2026-11-24,ok
 INBX,Healthcare,Biotechnology,2026-11-24,ok
 INDI,Technology,Semiconductors,2026-11-24,ok
@@ -719,6 +726,7 @@ JBL,,,2026-11-25,none
 JBLU,Industrials,Airlines,2026-11-24,ok
 JEM,,,2026-12-01,none
 JKS,Technology,Solar,2026-11-24,ok
+JLHL,,,2026-12-07,none
 JMIA,Consumer Cyclical,Internet Retail,2026-11-24,ok
 JMKE,Consumer Cyclical,Restaurants,2026-11-24,ok
 JOBY,Industrials,Airports & Air Services,2026-11-24,ok
@@ -977,6 +985,7 @@ OBE,Energy,Oil & Gas E&P,2026-11-24,ok
 OBIO,Healthcare,Biotechnology,2026-11-24,ok
 OBX,Healthcare,Biotechnology,2026-11-24,ok
 OCGN,,,2026-12-04,none
+OCS,,,2026-12-07,none
 OCUL,Healthcare,Biotechnology,2026-11-24,ok
 ODD,Consumer Defensive,Household & Personal Products,2026-11-24,ok
 ODTX,Healthcare,Biotechnology,2026-11-24,ok
@@ -1305,6 +1314,7 @@ SVM,Basic Materials,Silver,2026-11-24,ok
 SVRA,Healthcare,Biotechnology,2026-11-24,ok
 SVRE,,,2026-11-24,none
 SVV,Consumer Cyclical,Specialty Retail,2026-11-24,ok
+SWBI,,,2026-12-07,none
 SWKS,Technology,Semiconductors,2026-11-24,ok
 SWMR,Technology,Software - Infrastructure,2026-11-24,ok
 SXI,Industrials,Specialty Industrial Machinery,2026-11-24,ok
@@ -1419,6 +1429,7 @@ VCIG,Industrials,Consulting Services,2026-11-24,ok
 VCX,Financial Services,Asset Management,2026-11-24,ok
 VCYT,Healthcare,Diagnostics & Research,2026-11-24,ok
 VECO,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
+VEEA,,,2026-12-07,none
 VELO,Technology,Computer Hardware,2026-11-24,ok
 VEON,Communication Services,Telecom Services,2026-11-24,ok
 VERA,Healthcare,Biotechnology,2026-11-24,ok
@@ -1433,6 +1444,7 @@ VISN,Technology,Communication Equipment,2026-11-24,ok
 VITL,Consumer Defensive,Farm Products,2026-11-24,ok
 VIVK,,,2026-12-01,none
 VKTX,Healthcare,Biotechnology,2026-11-24,ok
+VLGEA,,,2026-12-07,none
 VLRS,Industrials,Airlines,2026-11-24,ok
 VNCE,Consumer Cyclical,Apparel Manufacturing,2026-11-24,ok
 VNDA,Healthcare,Biotechnology,2026-11-24,ok
