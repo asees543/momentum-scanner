@@ -350,6 +350,7 @@ CRBP,Healthcare,Biotechnology,2026-11-24,ok
 CRCL,Financial Services,Capital Markets,2026-11-24,ok
 CRCT,Technology,Computer Hardware,2026-11-24,ok
 CRDO,Technology,Semiconductors,2026-11-24,ok
+CRE,,,2026-12-08,none
 CRIS,,,2026-12-01,none
 CRK,,,2026-11-24,none
 CRL,Healthcare,Diagnostics & Research,2026-11-24,ok
@@ -462,6 +463,7 @@ EIKN,Healthcare,Biotechnology,2026-11-24,ok
 ELE,Basic Materials,Gold,2026-11-24,ok
 ELF,Consumer Defensive,Household & Personal Products,2026-11-24,ok
 ELMT,Industrials,Aerospace & Defense,2026-11-24,ok
+ELOG,,,2026-12-08,none
 ELPW,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 ELVN,Healthcare,Biotechnology,2026-11-24,ok
 EMBC,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
@@ -650,6 +652,7 @@ HROW,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 HTFL,Healthcare,Health Information Services,2026-11-24,ok
 HTZ,Industrials,Rental & Leasing Services,2026-11-24,ok
 HUBC,Technology,Software - Infrastructure,2026-11-24,ok
+HUBG,,,2026-12-08,none
 HUBS,Technology,Software - Application,2026-11-24,ok
 HUCK,Technology,Software - Application,2026-11-24,ok
 HUM,,,2026-11-25,none
@@ -704,6 +707,7 @@ IONQ,Technology,Computer Hardware,2026-11-24,ok
 IONS,Healthcare,Biotechnology,2026-11-24,ok
 IOT,,,2026-12-04,none
 IOVA,Healthcare,Biotechnology,2026-11-24,ok
+IP,,,2026-12-08,none
 IPGP,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 IPX,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
 IQMX,,,2026-12-03,none
@@ -906,7 +910,9 @@ MUX,Basic Materials,Other Precious Metals & Mining,2026-11-24,ok
 MWH,Utilities,Utilities - Renewable,2026-11-24,ok
 MXL,Technology,Semiconductors,2026-11-24,ok
 MYGN,Healthcare,Diagnostics & Research,2026-11-24,ok
+MYND,,,2026-12-08,none
 MYRG,Industrials,Engineering & Construction,2026-11-24,ok
+MYSE,,,2026-12-08,none
 NABL,,,2026-12-03,none
 NAMS,Healthcare,Biotechnology,2026-11-24,ok
 NATR,,,2026-12-02,none
@@ -1001,6 +1007,7 @@ OLN,,,2026-11-25,none
 OMDA,Healthcare,Health Information Services,2026-11-24,ok
 OMER,Healthcare,Biotechnology,2026-11-24,ok
 OMH,Communication Services,Advertising Agencies,2026-11-24,ok
+OMSW,,,2026-12-08,none
 ON,Technology,Semiconductors,2026-11-24,ok
 ONDS,Technology,Communication Equipment,2026-11-24,ok
 ONEG,Industrials,Engineering & Construction,2026-11-24,ok
@@ -1125,11 +1132,13 @@ QUAD,Industrials,Specialty Business Services,2026-11-24,ok
 QUBT,Technology,Computer Hardware,2026-11-24,ok
 QUIT,Healthcare,Biotechnology,2026-11-24,ok
 QURE,Healthcare,Biotechnology,2026-11-24,ok
+QVCG,,,2026-12-08,none
 QXL,,,2026-12-03,none
 QXO,Industrials,Industrial Distribution,2026-11-24,ok
 RAL,Technology,Electronic Components,2026-11-24,ok
 RAPP,Healthcare,Biotechnology,2026-11-24,ok
 RARE,Healthcare,Biotechnology,2026-11-24,ok
+RAYA,,,2026-12-08,none
 RBLX,Communication Services,Electronic Gaming & Multimedia,2026-11-24,ok
 RBNE,,,2026-11-24,none
 RBRK,Technology,Software - Infrastructure,2026-11-24,ok
@@ -1277,6 +1286,7 @@ SPRB,Healthcare,Biotechnology,2026-11-24,ok
 SPRY,Healthcare,Biotechnology,2026-11-24,ok
 SPT,Technology,Software - Application,2026-11-24,ok
 SPTX,Healthcare,Biotechnology,2026-11-24,ok
+SPWR,,,2026-12-08,none
 SPXC,,,2026-11-24,none
 SRPT,Healthcare,Biotechnology,2026-11-24,ok
 SRRK,Healthcare,Biotechnology,2026-11-24,ok
@@ -1420,6 +1430,7 @@ UROY,Energy,Uranium,2026-11-24,ok
 USAR,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
 USAS,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
 USDE,Financial Services,Capital Markets,2026-11-24,ok
+USNA,,,2026-12-08,none
 UTI,Consumer Defensive,Education & Training Services,2026-11-24,ok
 UUUU,Energy,Uranium,2026-11-24,ok
 UWMC,Financial Services,Mortgage Finance,2026-11-24,ok
@@ -1443,6 +1454,7 @@ VIR,Healthcare,Biotechnology,2026-11-24,ok
 VISN,Technology,Communication Equipment,2026-11-24,ok
 VITL,Consumer Defensive,Farm Products,2026-11-24,ok
 VIVK,,,2026-12-01,none
+VIVS,,,2026-12-08,none
 VKTX,Healthcare,Biotechnology,2026-11-24,ok
 VLGEA,,,2026-12-07,none
 VLRS,Industrials,Airlines,2026-11-24,ok
@@ -1464,6 +1476,7 @@ VSH,Technology,Electronic Components,2026-11-24,ok
 VSTM,Healthcare,Biotechnology,2026-11-24,ok
 VSXY,Consumer Cyclical,Apparel Retail,2026-11-24,ok
 VTSI,Technology,Software - Application,2026-11-24,ok
+VWAV,,,2026-12-08,none
 VYX,Technology,Information Technology Services,2026-11-24,ok
 VZLA,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
 W,Consumer Cyclical,Internet Retail,2026-11-24,ok
