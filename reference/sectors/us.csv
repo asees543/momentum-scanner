@@ -99,6 +99,7 @@ AMPY,Energy,Oil & Gas E&P,2026-11-24,ok
 AMR,Basic Materials,Coking Coal,2026-11-24,ok
 AMRC,Industrials,Engineering & Construction,2026-11-24,ok
 AMSC,Industrials,Specialty Industrial Machinery,2026-11-24,ok
+ANDG,,,2026-12-09,none
 ANET,Technology,Computer Hardware,2026-11-24,ok
 ANF,,,2026-11-24,none
 ANGI,Communication Services,Internet Content & Information,2026-11-24,ok
@@ -177,6 +178,7 @@ AXSM,Healthcare,Biotechnology,2026-11-24,ok
 AXTI,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 AYA,Basic Materials,Silver,2026-11-24,ok
 AZTA,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
+AZUL,,,2026-12-09,none
 BAK,Basic Materials,Chemicals,2026-11-24,ok
 BAND,Technology,Software - Infrastructure,2026-11-24,ok
 BB,Technology,Software - Infrastructure,2026-11-24,ok
@@ -334,6 +336,7 @@ CNXC,Technology,Information Technology Services,2026-11-24,ok
 COAG,Healthcare,Biotechnology,2026-11-24,ok
 COCO,Consumer Defensive,Beverages - Non-Alcoholic,2026-11-24,ok
 CODI,Industrials,Conglomerates,2026-11-24,ok
+CODX,,,2026-12-09,none
 COGT,Healthcare,Biotechnology,2026-11-24,ok
 COHR,Technology,Scientific & Technical Instruments,2026-11-24,ok
 COHU,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
@@ -438,6 +441,7 @@ DRVN,Consumer Cyclical,Auto & Truck Dealerships,2026-11-24,ok
 DSGN,Healthcare,Biotechnology,2026-11-24,ok
 DSP,Technology,Software - Application,2026-11-24,ok
 DTIL,Healthcare,Biotechnology,2026-11-24,ok
+DTSS,,,2026-12-09,none
 DUOL,Technology,Software - Application,2026-11-24,ok
 DUOT,Technology,Software - Application,2026-11-24,ok
 DXC,Technology,Information Technology Services,2026-11-24,ok
@@ -502,6 +506,7 @@ EXTR,Technology,Communication Equipment,2026-11-24,ok
 EXYN,Technology,Software - Infrastructure,2026-11-24,ok
 EYE,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 EZGO,,,2026-12-02,none
+FAMI,,,2026-12-09,none
 FCEL,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 FCHL,,,2026-12-07,none
 FCUV,Technology,Scientific & Technical Instruments,2026-11-24,ok
@@ -622,6 +627,7 @@ GT,Consumer Cyclical,Auto Parts,2026-11-24,ok
 GTLB,Technology,Software - Infrastructure,2026-11-24,ok
 GTM,Technology,Software - Application,2026-11-24,ok
 GTN,Communication Services,Broadcasting,2026-11-24,ok
+GWRE,,,2026-12-09,none
 HAWK,Industrials,Aerospace & Defense,2026-11-24,ok
 HBM,Basic Materials,Copper,2026-11-24,ok
 HCAI,,,2026-11-30,none
@@ -729,6 +735,7 @@ JBIO,Healthcare,Biotechnology,2026-11-24,ok
 JBL,,,2026-11-25,none
 JBLU,Industrials,Airlines,2026-11-24,ok
 JEM,,,2026-12-01,none
+JILL,,,2026-12-09,none
 JKS,Technology,Solar,2026-11-24,ok
 JLHL,,,2026-12-07,none
 JMIA,Consumer Cyclical,Internet Retail,2026-11-24,ok
@@ -880,6 +887,7 @@ MNPR,Healthcare,Biotechnology,2026-11-24,ok
 MNRO,Consumer Cyclical,Auto Parts,2026-11-24,ok
 MNTN,Technology,Software - Application,2026-11-24,ok
 MOBI,,,2026-12-04,none
+MOBX,,,2026-12-09,none
 MOD,Industrials,Building Products & Equipment,2026-11-24,ok
 MOG-A,Industrials,Aerospace & Defense,2026-11-24,ok
 MOH,Healthcare,Healthcare Plans,2026-11-24,ok
@@ -1013,6 +1021,7 @@ ONDS,Technology,Communication Equipment,2026-11-24,ok
 ONEG,Industrials,Engineering & Construction,2026-11-24,ok
 ONT,Industrials,Waste Management,2026-11-24,ok
 ONTO,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
+OOMA,,,2026-12-09,none
 OPEN,Real Estate,Real Estate Services,2026-11-24,ok
 OPK,,,2026-11-24,none
 OPRA,Communication Services,Internet Content & Information,2026-11-24,ok
@@ -1049,6 +1058,7 @@ PBYI,Healthcare,Biotechnology,2026-11-24,ok
 PCLA,Communication Services,Telecom Services,2026-11-24,ok
 PCT,Industrials,Pollution & Treatment Controls,2026-11-24,ok
 PCVX,,,2026-11-24,none
+PD,,,2026-12-09,none
 PDFS,Technology,Software - Application,2026-11-24,ok
 PDYN,Technology,Software - Infrastructure,2026-11-24,ok
 PENG,Technology,Information Technology Services,2026-11-24,ok
@@ -1211,6 +1221,7 @@ SAIQ,Industrials,Aerospace & Defense,2026-11-24,ok
 SANA,Healthcare,Biotechnology,2026-11-24,ok
 SANM,Technology,Electronic Components,2026-11-24,ok
 SATL,Industrials,Aerospace & Defense,2026-11-24,ok
+SBC,,,2026-12-09,none
 SBET,Financial Services,Capital Markets,2026-11-24,ok
 SBGI,Communication Services,Broadcasting,2026-11-24,ok
 SCSC,Technology,Electronics & Computer Distribution,2026-11-24,ok
@@ -1519,6 +1530,7 @@ WYFI,Technology,Information Technology Services,2026-11-24,ok
 XE,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 XERS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 XGN,Healthcare,Diagnostics & Research,2026-11-24,ok
+XHG,,,2026-12-09,none
 XIFR,,,2026-12-01,none
 XLAB,Technology,Software - Infrastructure,2026-11-24,ok
 XMAX,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
@@ -1536,6 +1548,7 @@ XXI,Consumer Defensive,Education & Training Services,2026-11-24,ok
 XZO,Financial Services,Insurance - Diversified,2026-11-24,ok
 YARW,Healthcare,Biotechnology,2026-11-24,ok
 YELP,Communication Services,Internet Content & Information,2026-11-24,ok
+YEXT,,,2026-12-09,none
 YMAT,Basic Materials,Specialty Chemicals,2026-11-24,ok
 YOU,Technology,Software - Application,2026-11-24,ok
 YPF,,,2026-11-25,none
