@@ -110,6 +110,7 @@ ANVS,,,2026-12-01,none
 AORT,Healthcare,Medical Devices,2026-11-24,ok
 AOSL,Technology,Semiconductors,2026-11-24,ok
 AOUT,Consumer Cyclical,Leisure,2026-11-24,ok
+APC,,,2026-12-11,none
 APEI,Consumer Defensive,Education & Training Services,2026-11-24,ok
 APH,Technology,Electronic Components,2026-11-24,ok
 APLD,Technology,Information Technology Services,2026-11-24,ok
@@ -205,6 +206,7 @@ BH,Consumer Cyclical,Restaurants,2026-11-24,ok
 BH-A,Consumer Cyclical,Restaurants,2026-11-24,ok
 BHC,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 BHE,Technology,Electronic Components,2026-11-24,ok
+BHF,,,2026-12-11,none
 BHVN,Healthcare,Biotechnology,2026-11-24,ok
 BIAF,,,2026-12-01,none
 BIOA,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
@@ -281,6 +283,7 @@ CCCC,Healthcare,Biotechnology,2026-11-24,ok
 CCOI,Communication Services,Telecom Services,2026-11-24,ok
 CCSI,Technology,Software - Infrastructure,2026-11-24,ok
 CCTG,,,2026-12-03,none
+CD,,,2026-12-11,none
 CDE,Basic Materials,Gold,2026-11-24,ok
 CDNA,Healthcare,Diagnostics & Research,2026-11-24,ok
 CDNL,Industrials,Engineering & Construction,2026-11-24,ok
@@ -369,6 +372,7 @@ CRVS,Healthcare,Biotechnology,2026-11-24,ok
 CRWD,Technology,Software - Infrastructure,2026-11-24,ok
 CRWV,Technology,Software - Infrastructure,2026-11-24,ok
 CSGP,,,2026-11-24,none
+CSHR,,,2026-12-11,none
 CSIQ,Technology,Solar,2026-11-24,ok
 CSQR,Technology,Information Technology Services,2026-11-24,ok
 CSTL,Healthcare,Diagnostics & Research,2026-11-24,ok
@@ -509,6 +513,7 @@ EXTR,Technology,Communication Equipment,2026-11-24,ok
 EXYN,Technology,Software - Infrastructure,2026-11-24,ok
 EYE,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 EZGO,,,2026-12-02,none
+FAC,,,2026-12-11,none
 FAMI,,,2026-12-09,none
 FCEL,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 FCHL,,,2026-12-07,none
@@ -518,6 +523,7 @@ FEIM,Technology,Communication Equipment,2026-11-24,ok
 FENC,Healthcare,Biotechnology,2026-11-24,ok
 FET,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 FF,Basic Materials,Specialty Chemicals,2026-11-24,ok
+FFIV,,,2026-12-11,none
 FGL,,,2026-12-03,none
 FICO,Technology,Software - Application,2026-11-24,ok
 FIG,Technology,Software - Application,2026-11-24,ok
@@ -603,6 +609,7 @@ GMAB,Healthcare,Biotechnology,2026-11-24,ok
 GMEX,,,2026-11-27,none
 GMM,Technology,Information Technology Services,2026-11-24,ok
 GMRS,Healthcare,Medical Care Facilities,2026-11-24,ok
+GNLN,,,2026-12-11,none
 GNRC,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 GO,,,2026-11-24,none
 GOGO,Communication Services,Telecom Services,2026-11-24,ok
@@ -1028,6 +1035,7 @@ ONT,Industrials,Waste Management,2026-11-24,ok
 ONTO,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 OOMA,,,2026-12-09,none
 OPEN,Real Estate,Real Estate Services,2026-11-24,ok
+OPI,,,2026-12-11,none
 OPK,,,2026-11-24,none
 OPRA,Communication Services,Internet Content & Information,2026-11-24,ok
 OPRT,Financial Services,Credit Services,2026-11-24,ok
@@ -1097,6 +1105,7 @@ POM,Healthcare,Pharmaceutical Retailers,2026-11-24,ok
 PONY,Technology,Information Technology Services,2026-11-24,ok
 POWI,Technology,Semiconductors,2026-11-24,ok
 POWL,Industrials,Electrical Equipment & Parts,2026-11-24,ok
+POWW,,,2026-12-11,none
 PPTA,Basic Materials,Other Precious Metals & Mining,2026-11-24,ok
 PRAA,Financial Services,Credit Services,2026-11-24,ok
 PRAX,Healthcare,Biotechnology,2026-11-24,ok
@@ -1129,6 +1138,7 @@ PWR,Industrials,Engineering & Construction,2026-11-24,ok
 PXED,Consumer Defensive,Education & Training Services,2026-11-24,ok
 PXLW,Technology,Semiconductors,2026-11-24,ok
 PYPD,,,2026-11-25,none
+PYXS,,,2026-12-11,none
 PZZA,,,2026-11-25,none
 Q,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 QBTS,Technology,Computer Hardware,2026-11-24,ok
@@ -1137,11 +1147,13 @@ QDEL,Healthcare,Medical Devices,2026-11-24,ok
 QFIN,Financial Services,Credit Services,2026-11-24,ok
 QLYS,Technology,Software - Infrastructure,2026-11-24,ok
 QMCO,Technology,Computer Hardware,2026-11-24,ok
+QNC,,,2026-12-11,none
 QNST,Communication Services,Advertising Agencies,2026-11-24,ok
 QNT,Technology,Software - Application,2026-11-24,ok
 QS,Consumer Cyclical,Auto Parts,2026-11-24,ok
 QSI,Healthcare,Medical Devices,2026-11-24,ok
 QTEX,Technology,Computer Hardware,2026-11-24,ok
+QTRX,,,2026-12-11,none
 QTTB,Healthcare,Biotechnology,2026-11-24,ok
 QUAD,Industrials,Specialty Business Services,2026-11-24,ok
 QUBT,Technology,Computer Hardware,2026-11-24,ok
@@ -1187,6 +1199,7 @@ RIGL,Healthcare,Biotechnology,2026-11-24,ok
 RILY,Financial Services,Financial Conglomerates,2026-11-24,ok
 RIOT,Financial Services,Capital Markets,2026-11-24,ok
 RIVN,Consumer Cyclical,Auto Manufacturers,2026-11-24,ok
+RJET,,,2026-12-11,none
 RKLB,Industrials,Aerospace & Defense,2026-11-24,ok
 RLAY,Healthcare,Biotechnology,2026-11-24,ok
 RLMD,Healthcare,Biotechnology,2026-11-24,ok
@@ -1492,6 +1505,7 @@ VSH,Technology,Electronic Components,2026-11-24,ok
 VSTM,Healthcare,Biotechnology,2026-11-24,ok
 VSXY,Consumer Cyclical,Apparel Retail,2026-11-24,ok
 VTSI,Technology,Software - Application,2026-11-24,ok
+VVVV,,,2026-12-11,none
 VWAV,,,2026-12-08,none
 VYX,Technology,Information Technology Services,2026-11-24,ok
 VZLA,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
@@ -1530,6 +1544,7 @@ WTTR,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 WULF,Financial Services,Capital Markets,2026-11-24,ok
 WVE,Healthcare,Biotechnology,2026-11-24,ok
 WW,Healthcare,Medical Care Facilities,2026-11-24,ok
+WWB,,,2026-12-11,none
 WWW,Consumer Cyclical,Footwear & Accessories,2026-11-24,ok
 WYFI,Technology,Information Technology Services,2026-11-24,ok
 XE,Industrials,Specialty Industrial Machinery,2026-11-24,ok
@@ -1548,6 +1563,7 @@ XPOF,Consumer Cyclical,Leisure,2026-11-24,ok
 XPRO,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 XRAY,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
 XRPN,Financial Services,Capital Markets,2026-11-24,ok
+XTLB,,,2026-12-11,none
 XTND,Technology,Computer Hardware,2026-11-24,ok
 XXI,Consumer Defensive,Education & Training Services,2026-11-24,ok
 XZO,Financial Services,Insurance - Diversified,2026-11-24,ok
