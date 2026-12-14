@@ -36,6 +36,7 @@ AEBI,,,2026-11-25,none
 AEHL,Industrials,Building Products & Equipment,2026-11-24,ok
 AEHR,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 AEIS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
+AEO,,,2026-12-14,none
 AERO,Industrials,Airlines,2026-11-24,ok
 AESI,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 AEVA,Technology,Software - Infrastructure,2026-11-24,ok
@@ -69,6 +70,7 @@ ALGS,,,2026-11-25,none
 ALGT,Industrials,Airlines,2026-11-24,ok
 ALHC,Healthcare,Healthcare Plans,2026-11-24,ok
 ALIT,Technology,Software - Application,2026-11-24,ok
+ALK,,,2026-12-14,none
 ALKT,Technology,Software - Application,2026-11-24,ok
 ALLT,Technology,Software - Infrastructure,2026-11-24,ok
 ALM,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
@@ -218,6 +220,7 @@ BKTI,Technology,Communication Equipment,2026-11-24,ok
 BKV,,,2026-12-07,none
 BKYI,Industrials,Security & Protection Services,2026-11-24,ok
 BL,Technology,Software - Application,2026-11-24,ok
+BLBD,,,2026-12-14,none
 BLDP,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 BLDR,Industrials,Building Products & Equipment,2026-11-24,ok
 BLLN,Healthcare,Diagnostics & Research,2026-11-24,ok
@@ -305,6 +308,7 @@ CHA,,,2026-11-30,none
 CHGA,,,2026-12-07,none
 CHOW,Technology,Software - Infrastructure,2026-11-24,ok
 CHPT,Consumer Cyclical,Specialty Retail,2026-11-24,ok
+CHRN,,,2026-12-14,none
 CHSN,,,2026-12-04,none
 CHTR,Communication Services,Telecom Services,2026-11-24,ok
 CIEN,Technology,Communication Equipment,2026-11-24,ok
@@ -496,6 +500,7 @@ EROK,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 ESAB,Industrials,Metal Fabrication,2026-11-24,ok
 ESTA,Healthcare,Medical Devices,2026-11-24,ok
 ESTC,Technology,Software - Application,2026-11-24,ok
+ESYN,,,2026-12-14,none
 ETON,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 ETRA,Healthcare,Biotechnology,2026-11-24,ok
 ETSY,Consumer Cyclical,Internet Retail,2026-11-24,ok
@@ -533,6 +538,7 @@ FINV,,,2026-11-30,none
 FIP,Industrials,Conglomerates,2026-11-24,ok
 FIRY,Communication Services,Electronic Gaming & Multimedia,2026-11-24,ok
 FISN,,,2026-12-07,none
+FIVE,,,2026-12-14,none
 FIVN,Technology,Software - Infrastructure,2026-11-24,ok
 FIX,Industrials,Engineering & Construction,2026-11-24,ok
 FLEX,Technology,Electronic Components,2026-11-24,ok
@@ -914,6 +920,7 @@ MRNA,Healthcare,Biotechnology,2026-11-24,ok
 MRVI,Healthcare,Biotechnology,2026-11-24,ok
 MRVL,Technology,Semiconductors,2026-11-24,ok
 MRX,Financial Services,Capital Markets,2026-11-24,ok
+MSAI,,,2026-12-14,none
 MSGR,Communication Services,Entertainment,2026-11-24,ok
 MSS,Consumer Defensive,Grocery Stores,2026-11-24,ok
 MSTR,Technology,Software - Application,2026-11-24,ok
@@ -1214,6 +1221,7 @@ ROCK,Industrials,Building Products & Equipment,2026-11-24,ok
 ROG,Technology,Electronic Components,2026-11-24,ok
 ROOT,Financial Services,Insurance - Property & Casualty,2026-11-24,ok
 RPD,Technology,Software - Infrastructure,2026-11-24,ok
+RRGB,,,2026-12-14,none
 RRX,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 RSI,Consumer Cyclical,Gambling,2026-11-24,ok
 RSKD,Technology,Software - Application,2026-11-24,ok
@@ -1287,6 +1295,7 @@ SKYD,Communication Services,Entertainment,2026-11-24,ok
 SLDB,Healthcare,Biotechnology,2026-11-24,ok
 SLDP,Consumer Cyclical,Auto Parts,2026-11-24,ok
 SLGL,,,2026-11-30,none
+SLM,,,2026-12-14,none
 SLS,Healthcare,Biotechnology,2026-11-24,ok
 SMCI,Technology,Computer Hardware,2026-11-24,ok
 SMHI,,,2026-11-30,none
@@ -1415,6 +1424,7 @@ TROX,Basic Materials,Chemicals,2026-11-24,ok
 TRUG,,,2026-12-01,none
 TRUP,Financial Services,Insurance - Property & Casualty,2026-11-24,ok
 TRVI,Healthcare,Biotechnology,2026-11-24,ok
+TRXB,,,2026-12-14,none
 TSAT,Technology,Communication Equipment,2026-11-24,ok
 TSEM,Technology,Semiconductors,2026-11-24,ok
 TSHA,Healthcare,Biotechnology,2026-11-24,ok
@@ -1560,6 +1570,7 @@ XNDU,Technology,Software - Infrastructure,2026-11-24,ok
 XP,Financial Services,Capital Markets,2026-11-24,ok
 XPEL,Consumer Cyclical,Auto Parts,2026-11-24,ok
 XPOF,Consumer Cyclical,Leisure,2026-11-24,ok
+XPON,,,2026-12-14,none
 XPRO,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 XRAY,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
 XRPN,Financial Services,Capital Markets,2026-11-24,ok
@@ -1567,6 +1578,7 @@ XTLB,,,2026-12-11,none
 XTND,Technology,Computer Hardware,2026-11-24,ok
 XXI,Consumer Defensive,Education & Training Services,2026-11-24,ok
 XZO,Financial Services,Insurance - Diversified,2026-11-24,ok
+YAAS,,,2026-12-14,none
 YARW,Healthcare,Biotechnology,2026-11-24,ok
 YELP,Communication Services,Internet Content & Information,2026-11-24,ok
 YEXT,,,2026-12-09,none
