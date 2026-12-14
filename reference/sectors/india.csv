@@ -10,6 +10,7 @@ ACE.NS,Industrials,Farm & Heavy Construction Machinery,2026-11-24,ok
 ACI.NS,Basic Materials,Chemicals,2026-11-24,ok
 ACMESOLAR.NS,Utilities,Utilities - Renewable,2026-11-24,ok
 ACUTAAS.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
+ADFFOODS.NS,Consumer Defensive,Packaged Foods,2026-12-14,ok
 ADROITIND.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
 ADVAIT.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 ADVANCE.NS,Basic Materials,Agricultural Inputs,2026-11-24,ok
@@ -173,6 +174,7 @@ ECLERX.NS,Technology,Information Technology Services,2026-11-24,ok
 EDELALTS.NS,Financial Services,Asset Management,2026-12-01,ok
 EDELWEISS.NS,Financial Services,Financial Conglomerates,2026-11-24,ok
 EIEL.NS,Industrials,Engineering & Construction,2026-11-24,ok
+EIHOTEL.NS,Consumer Cyclical,Lodging,2026-12-14,ok
 EIMCOELECO.NS,Industrials,Farm & Heavy Construction Machinery,2026-11-24,ok
 ELECON.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 ELEVATE.NS,Consumer Cyclical,Lodging,2026-11-24,ok
@@ -457,6 +459,7 @@ ORIENTELEC.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,
 ORIENTTECH.NS,Technology,Information Technology Services,2026-11-24,ok
 OSWALPUMPS.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 PACEDIGITK.NS,Technology,Communication Equipment,2026-11-24,ok
+PANACEABIO.NS,Healthcare,Biotechnology,2026-12-14,ok
 PANAMAPET.NS,Energy,Oil & Gas Refining & Marketing,2026-11-24,ok
 PARADEEP.NS,Basic Materials,Agricultural Inputs,2026-11-24,ok
 PARAGMILK.NS,Consumer Defensive,Packaged Foods,2026-11-24,ok
@@ -517,6 +520,7 @@ RAYMOND.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 RAYMONDLSL.NS,Consumer Cyclical,Apparel Manufacturing,2026-11-24,ok
 RAYMONDREL.NS,Real Estate,Real Estate - Development,2026-11-24,ok
 REDINGTON.NS,Technology,Information Technology Services,2026-11-24,ok
+REDTAPE.NS,Consumer Cyclical,Footwear & Accessories,2026-12-14,ok
 REFEX.NS,Energy,Thermal Coal,2026-11-24,ok
 REGAAL.NS,Consumer Defensive,Packaged Foods,2026-12-07,ok
 RELAXO.NS,Consumer Cyclical,Footwear & Accessories,2026-12-01,ok
@@ -626,6 +630,7 @@ STALLION.NS,,,2026-11-24,none
 STAR.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 STEAMHOUSE.NS,Utilities,Utilities - Regulated Gas,2026-11-24,ok
 STOVEKRAFT.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
+STUDDS.NS,Consumer Cyclical,Auto Parts,2026-12-14,ok
 STYLAMIND.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
 STYLEBAAZA.NS,Consumer Cyclical,Apparel Retail,2026-11-24,ok
 SUBROS.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
