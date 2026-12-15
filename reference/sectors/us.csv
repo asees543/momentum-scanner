@@ -158,6 +158,7 @@ ATEX,Communication Services,Telecom Services,2026-11-24,ok
 ATI,Industrials,Metal Fabrication,2026-11-24,ok
 ATLC,Financial Services,Credit Services,2026-11-24,ok
 ATNI,Communication Services,Telecom Services,2026-11-24,ok
+ATPC,,,2026-12-15,none
 ATRC,,,2026-12-04,none
 ATRO,Industrials,Aerospace & Defense,2026-11-24,ok
 ATTO,Healthcare,Biotechnology,2026-11-24,ok
@@ -165,6 +166,7 @@ AUGO,Basic Materials,Gold,2026-11-24,ok
 AUR,Consumer Cyclical,Auto Parts,2026-11-24,ok
 AURA,Healthcare,Biotechnology,2026-11-24,ok
 AUTL,Healthcare,Biotechnology,2026-11-24,ok
+AUUD,,,2026-12-15,none
 AVAH,Healthcare,Medical Care Facilities,2026-11-24,ok
 AVAV,Industrials,Aerospace & Defense,2026-11-24,ok
 AVBP,Healthcare,Biotechnology,2026-11-24,ok
@@ -212,6 +214,7 @@ BHF,,,2026-12-11,none
 BHVN,Healthcare,Biotechnology,2026-11-24,ok
 BIAF,,,2026-12-01,none
 BIOA,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
+BIRK,,,2026-12-15,none
 BJRI,Consumer Cyclical,Restaurants,2026-11-24,ok
 BKD,Healthcare,Medical Care Facilities,2026-11-24,ok
 BKKT,Technology,Software - Infrastructure,2026-11-24,ok
@@ -279,6 +282,7 @@ CARS,Communication Services,Internet Content & Information,2026-11-24,ok
 CAVA,Consumer Cyclical,Restaurants,2026-11-24,ok
 CBIO,Healthcare,Biotechnology,2026-11-24,ok
 CBLL,Healthcare,Medical Devices,2026-11-24,ok
+CBRL,,,2026-12-15,none
 CBRS,Technology,Semiconductors,2026-11-24,ok
 CC,Basic Materials,Specialty Chemicals,2026-11-24,ok
 CCB,Financial Services,Banks - Regional,2026-11-24,ok
@@ -311,6 +315,7 @@ CHPT,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 CHRN,,,2026-12-14,none
 CHSN,,,2026-12-04,none
 CHTR,Communication Services,Telecom Services,2026-11-24,ok
+CHWY,,,2026-12-15,none
 CIEN,Technology,Communication Equipment,2026-11-24,ok
 CIFR,Technology,Information Technology Services,2026-11-24,ok
 CIIT,Industrials,Integrated Freight & Logistics,2026-11-24,ok
@@ -356,6 +361,7 @@ CORZ,Technology,Software - Infrastructure,2026-11-24,ok
 COTY,Consumer Defensive,Household & Personal Products,2026-11-24,ok
 COUR,Consumer Defensive,Education & Training Services,2026-11-24,ok
 CPNG,,,2026-11-24,none
+CPRI,,,2026-12-15,none
 CPS,Consumer Cyclical,Auto Parts,2026-11-24,ok
 CRBP,Healthcare,Biotechnology,2026-11-24,ok
 CRCL,Financial Services,Capital Markets,2026-11-24,ok
@@ -520,6 +526,7 @@ EYE,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 EZGO,,,2026-12-02,none
 FAC,,,2026-12-11,none
 FAMI,,,2026-12-09,none
+FATE,,,2026-12-15,none
 FCEL,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 FCHL,,,2026-12-07,none
 FCUV,Technology,Scientific & Technical Instruments,2026-11-24,ok
@@ -843,6 +850,7 @@ LTBR,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 LTGO,Healthcare,Biotechnology,2026-11-24,ok
 LTRX,Technology,Communication Equipment,2026-11-24,ok
 LU,Financial Services,Credit Services,2026-11-24,ok
+LULU,,,2026-12-15,none
 LUMN,Communication Services,Telecom Services,2026-11-24,ok
 LUNG,Healthcare,Medical Devices,2026-11-24,ok
 LUNR,Industrials,Aerospace & Defense,2026-11-24,ok
@@ -893,6 +901,7 @@ MH,Consumer Defensive,Education & Training Services,2026-11-24,ok
 MIR,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 MITK,Technology,Software - Application,2026-11-24,ok
 MKSI,Technology,Scientific & Technical Instruments,2026-11-24,ok
+MLCO,,,2026-12-15,none
 MLTX,Healthcare,Biotechnology,2026-11-24,ok
 MLYS,Healthcare,Biotechnology,2026-11-24,ok
 MMED,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
@@ -1011,6 +1020,7 @@ NX,Industrials,Building Products & Equipment,2026-11-24,ok
 NXDR,Communication Services,Internet Content & Information,2026-11-24,ok
 NXE,Energy,Uranium,2026-11-24,ok
 NXH,Consumer Cyclical,Internet Retail,2026-11-24,ok
+NXL,,,2026-12-15,none
 NXPI,Technology,Semiconductors,2026-11-24,ok
 NXT,Technology,Solar,2026-11-24,ok
 OABI,Healthcare,Biotechnology,2026-11-24,ok
@@ -1029,6 +1039,7 @@ OI,Consumer Cyclical,Packaging & Containers,2026-11-24,ok
 OIS,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 OKLO,Utilities,Utilities - Independent Power Producers,2026-11-24,ok
 OKTA,Technology,Software - Infrastructure,2026-11-24,ok
+OLED,,,2026-12-15,none
 OLMA,Healthcare,Biotechnology,2026-11-24,ok
 OLN,,,2026-11-25,none
 OMDA,Healthcare,Health Information Services,2026-11-24,ok
@@ -1113,6 +1124,7 @@ PONY,Technology,Information Technology Services,2026-11-24,ok
 POWI,Technology,Semiconductors,2026-11-24,ok
 POWL,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 POWW,,,2026-12-11,none
+PPCB,,,2026-12-15,none
 PPTA,Basic Materials,Other Precious Metals & Mining,2026-11-24,ok
 PRAA,Financial Services,Credit Services,2026-11-24,ok
 PRAX,Healthcare,Biotechnology,2026-11-24,ok
@@ -1139,6 +1151,7 @@ PTRN,Consumer Cyclical,Internet Retail,2026-11-24,ok
 PUBM,Technology,Software - Application,2026-11-24,ok
 PUMP,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 PURR,Financial Services,Capital Markets,2026-11-24,ok
+PUSA,,,2026-12-15,none
 PVLA,Healthcare,Biotechnology,2026-11-24,ok
 PWP,Financial Services,Capital Markets,2026-11-24,ok
 PWR,Industrials,Engineering & Construction,2026-11-24,ok
@@ -1324,6 +1337,7 @@ SPRB,Healthcare,Biotechnology,2026-11-24,ok
 SPRY,Healthcare,Biotechnology,2026-11-24,ok
 SPT,Technology,Software - Application,2026-11-24,ok
 SPTX,Healthcare,Biotechnology,2026-11-24,ok
+SPWH,,,2026-12-15,none
 SPWR,,,2026-12-08,none
 SPXC,,,2026-11-24,none
 SRPT,Healthcare,Biotechnology,2026-11-24,ok
@@ -1490,6 +1504,7 @@ VIA,Technology,Software - Application,2026-11-24,ok
 VIAV,Technology,Communication Equipment,2026-11-24,ok
 VICR,Technology,Electronic Components,2026-11-24,ok
 VIR,Healthcare,Biotechnology,2026-11-24,ok
+VIRT,,,2026-12-15,none
 VISN,Technology,Communication Equipment,2026-11-24,ok
 VITL,Consumer Defensive,Farm Products,2026-11-24,ok
 VIVK,,,2026-12-01,none
