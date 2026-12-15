@@ -79,6 +79,8 @@ AYE.NS,Financial Services,Credit Services,2026-11-24,ok
 AZAD.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 BAJAJCON.NS,Consumer Defensive,Household & Personal Products,2026-11-24,ok
 BAJAJELEC.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
+BAJAJHCARE.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-15,ok
+BAJAJHLDNG.NS,Financial Services,Asset Management,2026-12-15,ok
 BAJEL.NS,Utilities,Utilities - Regulated Electric,2026-11-24,ok
 BALAMINES.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 BALRAMCHIN.NS,Consumer Defensive,Confectioners,2026-11-24,ok
@@ -452,6 +454,7 @@ OAL.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 OLIL.NS,Industrials,Integrated Freight & Logistics,2026-11-30,ok
 OMPOWER.NS,,,2026-11-24,none
 ONESOURCE.NS,Healthcare,Biotechnology,2026-11-24,ok
+ONIXSOLAR.NS,Technology,Solar,2026-12-15,ok
 OPTIEMUS.NS,Technology,Electronics & Computer Distribution,2026-11-24,ok
 ORCHPHARMA.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 ORIENTCABL.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
@@ -466,6 +469,7 @@ PARAGMILK.NS,Consumer Defensive,Packaged Foods,2026-11-24,ok
 PARAS.NS,Industrials,Aerospace & Defense,2026-11-24,ok
 PARASHLTH.NS,Healthcare,Medical Care Facilities,2026-11-27,ok
 PARKHOSPS.NS,Healthcare,Medical Care Facilities,2026-11-24,ok
+PATANJALI.NS,Consumer Defensive,Packaged Foods,2026-12-15,ok
 PAUSHAKLTD.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 PDSL.NS,Industrials,Specialty Business Services,2026-11-24,ok
 PENIND.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
@@ -552,6 +556,7 @@ SAILIFE.NS,Healthcare,Diagnostics & Research,2026-11-24,ok
 SAIPARENT.NS,Healthcare,Drug Manufacturers - General,2026-11-24,ok
 SAKAR.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 SAKSOFT.NS,Technology,Information Technology Services,2026-12-04,ok
+SALSTEEL.NS,Basic Materials,Steel,2026-12-15,ok
 SALZERELEC.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 SAMBHV.NS,Basic Materials,Steel,2026-11-24,ok
 SAMHI.NS,Consumer Cyclical,Lodging,2026-11-24,ok
@@ -658,6 +663,7 @@ TANLA.NS,Technology,Software - Application,2026-11-24,ok
 TARC.NS,Real Estate,Real Estate - Development,2026-11-24,ok
 TARIL.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 TASTYBITE.NS,Consumer Defensive,Packaged Foods,2026-11-24,ok
+TATACHEM.NS,Basic Materials,Chemicals,2026-12-15,ok
 TATVA.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 TCIEXP.NS,Industrials,Integrated Freight & Logistics,2026-12-01,ok
 TCPLPACK.NS,Consumer Cyclical,Packaging & Containers,2026-11-24,ok
@@ -744,6 +750,7 @@ WSTCSTPAPR.NS,Basic Materials,Paper & Paper Products,2026-11-24,ok
 XPROINDIA.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 XTRANET.NS,Technology,Information Technology Services,2026-11-24,ok
 YASHO.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
+YATRA.NS,Consumer Cyclical,Travel Services,2026-12-15,ok
 ZAGGLE.NS,Technology,Software - Infrastructure,2026-11-24,ok
 ZENSARTECH.NS,Technology,Information Technology Services,2026-11-24,ok
 ZENTEC.NS,Industrials,Aerospace & Defense,2026-11-24,ok
