@@ -1,9 +1,11 @@
 {
-  "active_count": 2438,
-  "as_of": "2026-12-15",
-  "breakouts": [],
+  "active_count": 2436,
+  "as_of": "2026-12-16",
+  "breakouts": [
+    "HUBTOWN.NS"
+  ],
   "market": "india",
-  "updated_at": "2026-12-15T11:27:03+00:00",
+  "updated_at": "2026-12-16T12:32:54+00:00",
   "watchlist": {
     "AEGISLOG.NS": {
       "first_seen": "2026-12-14",
@@ -17,25 +19,25 @@
       "first_seen": "2026-12-15",
       "trigger": 410.85
     },
-    "AONESTEELS.NS": {
-      "first_seen": "2026-12-15",
-      "trigger": 569.0
+    "ANUP.NS": {
+      "first_seen": "2026-12-16",
+      "trigger": 1835.0
     },
-    "AVTNPL.NS": {
-      "first_seen": "2026-12-01",
-      "trigger": 111.29
+    "ARIS.NS": {
+      "first_seen": "2026-12-16",
+      "trigger": 220.97
+    },
+    "BBOX.NS": {
+      "first_seen": "2026-12-16",
+      "trigger": 1165.0
     },
     "CARRARO.NS": {
       "first_seen": "2026-12-11",
       "trigger": 689.9
     },
-    "CYIENTDLM.NS": {
-      "first_seen": "2026-12-09",
-      "trigger": 910.8
-    },
     "DBOL.NS": {
       "first_seen": "2026-12-08",
-      "trigger": 166.5
+      "trigger": 166.02
     },
     "DIACABS.NS": {
       "first_seen": "2026-12-14",
@@ -49,6 +51,10 @@
       "first_seen": "2026-12-04",
       "trigger": 123.03
     },
+    "GMMPFAUDLR.NS": {
+      "first_seen": "2026-12-16",
+      "trigger": 1622.9
+    },
     "GREAVESCOT.NS": {
       "first_seen": "2026-12-04",
       "trigger": 366.2
@@ -56,10 +62,6 @@
     "HEGAM.NS": {
       "first_seen": "2026-12-07",
       "trigger": 384.9
-    },
-    "HUBTOWN.NS": {
-      "first_seen": "2026-12-07",
-      "trigger": 247.4
     },
     "ICIL.NS": {
       "first_seen": "2026-12-03",
@@ -71,15 +73,7 @@
     },
     "INDOMIM.NS": {
       "first_seen": "2026-12-03",
-      "trigger": 1478.0
-    },
-    "JAYKAY.NS": {
-      "first_seen": "2026-12-14",
-      "trigger": 217.9
-    },
-    "JLHL.NS": {
-      "first_seen": "2026-12-02",
-      "trigger": 357.6
+      "trigger": 1486.0
     },
     "KALYANKJIL.NS": {
       "first_seen": "2026-11-30",
@@ -88,10 +82,6 @@
     "KITEX.NS": {
       "first_seen": "2026-12-10",
       "trigger": 192.24
-    },
-    "KMEW.NS": {
-      "first_seen": "2026-11-19",
-      "trigger": 754.0
     },
     "KOPRAN.NS": {
       "first_seen": "2026-12-03",
@@ -109,9 +99,17 @@
       "first_seen": "2026-12-10",
       "trigger": 477.25
     },
+    "MMFL.NS": {
+      "first_seen": "2026-12-16",
+      "trigger": 749.7
+    },
     "MOMSBELIEF.NS": {
       "first_seen": "2026-12-08",
       "trigger": 335.0
+    },
+    "MTARTECH.NS": {
+      "first_seen": "2026-12-16",
+      "trigger": 7244.5
     },
     "NEOGEN.NS": {
       "first_seen": "2026-11-25",
@@ -131,7 +129,7 @@
     },
     "PGIL.NS": {
       "first_seen": "2026-12-03",
-      "trigger": 1575.3
+      "trigger": 1652.4
     },
     "POLICYBZR.NS": {
       "first_seen": "2026-12-15",
@@ -147,7 +145,7 @@
     },
     "SAFARI.NS": {
       "first_seen": "2026-12-15",
-      "trigger": 1648.0
+      "trigger": 1650.0
     },
     "SASKEN.NS": {
       "first_seen": "2026-12-14",
@@ -187,14 +185,18 @@
     },
     "WELSPUNLIV.NS": {
       "first_seen": "2026-11-25",
-      "trigger": 295.95
+      "trigger": 302.85
     },
     "WOCKPHARMA.NS": {
       "first_seen": "2026-12-09",
       "trigger": 2596.0
+    },
+    "YATRA.NS": {
+      "first_seen": "2026-12-16",
+      "trigger": 104.85
     }
   },
   "wide_breakouts": [
-    "AGIIL.NS"
+    "JAYKAY.NS"
   ]
 }
