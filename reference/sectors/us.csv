@@ -237,6 +237,7 @@ BMI,Technology,Scientific & Technical Instruments,2026-11-24,ok
 BMNR,Financial Services,Capital Markets,2026-11-24,ok
 BNAI,Technology,Software - Infrastructure,2026-11-24,ok
 BNC,Industrials,Farm & Heavy Construction Machinery,2026-11-24,ok
+BNED,,,2026-12-16,none
 BOBS,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 BOLT,Healthcare,Biotechnology,2026-11-24,ok
 BOOM,Industrials,Conglomerates,2026-11-24,ok
@@ -441,6 +442,7 @@ DK,Energy,Oil & Gas Refining & Marketing,2026-11-24,ok
 DKI,Communication Services,Electronic Gaming & Multimedia,2026-11-24,ok
 DKNG,Consumer Cyclical,Gambling,2026-11-24,ok
 DLX,,,2026-12-02,none
+DMAC,,,2026-12-16,none
 DMRA,Healthcare,Biotechnology,2026-11-24,ok
 DNA,Healthcare,Biotechnology,2026-11-24,ok
 DNLI,,,2026-11-25,none
@@ -479,6 +481,7 @@ EFOR,Technology,Information Technology Services,2026-11-24,ok
 EFXT,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 EGG,,,2026-12-10,none
 EGO,Basic Materials,Gold,2026-11-24,ok
+EH,,,2026-12-16,none
 EHGO,Industrials,Business Equipment & Supplies,2026-11-24,ok
 EIKN,Healthcare,Biotechnology,2026-11-24,ok
 ELE,Basic Materials,Gold,2026-11-24,ok
@@ -536,6 +539,7 @@ FENC,Healthcare,Biotechnology,2026-11-24,ok
 FET,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 FF,Basic Materials,Specialty Chemicals,2026-11-24,ok
 FFIV,,,2026-12-11,none
+FFTT,,,2026-12-16,none
 FGL,,,2026-12-03,none
 FICO,Technology,Software - Application,2026-11-24,ok
 FIG,Technology,Software - Application,2026-11-24,ok
@@ -785,6 +789,7 @@ KMTS,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
 KNF,Basic Materials,Building Materials,2026-11-24,ok
 KNSA,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 KOD,Healthcare,Biotechnology,2026-11-24,ok
+KODK,,,2026-12-16,none
 KOP,Basic Materials,Specialty Chemicals,2026-11-24,ok
 KOPN,Industrials,Aerospace & Defense,2026-11-24,ok
 KOS,Energy,Oil & Gas E&P,2026-11-24,ok
@@ -825,6 +830,7 @@ LFUS,Technology,Electronic Components,2026-11-24,ok
 LGIH,Consumer Cyclical,Residential Construction,2026-11-24,ok
 LGN,Industrials,Engineering & Construction,2026-11-24,ok
 LICN,,,2026-11-30,none
+LIDR,,,2026-12-16,none
 LIF,Technology,Software - Application,2026-11-24,ok
 LIFE,Financial Services,Insurance Brokers,2026-11-24,ok
 LILA,Communication Services,Telecom Services,2026-11-24,ok
@@ -1125,6 +1131,7 @@ POWI,Technology,Semiconductors,2026-11-24,ok
 POWL,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 POWW,,,2026-12-11,none
 PPCB,,,2026-12-15,none
+PPIH,,,2026-12-16,none
 PPTA,Basic Materials,Other Precious Metals & Mining,2026-11-24,ok
 PRAA,Financial Services,Credit Services,2026-11-24,ok
 PRAX,Healthcare,Biotechnology,2026-11-24,ok
@@ -1303,6 +1310,7 @@ SION,Healthcare,Biotechnology,2026-11-24,ok
 SITM,Technology,Semiconductors,2026-11-24,ok
 SKE,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
 SKHY,Technology,Semiconductors,2026-11-24,ok
+SKIL,,,2026-12-16,none
 SKYA,Technology,Software - Infrastructure,2026-11-24,ok
 SKYD,Communication Services,Entertainment,2026-11-24,ok
 SLDB,Healthcare,Biotechnology,2026-11-24,ok
