@@ -167,7 +167,7 @@
     "trigger": null
    }
   ],
-  "ours": 160,
+  "ours": 161,
   "passing": 31,
   "rule": "above 21 EMA, 50 & 200 SMA, ADR above 4%, 50-day value above $250.0M"
  },
@@ -2173,7 +2173,7 @@
  "market": "us",
  "sectors": {
   "classified": 938,
-  "coverage": 86.2,
+  "coverage": 86.1,
   "industries": [
    {
     "above_pct": 100.0,
@@ -2501,7 +2501,7 @@
     "watchlist": 0
    }
   ],
-  "liquid": 1088,
+  "liquid": 1089,
   "sectors": [
    {
     "above_pct": 45.0,
@@ -2642,14 +2642,14 @@
   "breakouts_ok": 0,
   "breakouts_wide": 0,
   "leaders": {
-   "1m": 103,
+   "1m": 104,
    "3m": 55,
    "6m": 20
   },
-  "liquid": 1088,
-  "qualified_today": 19,
-  "symbols_with_data": 5762,
-  "watchlist": 49
+  "liquid": 1089,
+  "qualified_today": 20,
+  "symbols_with_data": 5893,
+  "watchlist": 50
  },
  "title": "US",
  "trigger_bars": {
@@ -6339,6 +6339,33 @@
    "to_trigger_pct": 8.26,
    "trigger": 37.88,
    "vol_ratio": 0.55
+  },
+  {
+   "adr_pct": 8.33,
+   "avg_value": "$5.6M",
+   "avg_value_raw": 5550901.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:MGN",
+   "close": 5.23,
+   "flag": true,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Megan Holdings Limited",
+   "returns": {
+    "1m": 0.4528,
+    "3m": 0.0316,
+    "6m": -0.9689
+   },
+   "risk_pct": 8.25,
+   "risk_wide": false,
+   "setup_age": 0,
+   "stop": 5.23,
+   "symbol": "MGN",
+   "to_trigger_pct": 8.99,
+   "trigger": 5.7,
+   "vol_ratio": 0.0
   },
   {
    "adr_pct": 6.47,
