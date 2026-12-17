@@ -108,6 +108,7 @@ ANGI,Communication Services,Internet Content & Information,2026-11-24,ok
 ANGX,Communication Services,Entertainment,2026-11-24,ok
 ANNX,Healthcare,Biotechnology,2026-11-24,ok
 ANRO,Healthcare,Biotechnology,2026-11-24,ok
+ANT,,,2026-12-17,none
 ANVS,,,2026-12-01,none
 AORT,Healthcare,Medical Devices,2026-11-24,ok
 AOSL,Technology,Semiconductors,2026-11-24,ok
@@ -238,6 +239,7 @@ BMNR,Financial Services,Capital Markets,2026-11-24,ok
 BNAI,Technology,Software - Infrastructure,2026-11-24,ok
 BNC,Industrials,Farm & Heavy Construction Machinery,2026-11-24,ok
 BNED,,,2026-12-16,none
+BNKK,,,2026-12-17,none
 BOBS,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 BOLT,Healthcare,Biotechnology,2026-11-24,ok
 BOOM,Industrials,Conglomerates,2026-11-24,ok
@@ -992,6 +994,7 @@ NOW,,,2026-11-24,none
 NPCE,Healthcare,Medical Devices,2026-11-24,ok
 NPKI,Industrials,Building Products & Equipment,2026-11-24,ok
 NPO,Industrials,Specialty Industrial Machinery,2026-11-24,ok
+NRC,,,2026-12-17,none
 NRDS,Communication Services,Internet Content & Information,2026-11-24,ok
 NRG,,,2026-11-24,none
 NRGV,Industrials,Electrical Equipment & Parts,2026-11-24,ok
@@ -1033,6 +1036,7 @@ OABI,Healthcare,Biotechnology,2026-11-24,ok
 OBE,Energy,Oil & Gas E&P,2026-11-24,ok
 OBIO,Healthcare,Biotechnology,2026-11-24,ok
 OBX,Healthcare,Biotechnology,2026-11-24,ok
+OCC,,,2026-12-17,none
 OCGN,,,2026-12-04,none
 OCS,,,2026-12-07,none
 OCUL,Healthcare,Biotechnology,2026-11-24,ok
@@ -1441,6 +1445,7 @@ TPL,Energy,Oil & Gas E&P,2026-11-24,ok
 TRAX,Healthcare,Biotechnology,2026-11-24,ok
 TREE,Financial Services,Insurance Brokers,2026-11-24,ok
 TRIP,Consumer Cyclical,Travel Services,2026-11-24,ok
+TRLN,,,2026-12-17,none
 TRLV,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 TROX,Basic Materials,Chemicals,2026-11-24,ok
 TRUG,,,2026-12-01,none
@@ -1496,6 +1501,7 @@ UTI,Consumer Defensive,Education & Training Services,2026-11-24,ok
 UUUU,Energy,Uranium,2026-11-24,ok
 UWMC,Financial Services,Mortgage Finance,2026-11-24,ok
 VAL,,,2026-11-24,none
+VBIO,,,2026-12-17,none
 VCEL,Healthcare,Biotechnology,2026-11-24,ok
 VCIG,Industrials,Consulting Services,2026-11-24,ok
 VCX,Financial Services,Asset Management,2026-11-24,ok
@@ -1557,6 +1563,7 @@ WGS,Healthcare,Diagnostics & Research,2026-11-24,ok
 WHD,,,2026-11-25,none
 WHLR,,,2026-11-30,none
 WHR,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
+WIMI,,,2026-12-17,none
 WING,Consumer Cyclical,Restaurants,2026-11-24,ok
 WIX,Technology,Software - Infrastructure,2026-11-24,ok
 WLDN,Industrials,Engineering & Construction,2026-11-24,ok
