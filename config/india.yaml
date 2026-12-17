@@ -177,3 +177,44 @@ sectors:
   max_new_per_run: 150             # (assumption) unmapped names looked up per daily run (keeps the run short)
   stale_days: 180                  # (assumption) look a classified name up again after about 6 months
   retry_days: 30                   # (assumption) retry a name Yahoo had no sector for after 30 days
+
+# Setup rating for the watchlist (user asked 2026-12-17: rank the watchlist from the highest to the lowest rated setups on
+# multibagger history, momentum, trend, volatility and fundamentals). The weights, thresholds and scales below are all
+# assumptions: nobody has published the "right" ones, and the study (python -m scanner.rating_study) checks on our own
+# history whether the result ranks outcomes. Fundamentals are Yahoo's current figures, so they cannot be tested.
+rating:
+  weights:
+    momentum: 0.25                 # (assumption) average of the 3M and 6M return percentile among liquid names
+    trend: 0.20                    # (assumption) share of six trend-template tests passed
+    volatility: 0.15               # (assumption) ADR, tightness of the last 5 sessions, planned risk against ADR
+    multibagger: 0.20              # (assumption) how much the name looks like past watchlist names that went on to double
+    fundamentals: 0.20             # (assumption) growth, margin, return on equity, debt (left out when Yahoo has no figures)
+  sma_long: 200                    # (assumption, Minervini trend template) close above the 200-day SMA, 50 above 200, 200 rising
+  rising_sessions: 22              # (assumption) the 200-day SMA is higher than 22 sessions ago
+  high_window: 252                 # (assumption) 52-week high and low
+  near_high_pct: 25                # (assumption, template) close within 25% of the 52-week high
+  above_low_ratio: 1.30            # (assumption, template) close at least 30% above the 52-week low
+  adr_zero: 2.0                    # (assumption) ADR% of 2 scores 0 ...
+  adr_full: 8.0                    # (assumption) ... and 8 or more scores 1
+  tight_full: 0.6                  # (assumption) average range of the last 5 sessions at 0.6 x ADR or less scores 1 ...
+  tight_zero: 1.0                  # (assumption) ... and 1.0 x ADR or more scores 0
+  risk_full: 0.7                   # (assumption) planned risk (trigger to stop) at 0.7 x ADR or less scores 1 ...
+  risk_zero: 1.5                   # (assumption) ... and 1.5 x ADR or more scores 0
+  adr_weight: 0.4                  # (assumption) inside the volatility factor
+  tight_weight: 0.3
+  risk_weight: 0.3
+  rev_full: 0.25                   # (assumption, O'Neil CAN SLIM) revenue growth of 25% a year scores 1
+  eps_full: 0.25                   # (assumption, CAN SLIM) earnings growth of 25% scores 1
+  margin_full: 0.15                # (assumption) profit margin of 15% scores 1
+  roe_full: 0.17                   # (assumption, CAN SLIM) return on equity of 17% scores 1
+  debt_zero: 2.0                   # (assumption) debt of 2x equity or more scores 0
+  min_fund_parts: 2                # (assumption) at least two of the five figures before a fundamentals score is given
+  fund_max_new_per_run: 120        # (assumption) Yahoo lookups per daily run
+  fund_stale_days: 30              # (assumption) refresh a name's figures after 30 days
+  fund_retry_days: 14              # (assumption) retry a name Yahoo had nothing for after 14 days
+  multibagger_multiple: 2.0        # (assumption) a "multibagger" here: the close doubles at some point ...
+  multibagger_horizon: 252         # (assumption) ... within the next 252 sessions
+  forward_days: 60                 # (assumption) the shorter outcome: return 60 sessions after the watchlist day
+  train_fraction: 0.6              # (assumption) test split: fit on the earliest 60% of labelled events, test on the rest
+  bins: 5                          # (assumption) quintiles
+  pseudo_count: 20                 # (assumption) shrinks a sparse bin's rate toward the base rate (events' worth)

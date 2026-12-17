@@ -285,6 +285,55 @@ class SectorConfig(_Strict):
     retry_days: int = Field(ge=1)  # a name Yahoo had no sector for is retried after this many days
 
 
+class RatingWeights(_Strict):
+    momentum: float = Field(ge=0)
+    trend: float = Field(ge=0)
+    volatility: float = Field(ge=0)
+    multibagger: float = Field(ge=0)
+    fundamentals: float = Field(ge=0)
+
+
+class RatingConfig(_Strict):
+    """Setup rating for the watchlist (scanner/rating.py). Every number is an assumption unless the YAML says otherwise;
+    the multibagger part is fitted on our own history by `python -m scanner.rating_study`."""
+
+    weights: RatingWeights  # how much each factor counts (renormalised over the factors a name has)
+    # momentum = average of the 3-month and 6-month return percentile among liquid names (no numbers needed)
+    # trend: share of six tests passed (Minervini-style trend template)
+    sma_long: int = Field(ge=2)  # the long average in the template (200)
+    rising_sessions: int = Field(ge=1)  # "200-day average rising": above its own value this many sessions ago
+    high_window: int = Field(ge=20)  # sessions behind the 52-week high and low
+    near_high_pct: float = Field(gt=0)  # close within this % of the 52-week high
+    above_low_ratio: float = Field(gt=1)  # close at least this multiple of the 52-week low
+    # volatility: ADR, tightness (average range of the last 5 sessions / ADR) and planned risk / ADR
+    adr_zero: float  # ADR% scoring 0 ...
+    adr_full: float  # ... and ADR% scoring 1
+    tight_full: float  # tightness at or below this scores 1 ...
+    tight_zero: float  # ... and at or above this scores 0
+    risk_full: float  # risk/ADR at or below this scores 1 ...
+    risk_zero: float  # ... and at or above this scores 0
+    adr_weight: float = Field(ge=0)
+    tight_weight: float = Field(ge=0)
+    risk_weight: float = Field(ge=0)
+    # fundamentals (Yahoo, current snapshot only): each part scores min(value / full, 1)
+    rev_full: float  # revenue growth (year on year) that scores 1
+    eps_full: float  # earnings growth that scores 1
+    margin_full: float  # profit margin that scores 1
+    roe_full: float  # return on equity that scores 1
+    debt_zero: float  # debt/equity (as a multiple) that scores 0
+    min_fund_parts: int = Field(ge=1)  # parts needed before a fundamentals score is given
+    fund_max_new_per_run: int = Field(ge=0)
+    fund_stale_days: int = Field(ge=1)
+    fund_retry_days: int = Field(ge=1)
+    # study: what a "multibagger" is and how the lift table is fitted and tested
+    multibagger_multiple: float = Field(gt=1)  # reaches this multiple of the watchlist-day close ...
+    multibagger_horizon: int = Field(ge=20)  # ... within this many sessions
+    forward_days: int = Field(ge=5)  # the shorter outcome: return this many sessions later
+    train_fraction: float = Field(gt=0, lt=1)  # earliest share of labelled events used to fit when testing
+    bins: int = Field(ge=2)  # quantile bins per feature
+    pseudo_count: float = Field(ge=0)  # shrinks a sparse bin's rate toward the base rate
+
+
 class MarketConfig(_Strict):
     market: str
     currency: str
@@ -300,6 +349,7 @@ class MarketConfig(_Strict):
     jack: JackConfig
     trigger_bar: TriggerBarConfig
     sectors: SectorConfig
+    rating: RatingConfig
 
 
 def load_config(market: str, config_dir: Path = CONFIG_DIR) -> MarketConfig:

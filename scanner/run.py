@@ -48,6 +48,10 @@ from scanner.notify import (
 )
 from scanner.dashboard import SITE_DATA, snapshot, write_snapshot
 from scanner.quality import QualityReport, quality_report, yahoo_split_dates
+import dataclasses
+
+from scanner import fundamentals as fundamentals_mod
+from scanner import rating as rating_mod
 from scanner import scans
 from scanner import sectors as sectors_mod
 from scanner.scans import (BreakoutResult, JackResult, LeadersResult, ScanResults, TriggerBarResult, WatchlistResult,
@@ -84,6 +88,8 @@ def parse_args(argv: list[str] | None) -> argparse.Namespace:
                    help="with --alert or --send-watchlist: print the messages instead of sending; state is not saved")
     p.add_argument("--update-sectors", action="store_true",
                    help="look up sectors for liquid names the sector map lacks (Yahoo; at most sectors.max_new_per_run)")
+    p.add_argument("--update-fundamentals", action="store_true",
+                   help="look up Yahoo's growth, margin, return on equity and debt for watchlist names that lack fresh figures")
     p.add_argument("--quality", action="store_true",
                    help="print a data-quality report (jumps, missing days, frozen/circuit streaks) instead of scans")
     p.add_argument("--check-splits", action="store_true",
@@ -341,6 +347,24 @@ def render_both(jk: JackResult, cfg: MarketConfig, names: dict, displays: dict[s
     )
     console.print(f"[dim]Other screener: {jack_rule_text(cfg)}. Avg value is over its {cfg.jack.adv_window} days.[/]")
     return jk.table
+
+
+def update_fundamentals(symbols: list[str], cfg: MarketConfig, current: pd.DataFrame, market: str) -> pd.DataFrame:
+    """Look up Yahoo's figures for watchlist names that lack fresh ones, closest to the top of the list first. Never raises:
+    a rating without fundamentals is still a rating, so any failure is reported and the figures as they were are used."""
+    try:
+        new, st = fundamentals_mod.update_map(symbols, current, cfg.rating, pause=0.1)
+        if st.looked_up:
+            fundamentals_mod.save_map(new, market)
+        console.print(
+            f"[dim]Fundamentals: looked up {st.looked_up} ({st.with_figures} with figures, {st.none} without), {st.errors} errors"
+            + (", stopped early (Yahoo refusing requests)" if st.stopped_early else "")
+            + (f", {st.skipped_for_cap} left for later runs" if st.skipped_for_cap else "") + "[/]"
+        )
+        return new
+    except Exception as e:  # noqa: BLE001
+        err_console.print(f"[yellow]Fundamentals update failed ({type(e).__name__}: {str(e)[:80]}); using the figures as they were.[/]")
+        return current
 
 
 def update_sector_map(panels: Panels, cfg: MarketConfig, current: pd.DataFrame, market: str) -> pd.DataFrame:
@@ -705,7 +729,13 @@ def _main(args: argparse.Namespace) -> int:
     sector_map = sectors_mod.load_map(args.market)
     if args.update_sectors:
         sector_map = update_sector_map(panels, cfg, sector_map, args.market)
-    res = run_scans(panels, cfg, mode=args.mode, sector_map=sector_map)
+    fundamentals = fundamentals_mod.load_map(args.market)
+    lift = rating_mod.load_lift(args.market)
+    res = run_scans(panels, cfg, mode=args.mode, sector_map=sector_map, rate=True, fundamentals=fundamentals, lift=lift)
+    if args.update_fundamentals and len(res.watchlist.table):
+        new = update_fundamentals(res.watchlist.table.index.tolist(), cfg, fundamentals, args.market)
+        if new is not fundamentals:
+            res = dataclasses.replace(res, ratings=scans.rate_watchlist(panels, cfg, res.watchlist.table, new, lift))
     shown = render(res, cfg, universe, args, report)
     if args.csv:
         write_csv(args.csv, shown, res.leaders.as_of, _names(universe))

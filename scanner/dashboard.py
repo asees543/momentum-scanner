@@ -43,6 +43,21 @@ def _group_row(name: str, r) -> dict:
             "watchlist": int(r["watchlist"]), "trigger_bars": int(r["trigger_bars"]), "score": _f(r["score"], 1)}
 
 
+def _watchlist_order(index: pd.Index, ratings: pd.DataFrame | None) -> list:
+    """Best rating first; names without a rating after them, in their own order (closest to trigger)."""
+    if ratings is None or ratings.empty:
+        return list(index)
+    ranked = [s for s in ratings.index if s in index]
+    return ranked + [s for s in index if s not in set(ranked)]
+
+
+def _rating_item(ratings: pd.DataFrame | None, sym: str) -> dict | None:
+    if ratings is None or sym not in ratings.index or pd.isna(ratings.loc[sym, "rating"]):
+        return None
+    r = ratings.loc[sym]
+    return {"score": _f(r["rating"], 0), **{k: _f(r[k], 0) for k in ("momentum", "trend", "volatility", "multibagger", "fundamentals")}}
+
+
 def snapshot(res: ScanResults, cfg: MarketConfig, universe: pd.DataFrame, chart_url) -> dict:
     """JSON-ready view of one scan. Deterministic (no run timestamp), so an unchanged day gives an
     unchanged file and no commit."""
@@ -91,9 +106,14 @@ def snapshot(res: ScanResults, cfg: MarketConfig, universe: pd.DataFrame, chart_
              "adr_pct": _f(r["adr_pct"]), "vol_ratio": _f(r["vol_ratio"]), "setup_age": int(r["setup_age"]),
              "leader": {w: bool(r[f"led_{w}"]) for w in windows}, "returns": rets(r),
              "avg_value": money(r["avg_traded_value"], cfg.currency), "avg_value_raw": _f(r["avg_traded_value"], 0),
-             "flag": bool(r["flag_day_move"])}
-            for s, r in wl.iterrows()
+             "flag": bool(r["flag_day_move"]), "rating": _rating_item(res.ratings, s)}
+            for s, r in wl.loc[_watchlist_order(wl.index, res.ratings)].iterrows()
         ],
+        # What the rating is made of and how it did on our history (None where the watchlist was not rated).
+        "rating_note": None if res.ratings is None else {
+            "weights": cfg.rating.weights.model_dump(), "validation": res.rating_meta,
+            "with_fundamentals": int(res.ratings["fundamentals"].notna().sum()), "rated": int(len(res.ratings)),
+        },
         # Sector and industry strength (None where there is no sector map).
         "sectors": None if res.sectors is None else {
             "coverage": _f(100 * res.sectors.coverage, 1), "classified": res.sectors.classified, "liquid": res.sectors.liquid,
@@ -309,18 +329,60 @@ def _breakouts_table(snap: dict) -> str:
             + "</tr></thead><tbody>" + "".join(body) + "</tbody></table></div>")
 
 
+def _rating_cells(r: dict | None) -> str:
+    """Rating and its five factors; a factor Yahoo or the history could not give shows a dash."""
+    if not r:
+        return '<td data-v="-1">–</td>' + "<td>–</td>" * 5
+    cls = "pos" if (r["score"] or 0) >= 70 else "neg" if (r["score"] or 0) < 45 else ""
+    cells = "".join(f'<td data-v="{r[k] if r[k] is not None else -1}">{_num(r[k], "{:.0f}")}</td>'
+                    for k in ("momentum", "trend", "volatility", "multibagger", "fundamentals"))
+    return f'<td data-v="{r["score"]}" class="{cls}"><b>{_num(r["score"], "{:.0f}")}</b></td>' + cells
+
+
+def _rating_note(snap: dict, has_report: bool = False) -> str:
+    """What the rating is and, in plain numbers, whether it ranked outcomes on our history."""
+    note = snap.get("rating_note")
+    if not note:
+        return ""
+    w = note["weights"]
+    weights = ", ".join(f"{k} {int(round(100 * v))}%" for k, v in w.items())
+    out = (
+        "<p class=\"note\"><b>Rating</b> (0–100, best first) blends five factors: momentum (3M and 6M return rank among liquid names), "
+        "trend (six trend-template tests), volatility (ADR, tightness, planned risk against ADR), multibagger (how much the name looks like "
+        "past watchlist names that went on to double) and fundamentals (Yahoo's growth, margin, return on equity and debt, "
+        f"{note['with_fundamentals']} of {note['rated']} names have them; a name without them is rated on the other four). Weights: {weights}. "
+        "All weights and scales are assumptions.</p>"
+    )
+    v = note.get("validation")
+    if v:
+        ic = v["ic"]["rating"]["fwd"]
+        d = v["top_minus_bottom_fwd"]
+        out += (
+            f"<p class=\"note\"><b>History check</b> ({v['first']} to {v['last']}, {v['test_events']:,} later names the rating had not seen): "
+            f"the top-rated fifth of watchlist names had a 60-day return {abs(100 * d):.1f} points "
+            f"{'above' if d > 0 else 'below'} the bottom-rated fifth (rank correlation {ic:+.2f}). "
+            f"{'It ranked outcomes in that sample.' if d > 0 and ic > 0.05 else 'It did not rank outcomes in that sample.'} "
+            "Fundamentals could not be tested, and the data lacks stocks that were delisted, so treat the rating as a way to sort, not as evidence."
+            + (f' <a href="rating-{snap["market"]}.html">Full study</a>.' if has_report else "") + "</p>"
+        )
+    return out
+
+
 def _watchlist_table(snap: dict) -> str:
     rows = snap["watchlist"]
     if not rows:
         return '<p class="note">The watchlist is empty.</p>'
     ws = snap["windows"]
-    head = ["Symbol", "Name", "Close", "Trigger", "To trig", "Stop", "Risk %", "ADR %", "Vol/avg", "Leader", "Age"] + [w.upper() for w in ws] + ["Avg value"]
+    rated = any(r.get("rating") for r in rows)
+    head = (["Symbol", "Name"] + (["Rating", "Mom", "Trend", "Vol", "Multi", "Fund"] if rated else [])
+            + ["Close", "Trigger", "To trig", "Stop", "Risk %", "ADR %", "Vol/avg", "Leader", "Age"] + [w.upper() for w in ws] + ["Avg value"])
     body = []
     for r in rows:
         leader = " ".join(w.upper() for w in ws if r["leader"].get(w)) or "–"
         risk = _num(r["risk_pct"], "{:.1f}") + (' <span class="badge wide">wide</span>' if r["risk_wide"] else "")
         body.append(
             "<tr>" + _sym_cell(r) + f'<td class="name">{html.escape(r["name"])}</td>'
+            + (_rating_cells(r.get("rating")) if rated else "")
             + f'<td data-v="{r["close"]}">{_num(r["close"])}</td><td data-v="{r["trigger"]}"><b>{_num(r["trigger"])}</b></td>'
             + f'<td data-v="{r["to_trigger_pct"]}">{_num(r["to_trigger_pct"], "{:+.1f}%")}</td>'
             + f'<td data-v="{r["stop"]}">{_num(r["stop"])}</td><td data-v="{r["risk_pct"]}">{risk}</td>'
@@ -476,7 +538,7 @@ def _leader_lists_panels(snap: dict) -> str:
     return "".join(out)
 
 
-def _market_section(snap: dict, has_report: bool, first: bool) -> str:
+def _market_section(snap: dict, has_report: bool, first: bool, has_rating_report: bool = False) -> str:
     s = snap["summary"]
     day = datetime.strptime(snap["as_of"], "%Y-%m-%d").strftime("%a %d %b %Y")
     leaders = " / ".join(f"{w.upper()} {s['leaders'].get(w, 0)}" for w in snap["windows"])
@@ -499,9 +561,10 @@ def _market_section(snap: dict, has_report: bool, first: bool) -> str:
         + '<p class="note">Close above the trigger on at least 1.5× average volume, from a name on the previous '
           "session's watchlist. Stop = the breakout day's low. “stop &gt; ADR” = the stop is more than one average "
           "daily range away (SPEC would reject the trade).</p></div>"
-        + f'<div class="panel"><h2>Watchlist</h2>{_watchlist_table(snap)}'
-        + '<p class="note">Names that can break out next session, closest to their trigger first (click a column to '
-          "sort). Trigger = highest high of the last 10 sessions on the setup day; stop = latest low; ⚠ = a one-day "
+        + f'<div class="panel"><h2>Watchlist</h2>{_watchlist_table(snap)}{_rating_note(snap, has_rating_report)}'
+        + '<p class="note">Names that can break out next session, '
+          + ("best rated first" if any(r.get("rating") for r in snap["watchlist"]) else "closest to their trigger first")
+          + " (click a column to sort; \"To trig\" puts the closest to their trigger first). Trigger = highest high of the last 10 sessions on the setup day; stop = latest low; ⚠ = a one-day "
           "move beyond the flag threshold in the last 6 months.</p></div>"
         + _leader_lists_panels(snap) + "</section>"
     )
@@ -529,7 +592,8 @@ def build_site(out: Path, data_dir: Path = SITE_DATA, reports_dir: Path = REPORT
         f'<button data-target="{s["market"]}" aria-selected="{str(i == 0).lower()}">{html.escape(s["title"])}</button>'
         for i, s in enumerate(snaps)
     )
-    sections = "".join(_market_section(s, s["market"] in reports, i == 0) for i, s in enumerate(snaps))
+    rating_reports = {p.stem.removeprefix("rating-"): p for p in Path(reports_dir).glob("rating-*.md")}
+    sections = "".join(_market_section(s, s["market"] in reports, i == 0, s["market"] in rating_reports) for i, s in enumerate(snaps))
     body = ('<header><h1>Momentum scanner</h1><p>Qullamaggie-style momentum setups, updated after each market '
             "close.</p></header>"
             + (f'<nav class="tabs">{tabs}</nav>{sections}' if snaps else '<p class="note">No data yet.</p>'))
@@ -540,6 +604,12 @@ def build_site(out: Path, data_dir: Path = SITE_DATA, reports_dir: Path = REPORT
                f"{markdown_to_html(path.read_text())}</div>")
         target = out / f"backtest-{market}.html"
         target.write_text(_page(f"Backtest · {MARKET_TITLE.get(market, market)}", rep, generated))
+        written.append(target)
+    for market, path in rating_reports.items():
+        rep = (f'<header><p><a href="index.html">← Dashboard</a></p></header><div class="panel report">'
+               f"{markdown_to_html(path.read_text())}</div>")
+        target = out / f"rating-{market}.html"
+        target.write_text(_page(f"Setup rating study · {MARKET_TITLE.get(market, market)}", rep, generated))
         written.append(target)
     (out / ".nojekyll").write_text("")
     return written
