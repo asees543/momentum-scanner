@@ -800,7 +800,7 @@
   "rated": 43,
   "validation": {
    "first": "2022-11-21",
-   "generated": "2026-12-17",
+   "generated": "2026-12-18",
    "ic": {
     "momentum": {
      "fwd": -0.04376789098487872,
@@ -811,8 +811,12 @@
      "hit": -0.0041887634395354695
     },
     "rating": {
-     "fwd": -0.052328559147869,
-     "hit": -0.026137410524024206
+     "fwd": -0.09940303478049112,
+     "hit": -0.02302607986788237
+    },
+    "setup": {
+     "fwd": -0.12644932438096626,
+     "hit": 0.0026929705334494836
     },
     "trend": {
      "fwd": -0.171959996709565,
@@ -827,14 +831,15 @@
    "market": "india",
    "test_events": 1913,
    "test_hits": 133,
-   "top_minus_bottom_fwd": -0.01878854327568459,
-   "top_minus_bottom_hit": 0.0026109660574412524
+   "top_minus_bottom_fwd": -0.05106170264268014,
+   "top_minus_bottom_hit": -0.0026109660574412524
   },
   "weights": {
-   "fundamentals": 0.2,
-   "momentum": 0.25,
-   "multibagger": 0.2,
-   "trend": 0.2,
+   "fundamentals": 0.15,
+   "momentum": 0.2,
+   "multibagger": 0.15,
+   "setup": 0.2,
+   "trend": 0.15,
    "volatility": 0.15
   },
   "with_fundamentals": 43
@@ -3286,7 +3291,8 @@
     "fundamentals": 96.0,
     "momentum": 95.0,
     "multibagger": 87.0,
-    "score": 92.0,
+    "score": 81.0,
+    "setup": 41.0,
     "trend": 100.0,
     "volatility": 78.0
    },
@@ -3305,39 +3311,40 @@
    "vol_ratio": 0.56
   },
   {
-   "adr_pct": 4.35,
-   "avg_value": "₹33.6 Cr",
-   "avg_value_raw": 335701785.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:PGIL",
-   "close": 1643.8,
+   "adr_pct": 5.92,
+   "avg_value": "₹14.7 Cr",
+   "avg_value_raw": 146887164.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MACPOWER",
+   "close": 2525.1,
    "flag": false,
    "leader": {
-    "1m": false,
+    "1m": true,
     "3m": false,
     "6m": true
    },
-   "name": "Pearl Global Industries Limited",
+   "name": "Macpower CNC Machines Limited",
    "rating": {
-    "fundamentals": 81.0,
-    "momentum": 93.0,
-    "multibagger": 97.0,
-    "score": 84.0,
+    "fundamentals": 94.0,
+    "momentum": 94.0,
+    "multibagger": 39.0,
+    "score": 77.0,
+    "setup": 87.0,
     "trend": 100.0,
-    "volatility": 32.0
+    "volatility": 38.0
    },
    "returns": {
-    "1m": 0.2503,
-    "3m": 0.389,
-    "6m": 0.9744
+    "1m": 0.0933,
+    "3m": 0.3474,
+    "6m": 1.5227
    },
-   "risk_pct": 4.64,
+   "risk_pct": 10.74,
    "risk_wide": true,
-   "setup_age": 1,
-   "stop": 1575.8,
-   "symbol": "PGIL",
-   "to_trigger_pct": 0.52,
-   "trigger": 1652.4,
-   "vol_ratio": 0.91
+   "setup_age": 0,
+   "stop": 2469.4,
+   "symbol": "MACPOWER",
+   "to_trigger_pct": 9.56,
+   "trigger": 2766.4,
+   "vol_ratio": 0.46
   },
   {
    "adr_pct": 5.35,
@@ -3356,7 +3363,8 @@
     "fundamentals": 60.0,
     "momentum": 99.0,
     "multibagger": 88.0,
-    "score": 83.0,
+    "score": 76.0,
+    "setup": 49.0,
     "trend": 100.0,
     "volatility": 59.0
    },
@@ -3391,7 +3399,8 @@
     "fundamentals": 71.0,
     "momentum": 89.0,
     "multibagger": 90.0,
-    "score": 83.0,
+    "score": 75.0,
+    "setup": 49.0,
     "trend": 100.0,
     "volatility": 54.0
    },
@@ -3410,6 +3419,42 @@
    "vol_ratio": 0.28
   },
   {
+   "adr_pct": 4.75,
+   "avg_value": "₹5.4 Cr",
+   "avg_value_raw": 54225649.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:EIMCOELECO",
+   "close": 2786.4,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": true
+   },
+   "name": "Eimco Elecon (India) Limited",
+   "rating": {
+    "fundamentals": 90.0,
+    "momentum": 84.0,
+    "multibagger": 80.0,
+    "score": 75.0,
+    "setup": 68.0,
+    "trend": 100.0,
+    "volatility": 26.0
+   },
+   "returns": {
+    "1m": 0.0657,
+    "3m": 0.2339,
+    "6m": 0.723
+   },
+   "risk_pct": 8.11,
+   "risk_wide": true,
+   "setup_age": 4,
+   "stop": 2725.0,
+   "symbol": "EIMCOELECO",
+   "to_trigger_pct": 6.43,
+   "trigger": 2965.5,
+   "vol_ratio": 0.33
+  },
+  {
    "adr_pct": 6.6,
    "avg_value": "₹57.4 Cr",
    "avg_value_raw": 574201197.0,
@@ -3426,7 +3471,8 @@
     "fundamentals": 78.0,
     "momentum": 94.0,
     "multibagger": 81.0,
-    "score": 82.0,
+    "score": 74.0,
+    "setup": 48.0,
     "trend": 100.0,
     "volatility": 47.0
    },
@@ -3461,7 +3507,8 @@
     "fundamentals": 82.0,
     "momentum": 84.0,
     "multibagger": 73.0,
-    "score": 81.0,
+    "score": 72.0,
+    "setup": 41.0,
     "trend": 100.0,
     "volatility": 57.0
    },
@@ -3480,6 +3527,150 @@
    "vol_ratio": 1.16
   },
   {
+   "adr_pct": 4.91,
+   "avg_value": "₹82.7 Cr",
+   "avg_value_raw": 826986427.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:IGIL",
+   "close": 464.4,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "International Gemological Institute Lim…",
+   "rating": {
+    "fundamentals": 99.0,
+    "momentum": 78.0,
+    "multibagger": 49.0,
+    "score": 71.0,
+    "setup": 73.0,
+    "trend": 100.0,
+    "volatility": 25.0
+   },
+   "returns": {
+    "1m": 0.0708,
+    "3m": 0.4599,
+    "6m": 0.2668
+   },
+   "risk_pct": 11.34,
+   "risk_wide": true,
+   "setup_age": 2,
+   "stop": 449.8,
+   "symbol": "IGIL",
+   "to_trigger_pct": 9.25,
+   "trigger": 507.35,
+   "vol_ratio": 0.53
+  },
+  {
+   "adr_pct": 4.69,
+   "avg_value": "₹236.6 Cr",
+   "avg_value_raw": 2366213530.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:URBANCO",
+   "close": 191.35,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Urban Company Limited",
+   "rating": {
+    "fundamentals": 49.0,
+    "momentum": 72.0,
+    "multibagger": 61.0,
+    "score": 71.0,
+    "setup": 86.0,
+    "trend": 100.0,
+    "volatility": 52.0
+   },
+   "returns": {
+    "1m": 0.1144,
+    "3m": 0.114,
+    "6m": 0.4849
+   },
+   "risk_pct": 5.47,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 190.0,
+   "symbol": "URBANCO",
+   "to_trigger_pct": 5.04,
+   "trigger": 201.0,
+   "vol_ratio": 0.3
+  },
+  {
+   "adr_pct": 4.35,
+   "avg_value": "₹33.6 Cr",
+   "avg_value_raw": 335701785.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:PGIL",
+   "close": 1643.8,
+   "flag": false,
+   "leader": {
+    "1m": false,
+    "3m": false,
+    "6m": true
+   },
+   "name": "Pearl Global Industries Limited",
+   "rating": {
+    "fundamentals": 81.0,
+    "momentum": 93.0,
+    "multibagger": 97.0,
+    "score": 71.0,
+    "setup": 28.0,
+    "trend": 100.0,
+    "volatility": 32.0
+   },
+   "returns": {
+    "1m": 0.2503,
+    "3m": 0.389,
+    "6m": 0.9744
+   },
+   "risk_pct": 4.64,
+   "risk_wide": true,
+   "setup_age": 1,
+   "stop": 1575.8,
+   "symbol": "PGIL",
+   "to_trigger_pct": 0.52,
+   "trigger": 1652.4,
+   "vol_ratio": 0.91
+  },
+  {
+   "adr_pct": 5.05,
+   "avg_value": "₹5.7 Cr",
+   "avg_value_raw": 57322841.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:DBOL",
+   "close": 157.54,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Dhampur Bio Organics Limited",
+   "rating": {
+    "fundamentals": 66.0,
+    "momentum": 76.0,
+    "multibagger": 82.0,
+    "score": 71.0,
+    "setup": 65.0,
+    "trend": 100.0,
+    "volatility": 34.0
+   },
+   "returns": {
+    "1m": 0.12,
+    "3m": 0.2491,
+    "6m": 0.3716
+   },
+   "risk_pct": 6.64,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 155.0,
+   "symbol": "DBOL",
+   "to_trigger_pct": 5.38,
+   "trigger": 166.02,
+   "vol_ratio": 0.35
+  },
+  {
    "adr_pct": 5.24,
    "avg_value": "₹13.4 Cr",
    "avg_value_raw": 134488015.0,
@@ -3496,7 +3687,8 @@
     "fundamentals": 83.0,
     "momentum": 77.0,
     "multibagger": 89.0,
-    "score": 80.0,
+    "score": 70.0,
+    "setup": 38.0,
     "trend": 100.0,
     "volatility": 44.0
    },
@@ -3531,7 +3723,8 @@
     "fundamentals": 73.0,
     "momentum": 87.0,
     "multibagger": 85.0,
-    "score": 79.0,
+    "score": 70.0,
+    "setup": 38.0,
     "trend": 100.0,
     "volatility": 39.0
    },
@@ -3550,111 +3743,6 @@
    "vol_ratio": 0.68
   },
   {
-   "adr_pct": 4.75,
-   "avg_value": "₹5.4 Cr",
-   "avg_value_raw": 54225649.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:EIMCOELECO",
-   "close": 2786.4,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": true
-   },
-   "name": "Eimco Elecon (India) Limited",
-   "rating": {
-    "fundamentals": 90.0,
-    "momentum": 84.0,
-    "multibagger": 80.0,
-    "score": 79.0,
-    "trend": 100.0,
-    "volatility": 26.0
-   },
-   "returns": {
-    "1m": 0.0657,
-    "3m": 0.2339,
-    "6m": 0.723
-   },
-   "risk_pct": 8.11,
-   "risk_wide": true,
-   "setup_age": 4,
-   "stop": 2725.0,
-   "symbol": "EIMCOELECO",
-   "to_trigger_pct": 6.43,
-   "trigger": 2965.5,
-   "vol_ratio": 0.33
-  },
-  {
-   "adr_pct": 4.08,
-   "avg_value": "₹161.1 Cr",
-   "avg_value_raw": 1610577588.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:WELSPUNLIV",
-   "close": 292.3,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": true
-   },
-   "name": "Welspun Living Limited",
-   "rating": {
-    "fundamentals": 64.0,
-    "momentum": 93.0,
-    "multibagger": 93.0,
-    "score": 77.0,
-    "trend": 100.0,
-    "volatility": 18.0
-   },
-   "returns": {
-    "1m": 0.1876,
-    "3m": 0.4062,
-    "6m": 1.0051
-   },
-   "risk_pct": 6.54,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 283.05,
-   "symbol": "WELSPUNLIV",
-   "to_trigger_pct": 3.61,
-   "trigger": 302.85,
-   "vol_ratio": 0.52
-  },
-  {
-   "adr_pct": 5.92,
-   "avg_value": "₹14.7 Cr",
-   "avg_value_raw": 146887164.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MACPOWER",
-   "close": 2525.1,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": true
-   },
-   "name": "Macpower CNC Machines Limited",
-   "rating": {
-    "fundamentals": 94.0,
-    "momentum": 94.0,
-    "multibagger": 39.0,
-    "score": 76.0,
-    "trend": 100.0,
-    "volatility": 38.0
-   },
-   "returns": {
-    "1m": 0.0933,
-    "3m": 0.3474,
-    "6m": 1.5227
-   },
-   "risk_pct": 10.74,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 2469.4,
-   "symbol": "MACPOWER",
-   "to_trigger_pct": 9.56,
-   "trigger": 2766.4,
-   "vol_ratio": 0.46
-  },
-  {
    "adr_pct": 5.05,
    "avg_value": "₹10.6 Cr",
    "avg_value_raw": 105853437.0,
@@ -3671,7 +3759,8 @@
     "fundamentals": 76.0,
     "momentum": 70.0,
     "multibagger": 92.0,
-    "score": 74.0,
+    "score": 69.0,
+    "setup": 59.0,
     "trend": 100.0,
     "volatility": 20.0
    },
@@ -3690,214 +3779,40 @@
    "vol_ratio": 0.45
   },
   {
-   "adr_pct": 5.05,
-   "avg_value": "₹5.7 Cr",
-   "avg_value_raw": 57322841.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:DBOL",
-   "close": 157.54,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Dhampur Bio Organics Limited",
-   "rating": {
-    "fundamentals": 66.0,
-    "momentum": 76.0,
-    "multibagger": 82.0,
-    "score": 74.0,
-    "trend": 100.0,
-    "volatility": 34.0
-   },
-   "returns": {
-    "1m": 0.12,
-    "3m": 0.2491,
-    "6m": 0.3716
-   },
-   "risk_pct": 6.64,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 155.0,
-   "symbol": "DBOL",
-   "to_trigger_pct": 5.38,
-   "trigger": 166.02,
-   "vol_ratio": 0.35
-  },
-  {
-   "adr_pct": 4.91,
-   "avg_value": "₹82.7 Cr",
-   "avg_value_raw": 826986427.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:IGIL",
-   "close": 464.4,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "International Gemological Institute Lim…",
-   "rating": {
-    "fundamentals": 99.0,
-    "momentum": 78.0,
-    "multibagger": 49.0,
-    "score": 73.0,
-    "trend": 100.0,
-    "volatility": 25.0
-   },
-   "returns": {
-    "1m": 0.0708,
-    "3m": 0.4599,
-    "6m": 0.2668
-   },
-   "risk_pct": 11.34,
-   "risk_wide": true,
-   "setup_age": 2,
-   "stop": 449.8,
-   "symbol": "IGIL",
-   "to_trigger_pct": 9.25,
-   "trigger": 507.35,
-   "vol_ratio": 0.53
-  },
-  {
-   "adr_pct": 4.16,
-   "avg_value": "₹18.9 Cr",
-   "avg_value_raw": 188975946.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHARDAMOTR",
-   "close": 1130.7,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Sharda Motor Industries Limited",
-   "rating": {
-    "fundamentals": 91.0,
-    "momentum": 79.0,
-    "multibagger": 44.0,
-    "score": 72.0,
-    "trend": 100.0,
-    "volatility": 36.0
-   },
-   "returns": {
-    "1m": 0.1968,
-    "3m": 0.2694,
-    "6m": 0.3923
-   },
-   "risk_pct": 5.72,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 1116.7,
-   "symbol": "SHARDAMOTR",
-   "to_trigger_pct": 4.75,
-   "trigger": 1184.4,
-   "vol_ratio": 0.24
-  },
-  {
-   "adr_pct": 6.35,
-   "avg_value": "₹42.1 Cr",
-   "avg_value_raw": 421033761.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:KOPRAN",
-   "close": 302.75,
+   "adr_pct": 4.06,
+   "avg_value": "₹65.1 Cr",
+   "avg_value_raw": 650685421.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:JYOTICNC",
+   "close": 1164.0,
    "flag": false,
    "leader": {
     "1m": false,
-    "3m": true,
-    "6m": true
-   },
-   "name": "Kopran Limited",
-   "rating": {
-    "fundamentals": 65.0,
-    "momentum": 85.0,
-    "multibagger": 40.0,
-    "score": 72.0,
-    "trend": 100.0,
-    "volatility": 64.0
-   },
-   "returns": {
-    "1m": 0.1323,
-    "3m": 0.264,
-    "6m": 0.6629
-   },
-   "risk_pct": 3.46,
-   "risk_wide": false,
-   "setup_age": 3,
-   "stop": 301.0,
-   "symbol": "KOPRAN",
-   "to_trigger_pct": 2.99,
-   "trigger": 311.8,
-   "vol_ratio": 0.5
-  },
-  {
-   "adr_pct": 5.59,
-   "avg_value": "₹65.5 Cr",
-   "avg_value_raw": 654810736.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:GMMPFAUDLR",
-   "close": 1610.1,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": true
-   },
-   "name": "GMM Pfaudler Limited",
-   "rating": {
-    "fundamentals": 34.0,
-    "momentum": 89.0,
-    "multibagger": 66.0,
-    "score": 70.0,
-    "trend": 100.0,
-    "volatility": 49.0
-   },
-   "returns": {
-    "1m": 0.3399,
-    "3m": 0.2528,
-    "6m": 1.0536
-   },
-   "risk_pct": 5.6,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 1532.0,
-   "symbol": "GMMPFAUDLR",
-   "to_trigger_pct": 0.79,
-   "trigger": 1622.9,
-   "vol_ratio": 0.57
-  },
-  {
-   "adr_pct": 4.08,
-   "avg_value": "₹119.2 Cr",
-   "avg_value_raw": 1191605635.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:CYIENT",
-   "close": 1445.2,
-   "flag": false,
-   "leader": {
-    "1m": true,
     "3m": false,
-    "6m": false
+    "6m": true
    },
-   "name": "Cyient Limited",
+   "name": "Jyoti CNC Automation Limited",
    "rating": {
-    "fundamentals": 49.0,
-    "momentum": 86.0,
-    "multibagger": 63.0,
+    "fundamentals": 67.0,
+    "momentum": 77.0,
+    "multibagger": 68.0,
     "score": 69.0,
+    "setup": 82.0,
     "trend": 100.0,
-    "volatility": 31.0
+    "volatility": 14.0
    },
    "returns": {
-    "1m": 0.31,
-    "3m": 0.3304,
-    "6m": 0.5922
+    "1m": 0.0854,
+    "3m": 0.1223,
+    "6m": 0.6606
    },
-   "risk_pct": 4.25,
+   "risk_pct": 8.49,
    "risk_wide": true,
    "setup_age": 0,
-   "stop": 1420.4,
-   "symbol": "CYIENT",
-   "to_trigger_pct": 2.65,
-   "trigger": 1483.5,
-   "vol_ratio": 0.25
+   "stop": 1119.1,
+   "symbol": "JYOTICNC",
+   "to_trigger_pct": 5.06,
+   "trigger": 1222.9,
+   "vol_ratio": 0.54
   },
   {
    "adr_pct": 5.52,
@@ -3917,6 +3832,7 @@
     "momentum": 71.0,
     "multibagger": 27.0,
     "score": 69.0,
+    "setup": 74.0,
     "trend": 100.0,
     "volatility": 36.0
    },
@@ -3935,179 +3851,40 @@
    "vol_ratio": 0.34
   },
   {
-   "adr_pct": 4.0,
-   "avg_value": "₹415.7 Cr",
-   "avg_value_raw": 4156648576.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ANGELONE",
-   "close": 398.6,
+   "adr_pct": 4.08,
+   "avg_value": "₹161.1 Cr",
+   "avg_value_raw": 1610577588.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:WELSPUNLIV",
+   "close": 292.3,
    "flag": false,
    "leader": {
     "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Angel One Limited",
-   "rating": {
-    "fundamentals": 81.0,
-    "momentum": 70.0,
-    "multibagger": 55.0,
-    "score": 68.0,
-    "trend": 100.0,
-    "volatility": 24.0
-   },
-   "returns": {
-    "1m": 0.1449,
-    "3m": 0.3376,
-    "6m": 0.1446
-   },
-   "risk_pct": 5.25,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 389.3,
-   "symbol": "ANGELONE",
-   "to_trigger_pct": 3.07,
-   "trigger": 410.85,
-   "vol_ratio": 0.52
-  },
-  {
-   "adr_pct": 4.06,
-   "avg_value": "₹65.1 Cr",
-   "avg_value_raw": 650685421.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:JYOTICNC",
-   "close": 1164.0,
-   "flag": false,
-   "leader": {
-    "1m": false,
-    "3m": false,
+    "3m": true,
     "6m": true
    },
-   "name": "Jyoti CNC Automation Limited",
+   "name": "Welspun Living Limited",
    "rating": {
-    "fundamentals": 67.0,
-    "momentum": 77.0,
-    "multibagger": 68.0,
-    "score": 68.0,
+    "fundamentals": 64.0,
+    "momentum": 93.0,
+    "multibagger": 93.0,
+    "score": 67.0,
+    "setup": 38.0,
     "trend": 100.0,
-    "volatility": 14.0
+    "volatility": 18.0
    },
    "returns": {
-    "1m": 0.0854,
-    "3m": 0.1223,
-    "6m": 0.6606
+    "1m": 0.1876,
+    "3m": 0.4062,
+    "6m": 1.0051
    },
-   "risk_pct": 8.49,
+   "risk_pct": 6.54,
    "risk_wide": true,
    "setup_age": 0,
-   "stop": 1119.1,
-   "symbol": "JYOTICNC",
-   "to_trigger_pct": 5.06,
-   "trigger": 1222.9,
-   "vol_ratio": 0.54
-  },
-  {
-   "adr_pct": 4.69,
-   "avg_value": "₹236.6 Cr",
-   "avg_value_raw": 2366213530.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:URBANCO",
-   "close": 191.35,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Urban Company Limited",
-   "rating": {
-    "fundamentals": 49.0,
-    "momentum": 72.0,
-    "multibagger": 61.0,
-    "score": 68.0,
-    "trend": 100.0,
-    "volatility": 52.0
-   },
-   "returns": {
-    "1m": 0.1144,
-    "3m": 0.114,
-    "6m": 0.4849
-   },
-   "risk_pct": 5.47,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 190.0,
-   "symbol": "URBANCO",
-   "to_trigger_pct": 5.04,
-   "trigger": 201.0,
-   "vol_ratio": 0.3
-  },
-  {
-   "adr_pct": 6.47,
-   "avg_value": "₹65.8 Cr",
-   "avg_value_raw": 657985622.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:CHEMPLASTS",
-   "close": 325.05,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Chemplast Sanmar Limited",
-   "rating": {
-    "fundamentals": 36.0,
-    "momentum": 92.0,
-    "multibagger": 57.0,
-    "score": 66.0,
-    "trend": 100.0,
-    "volatility": 30.0
-   },
-   "returns": {
-    "1m": 0.3252,
-    "3m": 0.7982,
-    "6m": 0.5877
-   },
-   "risk_pct": 11.81,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 319.25,
-   "symbol": "CHEMPLASTS",
-   "to_trigger_pct": 11.37,
-   "trigger": 362.0,
-   "vol_ratio": 0.17
-  },
-  {
-   "adr_pct": 5.2,
-   "avg_value": "₹15.8 Cr",
-   "avg_value_raw": 157772425.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:UTTAMSUGAR",
-   "close": 376.5,
-   "flag": false,
-   "leader": {
-    "1m": false,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Uttam Sugar Mills Limited",
-   "rating": {
-    "fundamentals": 58.0,
-    "momentum": 85.0,
-    "multibagger": 44.0,
-    "score": 66.0,
-    "trend": 100.0,
-    "volatility": 28.0
-   },
-   "returns": {
-    "1m": 0.0189,
-    "3m": 0.3093,
-    "6m": 0.5899
-   },
-   "risk_pct": 12.81,
-   "risk_wide": true,
-   "setup_age": 3,
-   "stop": 371.45,
-   "symbol": "UTTAMSUGAR",
-   "to_trigger_pct": 13.15,
-   "trigger": 426.0,
-   "vol_ratio": 0.19
+   "stop": 283.05,
+   "symbol": "WELSPUNLIV",
+   "to_trigger_pct": 3.61,
+   "trigger": 302.85,
+   "vol_ratio": 0.52
   },
   {
    "adr_pct": 6.05,
@@ -4126,7 +3903,8 @@
     "fundamentals": 30.0,
     "momentum": 69.0,
     "multibagger": 51.0,
-    "score": 65.0,
+    "score": 67.0,
+    "setup": 69.0,
     "trend": 100.0,
     "volatility": 79.0
    },
@@ -4145,214 +3923,76 @@
    "vol_ratio": 0.06
   },
   {
-   "adr_pct": 5.12,
-   "avg_value": "₹157.9 Cr",
-   "avg_value_raw": 1579004585.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:COHANCE",
-   "close": 565.4,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Cohance Lifesciences Limited",
-   "rating": {
-    "fundamentals": 22.0,
-    "momentum": 74.0,
-    "multibagger": 95.0,
-    "score": 65.0,
-    "trend": 100.0,
-    "volatility": 21.0
-   },
-   "returns": {
-    "1m": 0.2356,
-    "3m": 0.252,
-    "6m": 0.3076
-   },
-   "risk_pct": 7.89,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 539.0,
-   "symbol": "COHANCE",
-   "to_trigger_pct": 3.49,
-   "trigger": 585.15,
-   "vol_ratio": 0.64
-  },
-  {
-   "adr_pct": 4.42,
-   "avg_value": "₹304.3 Cr",
-   "avg_value_raw": 3043412187.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:WOCKPHARMA",
-   "close": 2247.7,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Wockhardt Limited",
-   "rating": {
-    "fundamentals": 59.0,
-    "momentum": 53.0,
-    "multibagger": 74.0,
-    "score": 65.0,
-    "trend": 100.0,
-    "volatility": 35.0
-   },
-   "returns": {
-    "1m": 0.1213,
-    "3m": 0.0107,
-    "6m": 0.1712
-   },
-   "risk_pct": 14.99,
-   "risk_wide": true,
-   "setup_age": 3,
-   "stop": 2206.9,
-   "symbol": "WOCKPHARMA",
-   "to_trigger_pct": 15.5,
-   "trigger": 2596.0,
-   "vol_ratio": 0.65
-  },
-  {
-   "adr_pct": 5.35,
-   "avg_value": "₹49.6 Cr",
-   "avg_value_raw": 495932734.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:PDSL",
-   "close": 462.9,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "PDS Limited",
-   "rating": {
-    "fundamentals": 68.0,
-    "momentum": 81.0,
-    "multibagger": 38.0,
-    "score": 65.0,
-    "trend": 100.0,
-    "volatility": 22.0
-   },
-   "returns": {
-    "1m": 0.1125,
-    "3m": 0.3371,
-    "6m": 0.3791
-   },
-   "risk_pct": 13.83,
-   "risk_wide": true,
-   "setup_age": 3,
-   "stop": 440.35,
-   "symbol": "PDSL",
-   "to_trigger_pct": 10.39,
-   "trigger": 511.0,
-   "vol_ratio": 1.02
-  },
-  {
-   "adr_pct": 5.96,
-   "avg_value": "₹10.8 Cr",
-   "avg_value_raw": 108023157.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ALICON",
-   "close": 1033.8,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Alicon Castalloy Limited",
-   "rating": {
-    "fundamentals": 64.0,
-    "momentum": 89.0,
-    "multibagger": 20.0,
-    "score": 63.0,
-    "trend": 100.0,
-    "volatility": 26.0
-   },
-   "returns": {
-    "1m": 0.0701,
-    "3m": 0.4865,
-    "6m": 0.5646
-   },
-   "risk_pct": 11.79,
-   "risk_wide": true,
-   "setup_age": 2,
-   "stop": 968.3,
-   "symbol": "ALICON",
-   "to_trigger_pct": 6.18,
-   "trigger": 1097.7,
-   "vol_ratio": 0.62
-  },
-  {
-   "adr_pct": 5.44,
-   "avg_value": "₹148.0 Cr",
-   "avg_value_raw": 1480411524.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHUKRAMED",
-   "close": 110.11,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Shukra Medtech Limited",
-   "rating": {
-    "fundamentals": 98.0,
-    "momentum": 100.0,
-    "multibagger": 12.0,
-    "score": 63.0,
-    "trend": 17.0,
-    "volatility": 83.0
-   },
-   "returns": {
-    "1m": 0.339,
-    "3m": 1.0349,
-    "6m": null
-   },
-   "risk_pct": 2.53,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 108.67,
-   "symbol": "SHUKRAMED",
-   "to_trigger_pct": 1.25,
-   "trigger": 111.49,
-   "vol_ratio": 0.46
-  },
-  {
-   "adr_pct": 4.24,
-   "avg_value": "₹103.3 Cr",
-   "avg_value_raw": 1032991678.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:AEGISLOG",
-   "close": 1396.3,
+   "adr_pct": 5.2,
+   "avg_value": "₹15.8 Cr",
+   "avg_value_raw": 157772425.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:UTTAMSUGAR",
+   "close": 376.5,
    "flag": false,
    "leader": {
     "1m": false,
-    "3m": false,
-    "6m": true
+    "3m": true,
+    "6m": false
    },
-   "name": "Aegis Logistics Limited",
+   "name": "Uttam Sugar Mills Limited",
    "rating": {
-    "fundamentals": 75.0,
-    "momentum": 69.0,
-    "multibagger": 39.0,
-    "score": 62.0,
+    "fundamentals": 58.0,
+    "momentum": 85.0,
+    "multibagger": 44.0,
+    "score": 65.0,
+    "setup": 67.0,
     "trend": 100.0,
-    "volatility": 15.0
+    "volatility": 28.0
    },
    "returns": {
-    "1m": 0.137,
-    "3m": 0.1011,
-    "6m": 0.4166
+    "1m": 0.0189,
+    "3m": 0.3093,
+    "6m": 0.5899
    },
-   "risk_pct": 6.6,
+   "risk_pct": 12.81,
    "risk_wide": true,
-   "setup_age": 2,
-   "stop": 1340.6,
-   "symbol": "AEGISLOG",
-   "to_trigger_pct": 2.8,
-   "trigger": 1435.4,
-   "vol_ratio": 0.83
+   "setup_age": 3,
+   "stop": 371.45,
+   "symbol": "UTTAMSUGAR",
+   "to_trigger_pct": 13.15,
+   "trigger": 426.0,
+   "vol_ratio": 0.19
+  },
+  {
+   "adr_pct": 4.16,
+   "avg_value": "₹18.9 Cr",
+   "avg_value_raw": 188975946.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHARDAMOTR",
+   "close": 1130.7,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Sharda Motor Industries Limited",
+   "rating": {
+    "fundamentals": 91.0,
+    "momentum": 79.0,
+    "multibagger": 44.0,
+    "score": 65.0,
+    "setup": 41.0,
+    "trend": 100.0,
+    "volatility": 36.0
+   },
+   "returns": {
+    "1m": 0.1968,
+    "3m": 0.2694,
+    "6m": 0.3923
+   },
+   "risk_pct": 5.72,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 1116.7,
+   "symbol": "SHARDAMOTR",
+   "to_trigger_pct": 4.75,
+   "trigger": 1184.4,
+   "vol_ratio": 0.24
   },
   {
    "adr_pct": 5.42,
@@ -4371,7 +4011,8 @@
     "fundamentals": 48.0,
     "momentum": 87.0,
     "multibagger": 26.0,
-    "score": 62.0,
+    "score": 64.0,
+    "setup": 73.0,
     "trend": 100.0,
     "volatility": 36.0
    },
@@ -4390,6 +4031,114 @@
    "vol_ratio": 0.82
   },
   {
+   "adr_pct": 6.35,
+   "avg_value": "₹42.1 Cr",
+   "avg_value_raw": 421033761.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:KOPRAN",
+   "close": 302.75,
+   "flag": false,
+   "leader": {
+    "1m": false,
+    "3m": true,
+    "6m": true
+   },
+   "name": "Kopran Limited",
+   "rating": {
+    "fundamentals": 65.0,
+    "momentum": 85.0,
+    "multibagger": 40.0,
+    "score": 63.0,
+    "setup": 29.0,
+    "trend": 100.0,
+    "volatility": 64.0
+   },
+   "returns": {
+    "1m": 0.1323,
+    "3m": 0.264,
+    "6m": 0.6629
+   },
+   "risk_pct": 3.46,
+   "risk_wide": false,
+   "setup_age": 3,
+   "stop": 301.0,
+   "symbol": "KOPRAN",
+   "to_trigger_pct": 2.99,
+   "trigger": 311.8,
+   "vol_ratio": 0.5
+  },
+  {
+   "adr_pct": 5.12,
+   "avg_value": "₹157.9 Cr",
+   "avg_value_raw": 1579004585.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:COHANCE",
+   "close": 565.4,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Cohance Lifesciences Limited",
+   "rating": {
+    "fundamentals": 22.0,
+    "momentum": 74.0,
+    "multibagger": 95.0,
+    "score": 62.0,
+    "setup": 57.0,
+    "trend": 100.0,
+    "volatility": 21.0
+   },
+   "returns": {
+    "1m": 0.2356,
+    "3m": 0.252,
+    "6m": 0.3076
+   },
+   "risk_pct": 7.89,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 539.0,
+   "symbol": "COHANCE",
+   "to_trigger_pct": 3.49,
+   "trigger": 585.15,
+   "vol_ratio": 0.64
+  },
+  {
+   "adr_pct": 5.96,
+   "avg_value": "₹10.8 Cr",
+   "avg_value_raw": 108023157.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ALICON",
+   "close": 1033.8,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Alicon Castalloy Limited",
+   "rating": {
+    "fundamentals": 64.0,
+    "momentum": 89.0,
+    "multibagger": 20.0,
+    "score": 62.0,
+    "setup": 63.0,
+    "trend": 100.0,
+    "volatility": 26.0
+   },
+   "returns": {
+    "1m": 0.0701,
+    "3m": 0.4865,
+    "6m": 0.5646
+   },
+   "risk_pct": 11.79,
+   "risk_wide": true,
+   "setup_age": 2,
+   "stop": 968.3,
+   "symbol": "ALICON",
+   "to_trigger_pct": 6.18,
+   "trigger": 1097.7,
+   "vol_ratio": 0.62
+  },
+  {
    "adr_pct": 4.7,
    "avg_value": "₹7.9 Cr",
    "avg_value_raw": 78742540.0,
@@ -4406,7 +4155,8 @@
     "fundamentals": 80.0,
     "momentum": 54.0,
     "multibagger": 23.0,
-    "score": 60.0,
+    "score": 62.0,
+    "setup": 76.0,
     "trend": 100.0,
     "volatility": 37.0
    },
@@ -4425,41 +4175,6 @@
    "vol_ratio": 1.1
   },
   {
-   "adr_pct": 6.18,
-   "avg_value": "₹234.8 Cr",
-   "avg_value_raw": 2348405035.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:BBOX",
-   "close": 1025.45,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Black Box Limited",
-   "rating": {
-    "fundamentals": 71.0,
-    "momentum": 62.0,
-    "multibagger": 21.0,
-    "score": 59.0,
-    "trend": 100.0,
-    "volatility": 31.0
-   },
-   "returns": {
-    "1m": 0.1381,
-    "3m": 0.3302,
-    "6m": 0.0086
-   },
-   "risk_pct": 13.0,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 1013.5,
-   "symbol": "BBOX",
-   "to_trigger_pct": 13.61,
-   "trigger": 1165.0,
-   "vol_ratio": 0.21
-  },
-  {
    "adr_pct": 5.59,
    "avg_value": "₹90.5 Cr",
    "avg_value_raw": 904765426.0,
@@ -4476,7 +4191,8 @@
     "fundamentals": 68.0,
     "momentum": 60.0,
     "multibagger": 20.0,
-    "score": 57.0,
+    "score": 62.0,
+    "setup": 81.0,
     "trend": 83.0,
     "volatility": 54.0
    },
@@ -4495,6 +4211,222 @@
    "vol_ratio": 0.08
   },
   {
+   "adr_pct": 6.47,
+   "avg_value": "₹65.8 Cr",
+   "avg_value_raw": 657985622.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:CHEMPLASTS",
+   "close": 325.05,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Chemplast Sanmar Limited",
+   "rating": {
+    "fundamentals": 36.0,
+    "momentum": 92.0,
+    "multibagger": 57.0,
+    "score": 62.0,
+    "setup": 50.0,
+    "trend": 100.0,
+    "volatility": 30.0
+   },
+   "returns": {
+    "1m": 0.3252,
+    "3m": 0.7982,
+    "6m": 0.5877
+   },
+   "risk_pct": 11.81,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 319.25,
+   "symbol": "CHEMPLASTS",
+   "to_trigger_pct": 11.37,
+   "trigger": 362.0,
+   "vol_ratio": 0.17
+  },
+  {
+   "adr_pct": 5.59,
+   "avg_value": "₹65.5 Cr",
+   "avg_value_raw": 654810736.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:GMMPFAUDLR",
+   "close": 1610.1,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": true
+   },
+   "name": "GMM Pfaudler Limited",
+   "rating": {
+    "fundamentals": 34.0,
+    "momentum": 89.0,
+    "multibagger": 66.0,
+    "score": 62.0,
+    "setup": 32.0,
+    "trend": 100.0,
+    "volatility": 49.0
+   },
+   "returns": {
+    "1m": 0.3399,
+    "3m": 0.2528,
+    "6m": 1.0536
+   },
+   "risk_pct": 5.6,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 1532.0,
+   "symbol": "GMMPFAUDLR",
+   "to_trigger_pct": 0.79,
+   "trigger": 1622.9,
+   "vol_ratio": 0.57
+  },
+  {
+   "adr_pct": 4.0,
+   "avg_value": "₹415.7 Cr",
+   "avg_value_raw": 4156648576.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ANGELONE",
+   "close": 398.6,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Angel One Limited",
+   "rating": {
+    "fundamentals": 81.0,
+    "momentum": 70.0,
+    "multibagger": 55.0,
+    "score": 61.0,
+    "setup": 42.0,
+    "trend": 100.0,
+    "volatility": 24.0
+   },
+   "returns": {
+    "1m": 0.1449,
+    "3m": 0.3376,
+    "6m": 0.1446
+   },
+   "risk_pct": 5.25,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 389.3,
+   "symbol": "ANGELONE",
+   "to_trigger_pct": 3.07,
+   "trigger": 410.85,
+   "vol_ratio": 0.52
+  },
+  {
+   "adr_pct": 5.44,
+   "avg_value": "₹148.0 Cr",
+   "avg_value_raw": 1480411524.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHUKRAMED",
+   "close": 110.11,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Shukra Medtech Limited",
+   "rating": {
+    "fundamentals": 98.0,
+    "momentum": 100.0,
+    "multibagger": 12.0,
+    "score": 61.0,
+    "setup": 50.0,
+    "trend": 17.0,
+    "volatility": 83.0
+   },
+   "returns": {
+    "1m": 0.339,
+    "3m": 1.0349,
+    "6m": null
+   },
+   "risk_pct": 2.53,
+   "risk_wide": false,
+   "setup_age": 0,
+   "stop": 108.67,
+   "symbol": "SHUKRAMED",
+   "to_trigger_pct": 1.25,
+   "trigger": 111.49,
+   "vol_ratio": 0.46
+  },
+  {
+   "adr_pct": 4.08,
+   "avg_value": "₹119.2 Cr",
+   "avg_value_raw": 1191605635.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:CYIENT",
+   "close": 1445.2,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Cyient Limited",
+   "rating": {
+    "fundamentals": 49.0,
+    "momentum": 86.0,
+    "multibagger": 63.0,
+    "score": 61.0,
+    "setup": 37.0,
+    "trend": 100.0,
+    "volatility": 31.0
+   },
+   "returns": {
+    "1m": 0.31,
+    "3m": 0.3304,
+    "6m": 0.5922
+   },
+   "risk_pct": 4.25,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 1420.4,
+   "symbol": "CYIENT",
+   "to_trigger_pct": 2.65,
+   "trigger": 1483.5,
+   "vol_ratio": 0.25
+  },
+  {
+   "adr_pct": 5.35,
+   "avg_value": "₹49.6 Cr",
+   "avg_value_raw": 495932734.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:PDSL",
+   "close": 462.9,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "PDS Limited",
+   "rating": {
+    "fundamentals": 68.0,
+    "momentum": 81.0,
+    "multibagger": 38.0,
+    "score": 61.0,
+    "setup": 51.0,
+    "trend": 100.0,
+    "volatility": 22.0
+   },
+   "returns": {
+    "1m": 0.1125,
+    "3m": 0.3371,
+    "6m": 0.3791
+   },
+   "risk_pct": 13.83,
+   "risk_wide": true,
+   "setup_age": 3,
+   "stop": 440.35,
+   "symbol": "PDSL",
+   "to_trigger_pct": 10.39,
+   "trigger": 511.0,
+   "vol_ratio": 1.02
+  },
+  {
    "adr_pct": 7.46,
    "avg_value": "₹202.0 Cr",
    "avg_value_raw": 2020170635.0,
@@ -4511,7 +4443,8 @@
     "fundamentals": 37.0,
     "momentum": 74.0,
     "multibagger": 7.0,
-    "score": 54.0,
+    "score": 60.0,
+    "setup": 75.0,
     "trend": 67.0,
     "volatility": 92.0
    },
@@ -4530,74 +4463,112 @@
    "vol_ratio": 0.48
   },
   {
-   "adr_pct": 4.65,
-   "avg_value": "₹41.8 Cr",
-   "avg_value_raw": 417963495.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ACI",
-   "close": 554.8,
+   "adr_pct": 4.42,
+   "avg_value": "₹304.3 Cr",
+   "avg_value_raw": 3043412187.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:WOCKPHARMA",
+   "close": 2247.7,
    "flag": false,
    "leader": {
     "1m": true,
     "3m": false,
     "6m": false
    },
-   "name": "Archean Chemical Industries Limited",
+   "name": "Wockhardt Limited",
    "rating": {
-    "fundamentals": 63.0,
-    "momentum": 55.0,
-    "multibagger": 14.0,
-    "score": 49.0,
-    "trend": 67.0,
-    "volatility": 42.0
+    "fundamentals": 59.0,
+    "momentum": 53.0,
+    "multibagger": 74.0,
+    "score": 60.0,
+    "setup": 45.0,
+    "trend": 100.0,
+    "volatility": 35.0
    },
    "returns": {
-    "1m": 0.2505,
-    "3m": 0.1446,
-    "6m": 0.0519
+    "1m": 0.1213,
+    "3m": 0.0107,
+    "6m": 0.1712
    },
-   "risk_pct": 4.49,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 550.15,
-   "symbol": "ACI",
-   "to_trigger_pct": 3.82,
-   "trigger": 576.0,
-   "vol_ratio": 0.14
+   "risk_pct": 14.99,
+   "risk_wide": true,
+   "setup_age": 3,
+   "stop": 2206.9,
+   "symbol": "WOCKPHARMA",
+   "to_trigger_pct": 15.5,
+   "trigger": 2596.0,
+   "vol_ratio": 0.65
   },
   {
-   "adr_pct": 7.68,
-   "avg_value": "₹31.4 Cr",
-   "avg_value_raw": 314263467.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MOMSBELIEF",
-   "close": 298.3,
+   "adr_pct": 6.18,
+   "avg_value": "₹234.8 Cr",
+   "avg_value_raw": 2348405035.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:BBOX",
+   "close": 1025.45,
    "flag": false,
    "leader": {
     "1m": true,
-    "3m": false,
+    "3m": true,
     "6m": false
    },
-   "name": "Rays of Belief Limited",
+   "name": "Black Box Limited",
    "rating": {
-    "fundamentals": 82.0,
-    "momentum": 83.0,
-    "multibagger": 4.0,
-    "score": 48.0,
-    "trend": 17.0,
-    "volatility": 47.0
+    "fundamentals": 71.0,
+    "momentum": 62.0,
+    "multibagger": 21.0,
+    "score": 58.0,
+    "setup": 62.0,
+    "trend": 100.0,
+    "volatility": 31.0
    },
    "returns": {
-    "1m": 0.0583,
-    "3m": 0.3064,
-    "6m": null
+    "1m": 0.1381,
+    "3m": 0.3302,
+    "6m": 0.0086
    },
-   "risk_pct": 11.94,
+   "risk_pct": 13.0,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 1013.5,
+   "symbol": "BBOX",
+   "to_trigger_pct": 13.61,
+   "trigger": 1165.0,
+   "vol_ratio": 0.21
+  },
+  {
+   "adr_pct": 4.24,
+   "avg_value": "₹103.3 Cr",
+   "avg_value_raw": 1032991678.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:AEGISLOG",
+   "close": 1396.3,
+   "flag": false,
+   "leader": {
+    "1m": false,
+    "3m": false,
+    "6m": true
+   },
+   "name": "Aegis Logistics Limited",
+   "rating": {
+    "fundamentals": 75.0,
+    "momentum": 69.0,
+    "multibagger": 39.0,
+    "score": 57.0,
+    "setup": 42.0,
+    "trend": 100.0,
+    "volatility": 15.0
+   },
+   "returns": {
+    "1m": 0.137,
+    "3m": 0.1011,
+    "6m": 0.4166
+   },
+   "risk_pct": 6.6,
    "risk_wide": true,
    "setup_age": 2,
-   "stop": 295.0,
-   "symbol": "MOMSBELIEF",
-   "to_trigger_pct": 12.3,
-   "trigger": 335.0,
-   "vol_ratio": 0.71
+   "stop": 1340.6,
+   "symbol": "AEGISLOG",
+   "to_trigger_pct": 2.8,
+   "trigger": 1435.4,
+   "vol_ratio": 0.83
   },
   {
    "adr_pct": 5.48,
@@ -4616,7 +4587,8 @@
     "fundamentals": 75.0,
     "momentum": 75.0,
     "multibagger": 4.0,
-    "score": 44.0,
+    "score": 56.0,
+    "setup": 99.0,
     "trend": 17.0,
     "volatility": 44.0
    },
@@ -4635,6 +4607,42 @@
    "vol_ratio": 0.21
   },
   {
+   "adr_pct": 7.68,
+   "avg_value": "₹31.4 Cr",
+   "avg_value_raw": 314263467.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MOMSBELIEF",
+   "close": 298.3,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Rays of Belief Limited",
+   "rating": {
+    "fundamentals": 82.0,
+    "momentum": 83.0,
+    "multibagger": 4.0,
+    "score": 52.0,
+    "setup": 63.0,
+    "trend": 17.0,
+    "volatility": 47.0
+   },
+   "returns": {
+    "1m": 0.0583,
+    "3m": 0.3064,
+    "6m": null
+   },
+   "risk_pct": 11.94,
+   "risk_wide": true,
+   "setup_age": 2,
+   "stop": 295.0,
+   "symbol": "MOMSBELIEF",
+   "to_trigger_pct": 12.3,
+   "trigger": 335.0,
+   "vol_ratio": 0.71
+  },
+  {
    "adr_pct": 7.25,
    "avg_value": "₹387.0 Cr",
    "avg_value_raw": 3869534467.0,
@@ -4651,7 +4659,8 @@
     "fundamentals": 70.0,
     "momentum": 47.0,
     "multibagger": 1.0,
-    "score": 40.0,
+    "score": 51.0,
+    "setup": 90.0,
     "trend": 33.0,
     "volatility": 50.0
    },
@@ -4670,6 +4679,42 @@
    "vol_ratio": 0.3
   },
   {
+   "adr_pct": 4.65,
+   "avg_value": "₹41.8 Cr",
+   "avg_value_raw": 417963495.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ACI",
+   "close": 554.8,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Archean Chemical Industries Limited",
+   "rating": {
+    "fundamentals": 63.0,
+    "momentum": 55.0,
+    "multibagger": 14.0,
+    "score": 47.0,
+    "setup": 39.0,
+    "trend": 67.0,
+    "volatility": 42.0
+   },
+   "returns": {
+    "1m": 0.2505,
+    "3m": 0.1446,
+    "6m": 0.0519
+   },
+   "risk_pct": 4.49,
+   "risk_wide": false,
+   "setup_age": 0,
+   "stop": 550.15,
+   "symbol": "ACI",
+   "to_trigger_pct": 3.82,
+   "trigger": 576.0,
+   "vol_ratio": 0.14
+  },
+  {
    "adr_pct": 4.76,
    "avg_value": "₹75.7 Cr",
    "avg_value_raw": 757340264.0,
@@ -4686,7 +4731,8 @@
     "fundamentals": 53.0,
     "momentum": null,
     "multibagger": 6.0,
-    "score": 34.0,
+    "score": 38.0,
+    "setup": 44.0,
     "trend": 17.0,
     "volatility": 70.0
    },
@@ -4705,41 +4751,6 @@
    "vol_ratio": 0.4
   },
   {
-   "adr_pct": 4.34,
-   "avg_value": "₹433.9 Cr",
-   "avg_value_raw": 4338885202.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:POLICYBZR",
-   "close": 1206.0,
-   "flag": true,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "PB Fintech Limited",
-   "rating": {
-    "fundamentals": 86.0,
-    "momentum": 10.0,
-    "multibagger": 8.0,
-    "score": 33.0,
-    "trend": 33.0,
-    "volatility": 32.0
-   },
-   "returns": {
-    "1m": 0.1154,
-    "3m": -0.3395,
-    "6m": -0.2447
-   },
-   "risk_pct": 5.41,
-   "risk_wide": true,
-   "setup_age": 2,
-   "stop": 1199.8,
-   "symbol": "POLICYBZR",
-   "to_trigger_pct": 5.17,
-   "trigger": 1268.4,
-   "vol_ratio": 1.09
-  },
-  {
    "adr_pct": 5.09,
    "avg_value": "₹39.4 Cr",
    "avg_value_raw": 394245145.0,
@@ -4756,7 +4767,8 @@
     "fundamentals": 29.0,
     "momentum": 32.0,
     "multibagger": 6.0,
-    "score": 31.0,
+    "score": 30.0,
+    "setup": 18.0,
     "trend": 33.0,
     "volatility": 63.0
    },
@@ -4773,6 +4785,42 @@
    "to_trigger_pct": 2.93,
    "trigger": 104.85,
    "vol_ratio": 0.19
+  },
+  {
+   "adr_pct": 4.34,
+   "avg_value": "₹433.9 Cr",
+   "avg_value_raw": 4338885202.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:POLICYBZR",
+   "close": 1206.0,
+   "flag": true,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "PB Fintech Limited",
+   "rating": {
+    "fundamentals": 86.0,
+    "momentum": 10.0,
+    "multibagger": 8.0,
+    "score": 30.0,
+    "setup": 19.0,
+    "trend": 33.0,
+    "volatility": 32.0
+   },
+   "returns": {
+    "1m": 0.1154,
+    "3m": -0.3395,
+    "6m": -0.2447
+   },
+   "risk_pct": 5.41,
+   "risk_wide": true,
+   "setup_age": 2,
+   "stop": 1199.8,
+   "symbol": "POLICYBZR",
+   "to_trigger_pct": 5.17,
+   "trigger": 1268.4,
+   "vol_ratio": 1.09
   }
  ],
  "windows": [
