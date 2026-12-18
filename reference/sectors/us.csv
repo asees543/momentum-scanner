@@ -178,6 +178,7 @@ AVNW,Technology,Communication Equipment,2026-11-24,ok
 AVR,Healthcare,Medical Devices,2026-11-24,ok
 AVT,,,2026-11-24,none
 AVTX,Healthcare,Biotechnology,2026-11-24,ok
+AVZO,,,2026-12-18,none
 AXGN,Healthcare,Medical Devices,2026-11-24,ok
 AXON,Industrials,Aerospace & Defense,2026-11-24,ok
 AXSM,Healthcare,Biotechnology,2026-11-24,ok
@@ -196,6 +197,7 @@ BBW,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 BBWI,,,2026-11-27,none
 BCAX,Healthcare,Biotechnology,2026-11-24,ok
 BDC,Technology,Communication Equipment,2026-11-24,ok
+BDRX,,,2026-12-18,none
 BDSX,Healthcare,Diagnostics & Research,2026-11-24,ok
 BE,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 BEAM,Healthcare,Biotechnology,2026-11-24,ok
@@ -482,6 +484,7 @@ EDSA,Healthcare,Biotechnology,2026-11-24,ok
 EFOR,Technology,Information Technology Services,2026-11-24,ok
 EFXT,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 EGG,,,2026-12-10,none
+EGHT,,,2026-12-18,none
 EGO,Basic Materials,Gold,2026-11-24,ok
 EH,,,2026-12-16,none
 EHGO,Industrials,Business Equipment & Supplies,2026-11-24,ok
@@ -691,6 +694,7 @@ HUBG,,,2026-12-08,none
 HUBS,Technology,Software - Application,2026-11-24,ok
 HUCK,Technology,Software - Application,2026-11-24,ok
 HUM,,,2026-11-25,none
+HUN,,,2026-12-18,none
 HUT,Financial Services,Capital Markets,2026-11-24,ok
 HY,Industrials,Farm & Heavy Construction Machinery,2026-11-24,ok
 HYLN,Industrials,Electrical Equipment & Parts,2026-11-24,ok
@@ -724,6 +728,7 @@ IMUX,,,2026-12-07,none
 IMXI,Technology,Software - Infrastructure,2026-11-24,ok
 INBX,Healthcare,Biotechnology,2026-11-24,ok
 INDI,Technology,Semiconductors,2026-11-24,ok
+INDP,,,2026-12-18,none
 INFQ,Technology,Software - Infrastructure,2026-11-24,ok
 INGM,,,2026-11-25,none
 INHD,Basic Materials,Steel,2026-11-24,ok
@@ -771,6 +776,8 @@ JLHL,,,2026-12-07,none
 JMIA,Consumer Cyclical,Internet Retail,2026-11-24,ok
 JMKE,Consumer Cyclical,Restaurants,2026-11-24,ok
 JOBY,Industrials,Airports & Air Services,2026-11-24,ok
+JOUT,,,2026-12-18,none
+JUNS,,,2026-12-18,none
 KALU,Basic Materials,Aluminum,2026-11-24,ok
 KARD,Healthcare,Biotechnology,2026-11-24,ok
 KC,,,2026-11-24,none
@@ -908,6 +915,7 @@ MGTX,Healthcare,Biotechnology,2026-11-24,ok
 MH,Consumer Defensive,Education & Training Services,2026-11-24,ok
 MIR,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 MITK,Technology,Software - Application,2026-11-24,ok
+MITT,,,2026-12-18,none
 MKSI,Technology,Scientific & Technical Instruments,2026-11-24,ok
 MLCO,,,2026-12-15,none
 MLTX,Healthcare,Biotechnology,2026-11-24,ok
@@ -1046,6 +1054,7 @@ OFIX,Healthcare,Medical Devices,2026-11-24,ok
 OFRM,Consumer Defensive,Packaged Foods,2026-11-24,ok
 OGG,Basic Materials,Gold,2026-11-24,ok
 OI,Consumer Cyclical,Packaging & Containers,2026-11-24,ok
+OIG,,,2026-12-18,none
 OIS,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 OKLO,Utilities,Utilities - Independent Power Producers,2026-11-24,ok
 OKTA,Technology,Software - Infrastructure,2026-11-24,ok
@@ -1124,6 +1133,7 @@ PLUG,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 PLX,Healthcare,Biotechnology,2026-11-24,ok
 PLXS,Technology,Electronic Components,2026-11-24,ok
 PMTS,Financial Services,Credit Services,2026-11-24,ok
+PNNT,,,2026-12-18,none
 PNRG,,,2026-11-25,none
 PNTG,Healthcare,Medical Care Facilities,2026-11-24,ok
 POAS,Healthcare,Medical Devices,2026-11-24,ok
@@ -1143,6 +1153,7 @@ PRCH,Financial Services,Insurance - Property & Casualty,2026-11-24,ok
 PRCT,Healthcare,Medical Devices,2026-11-24,ok
 PRE,Consumer Defensive,Packaged Foods,2026-11-24,ok
 PRG,Industrials,Rental & Leasing Services,2026-11-24,ok
+PRGS,,,2026-12-18,none
 PRIM,Industrials,Engineering & Construction,2026-11-24,ok
 PRKS,Consumer Cyclical,Leisure,2026-11-24,ok
 PRLB,Industrials,Metal Fabrication,2026-11-24,ok
@@ -1391,6 +1402,7 @@ SVV,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 SWBI,,,2026-12-07,none
 SWKS,Technology,Semiconductors,2026-11-24,ok
 SWMR,Technology,Software - Infrastructure,2026-11-24,ok
+SWRD,,,2026-12-18,none
 SXI,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 SXTC,,,2026-12-04,none
 SYM,Industrials,Specialty Industrial Machinery,2026-11-24,ok
@@ -1426,11 +1438,13 @@ THRM,Consumer Cyclical,Auto Parts,2026-11-24,ok
 TIC,Industrials,Specialty Business Services,2026-11-24,ok
 TIGR,Financial Services,Capital Markets,2026-11-24,ok
 TITN,Industrials,Industrial Distribution,2026-11-24,ok
+TKLF,,,2026-12-18,none
 TKNO,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 TLN,Utilities,Utilities - Independent Power Producers,2026-11-24,ok
 TLRY,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 TLS,Technology,Software - Infrastructure,2026-11-24,ok
 TMC,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
+TMCI,,,2026-12-18,none
 TMDX,Healthcare,Medical Devices,2026-11-24,ok
 TMQ,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
 TNDM,Healthcare,Medical Devices,2026-11-24,ok
@@ -1556,6 +1570,7 @@ WCC,Industrials,Industrial Distribution,2026-11-24,ok
 WCT,Technology,Software - Application,2026-11-24,ok
 WDC,Technology,Computer Hardware,2026-11-24,ok
 WEST,Consumer Defensive,Packaged Foods,2026-11-24,ok
+WETO,,,2026-12-18,none
 WEYS,,,2026-11-24,none
 WFF,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 WGO,Consumer Cyclical,Recreational Vehicles,2026-11-24,ok
