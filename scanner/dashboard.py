@@ -330,11 +330,12 @@ def _breakouts_table(snap: dict) -> str:
 
 
 def _rating_cells(r: dict | None) -> str:
-    """Rating and its five factors; a factor Yahoo or the history could not give shows a dash."""
+    """Rating and its six factors; a factor Yahoo or the history could not give shows a dash. Snapshots saved before
+    the setup factor existed have no "setup" key: it shows a dash until the next real run writes a new snapshot."""
     if not r:
         return '<td data-v="-1">–</td>' + "<td>–</td>" * 6
     cls = "pos" if (r["score"] or 0) >= 70 else "neg" if (r["score"] or 0) < 45 else ""
-    cells = "".join(f'<td data-v="{r[k] if r[k] is not None else -1}">{_num(r[k], "{:.0f}")}</td>'
+    cells = "".join(f'<td data-v="{r.get(k) if r.get(k) is not None else -1}">{_num(r.get(k), "{:.0f}")}</td>'
                     for k in ("setup", "momentum", "trend", "volatility", "multibagger", "fundamentals"))
     return f'<td data-v="{r["score"]}" class="{cls}"><b>{_num(r["score"], "{:.0f}")}</b></td>' + cells
 
@@ -352,7 +353,7 @@ def _rating_note(snap: dict, has_report: bool = False) -> str:
         "rank among liquid names), "
         "trend (six trend-template tests), volatility (ADR, tightness, planned risk against ADR), multibagger (how much the name looks like "
         "past watchlist names that went on to double) and fundamentals (Yahoo's growth, margin, return on equity and debt, "
-        f"{note['with_fundamentals']} of {note['rated']} names have them; a name without them is rated on the other four). Weights: {weights}. "
+        f"{note['with_fundamentals']} of {note['rated']} names have them; a name without them is rated on the other five). Weights: {weights}. "
         "All weights and scales are assumptions.</p>"
     )
     v = note.get("validation")

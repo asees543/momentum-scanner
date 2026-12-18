@@ -315,6 +315,14 @@ def test_dashboard_lists_the_watchlist_best_rated_first_with_the_history_check(t
     assert "rating-us.html" in {w.name for w in written} and 'href="rating-us.html">Full study</a>' in (out / "index.html").read_text()
     assert "Setup rating study" in (out / "rating-us.html").read_text()
     (reports / "rating-us.md").unlink()
+    # a snapshot saved before the setup factor existed (rating dicts without "setup"): still builds, the Setup cell is a dash
+    prior = json.loads((data / "us.json").read_text())
+    for w in prior["watchlist"]:
+        w["rating"].pop("setup")
+    (data / "us.json").write_text(json.dumps(prior))
+    build_site(out, data, reports)
+    page = (out / "index.html").read_text()
+    assert "<b>88</b>" in page and '<td data-v="-1">–</td>' in page and "<b>40</b>" in page
     # no ratings (an old snapshot or an unrated run): the table has no rating columns and keeps the closest-to-trigger order
     old = json.loads((data / "us.json").read_text())
     for w in old["watchlist"]:
