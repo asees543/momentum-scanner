@@ -55,7 +55,7 @@ def _rating_item(ratings: pd.DataFrame | None, sym: str) -> dict | None:
     if ratings is None or sym not in ratings.index or pd.isna(ratings.loc[sym, "rating"]):
         return None
     r = ratings.loc[sym]
-    return {"score": _f(r["rating"], 0), **{k: _f(r[k], 0) for k in ("momentum", "trend", "volatility", "multibagger", "fundamentals")}}
+    return {"score": _f(r["rating"], 0), **{k: _f(r[k], 0) for k in ("momentum", "trend", "volatility", "multibagger", "fundamentals", "setup")}}
 
 
 def snapshot(res: ScanResults, cfg: MarketConfig, universe: pd.DataFrame, chart_url) -> dict:
@@ -332,10 +332,10 @@ def _breakouts_table(snap: dict) -> str:
 def _rating_cells(r: dict | None) -> str:
     """Rating and its five factors; a factor Yahoo or the history could not give shows a dash."""
     if not r:
-        return '<td data-v="-1">–</td>' + "<td>–</td>" * 5
+        return '<td data-v="-1">–</td>' + "<td>–</td>" * 6
     cls = "pos" if (r["score"] or 0) >= 70 else "neg" if (r["score"] or 0) < 45 else ""
     cells = "".join(f'<td data-v="{r[k] if r[k] is not None else -1}">{_num(r[k], "{:.0f}")}</td>'
-                    for k in ("momentum", "trend", "volatility", "multibagger", "fundamentals"))
+                    for k in ("setup", "momentum", "trend", "volatility", "multibagger", "fundamentals"))
     return f'<td data-v="{r["score"]}" class="{cls}"><b>{_num(r["score"], "{:.0f}")}</b></td>' + cells
 
 
@@ -347,7 +347,9 @@ def _rating_note(snap: dict, has_report: bool = False) -> str:
     w = note["weights"]
     weights = ", ".join(f"{k} {int(round(100 * v))}%" for k, v in w.items())
     out = (
-        "<p class=\"note\"><b>Rating</b> (0–100, best first) blends five factors: momentum (3M and 6M return rank among liquid names), "
+        "<p class=\"note\"><b>Rating</b> (0–100, best first) blends six factors: setup quality (a clean advance of 30% or more, then a clean "
+        "consolidation: shallow pullback, higher lows, volume drying up, range tightening, our setup rules holding), momentum (3M and 6M return "
+        "rank among liquid names), "
         "trend (six trend-template tests), volatility (ADR, tightness, planned risk against ADR), multibagger (how much the name looks like "
         "past watchlist names that went on to double) and fundamentals (Yahoo's growth, margin, return on equity and debt, "
         f"{note['with_fundamentals']} of {note['rated']} names have them; a name without them is rated on the other four). Weights: {weights}. "
@@ -374,7 +376,7 @@ def _watchlist_table(snap: dict) -> str:
         return '<p class="note">The watchlist is empty.</p>'
     ws = snap["windows"]
     rated = any(r.get("rating") for r in rows)
-    head = (["Symbol", "Name"] + (["Rating", "Mom", "Trend", "Vol", "Multi", "Fund"] if rated else [])
+    head = (["Symbol", "Name"] + (["Rating", "Setup", "Mom", "Trend", "Vol", "Multi", "Fund"] if rated else [])
             + ["Close", "Trigger", "To trig", "Stop", "Risk %", "ADR %", "Vol/avg", "Leader", "Age"] + [w.upper() for w in ws] + ["Avg value"])
     body = []
     for r in rows:

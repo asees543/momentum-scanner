@@ -1,6 +1,6 @@
 # Setup rating study · INDIA
 
-Generated 2026-12-17 by `python -m scanner.rating_study --market india`. **Information only, not investment advice.**
+Generated 2026-12-18 by `python -m scanner.rating_study --market india`. **Information only, not investment advice.**
 
 ## What was tested
 
@@ -22,7 +22,8 @@ Generated 2026-12-17 by `python -m scanner.rating_study --market india`. **Infor
 | trend | -0.172 | -0.038 |
 | volatility | -0.073 | -0.015 |
 | multibagger | +0.118 | -0.004 |
-| rating (without fundamentals) | -0.052 | -0.026 |
+| setup | -0.126 | +0.003 |
+| rating (without fundamentals) | -0.099 | -0.023 |
 
 Zero means no relationship; +0.05 to +0.10 is a weak one in this kind of data.
 
@@ -30,13 +31,13 @@ Zero means no relationship; +0.05 to +0.10 is a weak one in this kind of data.
 
 | Quintile | Events | Mean fwd | Median fwd | Share up | Multibagger rate |
 |---|---|---|---|---|---|
-| 1 | 383 | -0.9% | -1.1% | 47% | 6.8% |
-| 2 | 382 | -2.0% | -4.7% | 43% | 8.9% |
-| 3 | 383 | -3.0% | -7.3% | 37% | 7.8% |
-| 4 | 382 | -5.1% | -7.6% | 41% | 4.2% |
-| 5 | 383 | -2.8% | -6.6% | 41% | 7.0% |
+| 1 | 383 | +0.3% | -0.7% | 49% | 7.3% |
+| 2 | 382 | -1.2% | -3.1% | 45% | 9.9% |
+| 3 | 383 | -3.8% | -8.0% | 39% | 5.2% |
+| 4 | 382 | -4.3% | -6.9% | 40% | 5.2% |
+| 5 | 383 | -4.8% | -8.3% | 37% | 7.0% |
 
-Top minus bottom quintile: mean fwd -1.9 points, multibagger rate +0.3 points.
+Top minus bottom quintile: mean fwd -5.1 points, multibagger rate -0.3 points.
 
 ## The multibagger lift table (fitted on all labelled events, used by the live rating)
 

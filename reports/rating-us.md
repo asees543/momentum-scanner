@@ -1,6 +1,6 @@
 # Setup rating study · US
 
-Generated 2026-12-17 by `python -m scanner.rating_study --market us`. **Information only, not investment advice.**
+Generated 2026-12-18 by `python -m scanner.rating_study --market us`. **Information only, not investment advice.**
 
 ## What was tested
 
@@ -22,7 +22,8 @@ Generated 2026-12-17 by `python -m scanner.rating_study --market us`. **Informat
 | trend | -0.044 | -0.039 |
 | volatility | -0.088 | +0.011 |
 | multibagger | -0.155 | +0.016 |
-| rating (without fundamentals) | -0.124 | -0.017 |
+| setup | -0.009 | -0.003 |
+| rating (without fundamentals) | -0.118 | -0.018 |
 
 Zero means no relationship; +0.05 to +0.10 is a weak one in this kind of data.
 
@@ -30,13 +31,13 @@ Zero means no relationship; +0.05 to +0.10 is a weak one in this kind of data.
 
 | Quintile | Events | Mean fwd | Median fwd | Share up | Multibagger rate |
 |---|---|---|---|---|---|
-| 1 | 686 | +13.1% | +6.2% | 56% | 39.2% |
-| 2 | 686 | +10.1% | +4.9% | 55% | 36.0% |
-| 3 | 686 | +13.0% | +4.9% | 53% | 37.3% |
-| 4 | 686 | +9.0% | -2.1% | 48% | 36.2% |
-| 5 | 686 | -0.3% | -10.0% | 41% | 36.0% |
+| 1 | 686 | +11.4% | +6.2% | 56% | 38.5% |
+| 2 | 686 | +12.2% | +4.8% | 55% | 36.9% |
+| 3 | 686 | +13.3% | +4.0% | 54% | 36.7% |
+| 4 | 686 | +7.2% | -2.1% | 48% | 37.2% |
+| 5 | 686 | +0.8% | -9.7% | 42% | 35.4% |
 
-Top minus bottom quintile: mean fwd -13.5 points, multibagger rate -3.2 points.
+Top minus bottom quintile: mean fwd -10.7 points, multibagger rate -3.1 points.
 
 ## The multibagger lift table (fitted on all labelled events, used by the live rating)
 

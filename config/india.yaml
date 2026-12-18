@@ -184,11 +184,12 @@ sectors:
 # history whether the result ranks outcomes. Fundamentals are Yahoo's current figures, so they cannot be tested.
 rating:
   weights:
-    momentum: 0.25                 # (assumption) average of the 3M and 6M return percentile among liquid names
-    trend: 0.20                    # (assumption) share of six trend-template tests passed
+    momentum: 0.20                 # (assumption) average of the 3M and 6M return percentile among liquid names
+    trend: 0.15                    # (assumption) share of six trend-template tests passed
     volatility: 0.15               # (assumption) ADR, tightness of the last 5 sessions, planned risk against ADR
-    multibagger: 0.20              # (assumption) how much the name looks like past watchlist names that went on to double
-    fundamentals: 0.20             # (assumption) growth, margin, return on equity, debt (left out when Yahoo has no figures)
+    multibagger: 0.15              # (assumption) how much the name looks like past watchlist names that went on to double
+    fundamentals: 0.15             # (assumption) growth, margin, return on equity, debt (left out when Yahoo has no figures)
+    setup: 0.20                    # (user, 2026-12-18) setup quality: a clean advance of 30%+, then a clean consolidation
   sma_long: 200                    # (assumption, Minervini trend template) close above the 200-day SMA, 50 above 200, 200 rising
   rising_sessions: 22              # (assumption) the 200-day SMA is higher than 22 sessions ago
   high_window: 252                 # (assumption) 52-week high and low
@@ -218,3 +219,29 @@ rating:
   train_fraction: 0.6              # (assumption) test split: fit on the earliest 60% of labelled events, test on the rest
   bins: 5                          # (assumption) quintiles
   pseudo_count: 20                 # (assumption) shrinks a sparse bin's rate toward the base rate (events' worth)
+  # Setup quality (user asked 2026-12-18: "a clean increase of >30%, then a clean consolidation, and the rest of our setup rules").
+  # The consolidation high is the highest high of the last 60 sessions; the advance runs from the lowest low in the 67
+  # sessions before it. Seven parts, each scored 0-1 and averaged with the weights below.
+  sq_weights:
+    advance: 0.25                  # (assumption) size of the advance: nothing under +30%, rising to full at +100%
+    clean: 0.10                    # (assumption) how smooth the advance was (efficiency ratio of its daily path)
+    retrace: 0.15                  # (assumption) how shallow the pullback since the high is, as a share of the advance
+    lows: 0.15                     # (assumption) share of 5-session blocks in the consolidation with a higher low than the one before
+    volume: 0.10                   # (assumption) volume drying up in the consolidation against the advance
+    contract: 0.10                 # (assumption) the last 5 sessions' range tighter than the consolidation's average
+    rules: 0.15                    # (assumption) share of our three day-to-day setup rules holding today (higher lows, tight range, dry-up)
+  sq_peak_window: 60               # (assumption) ~3 months to find the consolidation high
+  sq_run_window: 67                # (assumption, Qullamaggie: the move comes over 1-3 months) the advance starts within 67 sessions of the high
+  sq_min_advance: 0.30             # (user) "a clean increase of more than 30%"
+  sq_adv_full: 1.00                # (assumption, Qullamaggie: 30-100%+) an advance of +100% or more scores full
+  sq_no_run_penalty: 0.5           # (assumption) with no 30% advance the whole factor is halved
+  sq_er_zero: 0.15                 # (assumption) efficiency ratio of 0.15 or less scores 0 ...
+  sq_er_full: 0.35                 # (assumption) ... and 0.35 or more scores 1 (a smooth daily climb)
+  sq_retrace_full: 0.25            # (assumption) a pullback of a quarter of the advance or less scores 1 ...
+  sq_retrace_zero: 0.50            # (assumption) ... and half of the advance or more scores 0
+  sq_vol_full: 0.60                # (assumption) consolidation volume at 0.6 x the advance's or less scores 1 ...
+  sq_vol_zero: 1.00                # (assumption) ... and equal to the advance's or more scores 0
+  sq_contract_full: 0.70           # (assumption) last 5 sessions' range at 0.7 x the consolidation's average or less scores 1 ...
+  sq_contract_zero: 1.00           # (assumption) ... and no tighter than the average scores 0
+  sq_min_base: 5                   # (assumption) fewer than 5 sessions since the high: the consolidation is not graded
+  sq_block: 5                      # (assumption) blocks of 5 sessions for the higher-lows test

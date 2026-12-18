@@ -50,6 +50,7 @@ def build_events(panels: Panels, cfg: MarketConfig, start_rows: int = START_ROWS
     close = hf.panels.close
     c = close[cols].to_numpy()
     low = hf.panels.low[cols].to_numpy()
+    high_a, vol_a = hf.panels.high[cols].to_numpy(), hf.panels.volume[cols].to_numpy()
     col_pos = {s: i for i, s in enumerate(cols)}
     n = len(close.index)
     mem = cfg.breakout.watchlist_memory_sessions
@@ -75,6 +76,12 @@ def build_events(panels: Panels, cfg: MarketConfig, start_rows: int = START_ROWS
         ev = pd.DataFrame({k: frames[k].iloc[t][syms].to_numpy() for k in
                            ("rs3", "rs6", "trend_pct", "adr", "tightness", "below_high", "vol_ratio", "ret_3m", "ret_6m")},
                           index=pd.RangeIndex(len(syms)))
+        sq = pd.DataFrame([rating.sq_one(c[:, k], high_a[:, k], low[:, k], vol_a[:, k], t, rc) for k in j], columns=rating.SQ_KEYS)
+        for k in rating.SQ_KEYS:
+            ev[k] = sq[k].to_numpy()
+        # share of our three day-to-day setup rules that hold on the watchlist day
+        rules = np.vstack([hf.sf.conditions[r].iloc[t][syms].astype(float).to_numpy() for r in rating.SQ_RULES])
+        ev["sq_rules"] = rules.mean(axis=0)
         ev["symbol"], ev["row"], ev["date"] = syms, t, close.index[t]
         ev["risk_pct"] = 100 * (trig - low[t, j]) / trig
         ev["fwd"], ev["peak"], ev["labelled"] = fwd, peak, labelled
@@ -122,7 +129,7 @@ def evaluate(train: pd.DataFrame, test: pd.DataFrame, cfg: MarketConfig) -> dict
     score = rating_of(test, cfg, lift)
     parts = rating.factor_table(test, test["risk_pct"], cfg, lift, None)
     ic = {name: {"fwd": spearman(parts[name], test["fwd"]), "hit": spearman(parts[name], test["hit"])} for name in
-          ("momentum", "trend", "volatility", "multibagger")}
+          ("momentum", "trend", "volatility", "multibagger", "setup")}
     ic["rating"] = {"fwd": spearman(score, test["fwd"]), "hit": spearman(score, test["hit"])}
     return {"lift": lift, "ic": ic, "quintiles": quintiles(test, score), "train": len(train), "test": len(test),
             "test_base_hit": float(test["hit"].mean()), "test_mean_fwd": float(test["fwd"].mean()),
@@ -163,7 +170,7 @@ def report(market: str, cfg: MarketConfig, events: pd.DataFrame, ev: dict, first
         "| Score | with fwd | with hit |",
         "|---|---|---|",
     ]
-    for name in ("momentum", "trend", "volatility", "multibagger", "rating"):
+    for name in ("momentum", "trend", "volatility", "multibagger", "setup", "rating"):
         lines.append(f"| {name}{' (without fundamentals)' if name == 'rating' else ''} | {f(ic[name]['fwd'])} | {f(ic[name]['hit'])} |")
     lines += ["", "Zero means no relationship; +0.05 to +0.10 is a weak one in this kind of data.", "",
               "## Outcomes by rating quintile (test events; 1 = lowest rated)", "",

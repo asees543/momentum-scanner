@@ -291,6 +291,19 @@ class RatingWeights(_Strict):
     volatility: float = Field(ge=0)
     multibagger: float = Field(ge=0)
     fundamentals: float = Field(ge=0)
+    setup: float = Field(ge=0)  # setup quality: a clean advance of 30%+, then a clean consolidation
+
+
+class SetupQualityWeights(_Strict):
+    """How the setup-quality factor weighs its seven parts (renormalised over the parts a name has)."""
+
+    advance: float = Field(ge=0)
+    clean: float = Field(ge=0)
+    retrace: float = Field(ge=0)
+    lows: float = Field(ge=0)
+    volume: float = Field(ge=0)
+    contract: float = Field(ge=0)
+    rules: float = Field(ge=0)
 
 
 class RatingConfig(_Strict):
@@ -332,6 +345,23 @@ class RatingConfig(_Strict):
     train_fraction: float = Field(gt=0, lt=1)  # earliest share of labelled events used to fit when testing
     bins: int = Field(ge=2)  # quantile bins per feature
     pseudo_count: float = Field(ge=0)  # shrinks a sparse bin's rate toward the base rate
+    # setup quality: the advance, then the consolidation (scanner/rating.py `setup_features`)
+    sq_weights: SetupQualityWeights
+    sq_peak_window: int = Field(ge=10)  # the consolidation high is the highest high of this many sessions
+    sq_run_window: int = Field(ge=10)  # the advance starts at the lowest low this many sessions before that high
+    sq_min_advance: float = Field(gt=0)  # advance needed for credit (0.30 = +30%)
+    sq_adv_full: float = Field(gt=0)  # advance scoring the full mark
+    sq_no_run_penalty: float = Field(ge=0, le=1)  # the factor is multiplied by this when the advance is under the minimum
+    sq_er_zero: float  # efficiency ratio of the advance scoring 0 ...
+    sq_er_full: float  # ... and 1
+    sq_retrace_full: float  # pullback / advance at or below this scores 1 ...
+    sq_retrace_zero: float  # ... and at or above this scores 0
+    sq_vol_full: float  # consolidation volume / advance volume at or below this scores 1 ...
+    sq_vol_zero: float  # ... and at or above this scores 0
+    sq_contract_full: float  # last-5-sessions range / consolidation average range at or below this scores 1 ...
+    sq_contract_zero: float  # ... and at or above this scores 0
+    sq_min_base: int = Field(ge=1)  # sessions since the high needed to grade the consolidation at all
+    sq_block: int = Field(ge=2)  # session blocks used to judge higher lows
 
 
 class MarketConfig(_Strict):

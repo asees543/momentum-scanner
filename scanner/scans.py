@@ -707,9 +707,13 @@ def rate_watchlist(panels: Panels, cfg: MarketConfig, watchlist: pd.DataFrame, f
                    lift: dict | None = None) -> pd.DataFrame:
     """Setup ratings for the names in `watchlist` (see scanner/rating.py), on the last session of `panels`."""
     rc = cfg.rating
-    p = panels.tail(max(rc.sma_long + rc.rising_sessions, rc.high_window) + 5)
-    frames = rating_mod.feature_frames(p, cfg, liquidity_frames(p, cfg.liquidity).liquid)
-    return rating_mod.rate(frames, watchlist, cfg, lift, fundamentals)
+    p = panels.tail(max(rc.sma_long + rc.rising_sessions, rc.high_window, rc.sq_peak_window + rc.sq_run_window) + 5)
+    liq = liquidity_frames(p, cfg.liquidity)
+    frames = rating_mod.feature_frames(p, cfg, liq.liquid)
+    sf = setup_frames(p, liq, leader_frames(p, liq, cfg.leaders, cfg.leaders.mode), cfg.setup)
+    sq = rating_mod.setup_features(p, watchlist.index, rc)
+    sq["sq_rules"] = pd.concat([sf.conditions[k].iloc[-1].reindex(watchlist.index) for k in rating_mod.SQ_RULES], axis=1).astype(float).mean(axis=1)
+    return rating_mod.rate(frames, watchlist, cfg, lift, fundamentals, sq)
 
 
 def run_scans(panels: Panels, cfg: MarketConfig, mode: Literal["fixed", "rank"] | None = None,
