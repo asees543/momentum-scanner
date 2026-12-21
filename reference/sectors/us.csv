@@ -51,6 +51,7 @@ AGL,Healthcare,Medical Care Facilities,2026-11-24,ok
 AGLT,Technology,Computer Hardware,2026-11-24,ok
 AGNT,Real Estate,Real Estate Services,2026-11-24,ok
 AGX,Industrials,Engineering & Construction,2026-11-24,ok
+AGXI,,,2026-12-21,none
 AHCO,Healthcare,Medical Devices,2026-11-24,ok
 AHT,Real Estate,REIT - Hotel & Motel,2026-11-24,ok
 AI,Technology,Software - Infrastructure,2026-11-24,ok
@@ -155,6 +156,7 @@ ASX,Technology,Semiconductors,2026-11-24,ok
 ASYS,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 ATEC,Healthcare,Medical Devices,2026-11-24,ok
 ATEN,Technology,Software - Infrastructure,2026-11-24,ok
+ATER,,,2026-12-21,none
 ATEX,Communication Services,Telecom Services,2026-11-24,ok
 ATI,Industrials,Metal Fabrication,2026-11-24,ok
 ATLC,Financial Services,Credit Services,2026-11-24,ok
@@ -386,6 +388,8 @@ CRTO,Communication Services,Advertising Agencies,2026-11-24,ok
 CRVS,Healthcare,Biotechnology,2026-11-24,ok
 CRWD,Technology,Software - Infrastructure,2026-11-24,ok
 CRWV,Technology,Software - Infrastructure,2026-11-24,ok
+CSAI,,,2026-12-21,none
+CSBR,,,2026-12-21,none
 CSGP,,,2026-11-24,none
 CSHR,,,2026-12-11,none
 CSIQ,Technology,Solar,2026-11-24,ok
@@ -489,6 +493,7 @@ EGO,Basic Materials,Gold,2026-11-24,ok
 EH,,,2026-12-16,none
 EHGO,Industrials,Business Equipment & Supplies,2026-11-24,ok
 EIKN,Healthcare,Biotechnology,2026-11-24,ok
+ELDN,,,2026-12-21,none
 ELE,Basic Materials,Gold,2026-11-24,ok
 ELF,Consumer Defensive,Household & Personal Products,2026-11-24,ok
 ELMT,Industrials,Aerospace & Defense,2026-11-24,ok
@@ -718,6 +723,7 @@ IESC,Industrials,Engineering & Construction,2026-11-24,ok
 ILMN,Healthcare,Diagnostics & Research,2026-11-24,ok
 ILPT,Real Estate,REIT - Industrial,2026-11-24,ok
 IMCR,Healthcare,Biotechnology,2026-11-24,ok
+IMMR,,,2026-12-21,none
 IMMX,Healthcare,Biotechnology,2026-11-24,ok
 IMNM,Healthcare,Biotechnology,2026-11-24,ok
 IMOS,Technology,Semiconductors,2026-11-24,ok
@@ -1058,6 +1064,7 @@ OIG,,,2026-12-18,none
 OIS,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 OKLO,Utilities,Utilities - Independent Power Producers,2026-11-24,ok
 OKTA,Technology,Software - Infrastructure,2026-11-24,ok
+OLB,,,2026-12-21,none
 OLED,,,2026-12-15,none
 OLMA,Healthcare,Biotechnology,2026-11-24,ok
 OLN,,,2026-11-25,none
@@ -1289,6 +1296,7 @@ SCSC,Technology,Electronics & Computer Distribution,2026-11-24,ok
 SCTX,Healthcare,Biotechnology,2026-11-24,ok
 SCZM,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
 SDGR,Healthcare,Health Information Services,2026-11-24,ok
+SDOT,,,2026-12-21,none
 SDRL,Energy,Oil & Gas Drilling,2026-11-24,ok
 SE,,,2026-11-25,none
 SEAT,Communication Services,Internet Content & Information,2026-11-24,ok
@@ -1394,6 +1402,7 @@ STVN,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
 STX,Technology,Computer Hardware,2026-11-24,ok
 SUPN,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 SUPV,Financial Services,Banks - Regional,2026-11-24,ok
+SVAQ,,,2026-12-21,none
 SVC,Real Estate,REIT - Hotel & Motel,2026-11-24,ok
 SVM,Basic Materials,Silver,2026-11-24,ok
 SVRA,Healthcare,Biotechnology,2026-11-24,ok
@@ -1516,6 +1525,7 @@ UUUU,Energy,Uranium,2026-11-24,ok
 UWMC,Financial Services,Mortgage Finance,2026-11-24,ok
 VAL,,,2026-11-24,none
 VBIO,,,2026-12-17,none
+VC,,,2026-12-21,none
 VCEL,Healthcare,Biotechnology,2026-11-24,ok
 VCIG,Industrials,Consulting Services,2026-11-24,ok
 VCX,Financial Services,Asset Management,2026-11-24,ok
@@ -1619,6 +1629,7 @@ XPON,,,2026-12-14,none
 XPRO,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 XRAY,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
 XRPN,Financial Services,Capital Markets,2026-11-24,ok
+XRX,,,2026-12-21,none
 XTLB,,,2026-12-11,none
 XTND,Technology,Computer Hardware,2026-11-24,ok
 XXI,Consumer Defensive,Education & Training Services,2026-11-24,ok
