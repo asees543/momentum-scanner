@@ -1,159 +1,156 @@
 {
- "as_of": "2026-12-21",
- "breakouts": [
-  {
-   "adr_pct": 4.71,
-   "avg_value": "₹9.1 Cr",
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SASKEN",
-   "close": 2333.6,
-   "flag": false,
-   "name": "Sasken Technologies Limited",
-   "returns": {
-    "1m": 0.2517,
-    "3m": 0.3128,
-    "6m": -0.1187
-   },
-   "risk_pct": 5.43,
-   "setup_age": 3,
-   "status": "too wide",
-   "stop": 2207.0,
-   "symbol": "SASKEN",
-   "trigger": 2256.0,
-   "vol_ratio": 2.71
-  }
- ],
+ "as_of": "2026-12-22",
+ "breakouts": [],
  "currency": "INR",
  "jack": {
   "items": [
    {
-    "adr_pct": 8.44,
-    "avg_value": "₹147.3 Cr",
-    "avg_value_raw": 1472539754.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:QUICKHEAL",
-    "close": 286.52,
-    "flag": false,
-    "name": "Quick Heal Technologies Limited",
-    "ours": "watchlist",
-    "returns": {
-     "1m": 0.9112,
-     "3m": 0.9428,
-     "6m": 0.5717
-    },
-    "stop": 286.52,
-    "symbol": "QUICKHEAL",
-    "trigger": 329.9
-   },
-   {
-    "adr_pct": 6.93,
-    "avg_value": "₹169.7 Cr",
-    "avg_value_raw": 1697376319.0,
+    "adr_pct": 7.04,
+    "avg_value": "₹172.0 Cr",
+    "avg_value_raw": 1719549664.0,
     "chart": "https://www.tradingview.com/chart/?symbol=NSE:GREAVESCOT",
-    "close": 354.2,
+    "close": 363.4,
     "flag": false,
     "name": "Greaves Cotton Limited",
     "ours": "watchlist",
     "returns": {
-     "1m": 0.3284,
-     "3m": 0.8295,
-     "6m": 0.8444
+     "1m": 0.3791,
+     "3m": 0.8902,
+     "6m": 0.8304
     },
-    "stop": 351.45,
+    "stop": 346.5,
     "symbol": "GREAVESCOT",
     "trigger": 399.7
    },
    {
-    "adr_pct": 5.43,
-    "avg_value": "₹154.7 Cr",
-    "avg_value_raw": 1546725893.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:RATNAVEER",
-    "close": 514.55,
-    "flag": false,
-    "name": "Ratnaveer Precision Engineering Limited",
-    "ours": "watchlist",
-    "returns": {
-     "1m": 0.3888,
-     "3m": 0.6566,
-     "6m": 1.7497
-    },
-    "stop": 508.9,
-    "symbol": "RATNAVEER",
-    "trigger": 534.5
-   },
-   {
-    "adr_pct": 6.4,
-    "avg_value": "₹183.0 Cr",
-    "avg_value_raw": 1830302497.0,
+    "adr_pct": 6.25,
+    "avg_value": "₹182.9 Cr",
+    "avg_value_raw": 1829358691.0,
     "chart": "https://www.tradingview.com/chart/?symbol=NSE:BBOX",
-    "close": 1122.6,
+    "close": 1120.1,
     "flag": false,
     "name": "Black Box Limited",
     "ours": "watchlist",
     "returns": {
-     "1m": 0.2757,
-     "3m": 0.5071,
-     "6m": 0.0774
+     "1m": 0.2344,
+     "3m": 0.3987,
+     "6m": 0.0949
     },
-    "stop": 1102.7,
+    "stop": 1103.0,
     "symbol": "BBOX",
     "trigger": 1165.0
    },
    {
-    "adr_pct": 4.69,
-    "avg_value": "₹587.9 Cr",
-    "avg_value_raw": 5879180139.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:CUPID",
-    "close": 431.7,
+    "adr_pct": 4.91,
+    "avg_value": "₹181.8 Cr",
+    "avg_value_raw": 1818428978.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:URBANCO",
+    "close": 198.58,
     "flag": false,
-    "name": "Cupid Limited",
+    "name": "Urban Company Limited",
+    "ours": "watchlist",
+    "returns": {
+     "1m": 0.128,
+     "3m": 0.1899,
+     "6m": 0.5258
+    },
+    "stop": 193.7,
+    "symbol": "URBANCO",
+    "trigger": 208.9
+   },
+   {
+    "adr_pct": 8.4,
+    "avg_value": "₹148.5 Cr",
+    "avg_value_raw": 1484545478.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:QUICKHEAL",
+    "close": 272.2,
+    "flag": false,
+    "name": "Quick Heal Technologies Limited",
     "ours": "leader",
     "returns": {
-     "1m": 0.1886,
-     "3m": 0.556,
-     "6m": 1.5516
+     "1m": 0.8549,
+     "3m": 0.8452,
+     "6m": 0.5232
     },
     "stop": null,
-    "symbol": "CUPID",
+    "symbol": "QUICKHEAL",
     "trigger": null
    },
    {
-    "adr_pct": 7.36,
-    "avg_value": "₹123.7 Cr",
-    "avg_value_raw": 1236788185.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:HUBTOWN",
-    "close": 276.83,
+    "adr_pct": 4.11,
+    "avg_value": "₹227.7 Cr",
+    "avg_value_raw": 2276942450.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:FORCEMOT",
+    "close": 26320.0,
     "flag": false,
-    "name": "Hubtown Limited",
+    "name": "FORCE MOTORS LTD",
     "ours": "leader",
     "returns": {
-     "1m": 0.6353,
-     "3m": 0.5109,
-     "6m": 0.3983
+     "1m": 0.2875,
+     "3m": 0.4866,
+     "6m": 0.4122
     },
     "stop": null,
-    "symbol": "HUBTOWN",
+    "symbol": "FORCEMOT",
     "trigger": null
    },
    {
-    "adr_pct": 5.55,
-    "avg_value": "₹216.0 Cr",
-    "avg_value_raw": 2160154985.0,
+    "adr_pct": 5.69,
+    "avg_value": "₹224.8 Cr",
+    "avg_value_raw": 2247994687.0,
     "chart": "https://www.tradingview.com/chart/?symbol=NSE:PARAS",
-    "close": 1613.4,
+    "close": 1642.0,
     "flag": false,
     "name": "Paras Defence and Space Technologies Li…",
     "ours": "leader",
     "returns": {
-     "1m": 0.2975,
-     "3m": 0.1102,
-     "6m": 0.2313
+     "1m": 0.2871,
+     "3m": 0.1438,
+     "6m": 0.1657
     },
     "stop": null,
     "symbol": "PARAS",
     "trigger": null
+   },
+   {
+    "adr_pct": 4.35,
+    "avg_value": "₹152.7 Cr",
+    "avg_value_raw": 1527337942.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:AEGISLOG",
+    "close": 1481.9,
+    "flag": false,
+    "name": "Aegis Logistics Limited",
+    "ours": "leader",
+    "returns": {
+     "1m": 0.2674,
+     "3m": 0.0948,
+     "6m": 0.4704
+    },
+    "stop": null,
+    "symbol": "AEGISLOG",
+    "trigger": null
+   },
+   {
+    "adr_pct": 4.09,
+    "avg_value": "₹403.8 Cr",
+    "avg_value_raw": 4037987685.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:DATAPATTNS",
+    "close": 5270.0,
+    "flag": false,
+    "name": "Data Patterns (India) Limited",
+    "ours": "leader",
+    "returns": {
+     "1m": 0.2813,
+     "3m": 0.0913,
+     "6m": 0.0929
+    },
+    "stop": null,
+    "symbol": "DATAPATTNS",
+    "trigger": null
    }
   ],
-  "ours": 63,
-  "passing": 17,
+  "ours": 65,
+  "passing": 13,
   "rule": "above 21 EMA, 50 & 200 SMA, ADR above 4%, 50-day value above ₹120.0 Cr"
  },
  "leader_lists": {
@@ -161,511 +158,595 @@
    "1m": [
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:QUICKHEAL",
-     "close": 286.52,
-     "day_value": "₹58.8 Cr",
-     "day_value_raw": 587783437.0,
+     "close": 272.2,
+     "day_value": "₹61.0 Cr",
+     "day_value_raw": 610433025.0,
      "flag": false,
      "name": "Quick Heal Technologies Limited",
      "returns": {
-      "1m": 0.9112,
-      "3m": 0.9428,
-      "6m": 0.5717
+      "1m": 0.8549,
+      "3m": 0.8452,
+      "6m": 0.5232
      },
      "symbol": "QUICKHEAL"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:HUBTOWN",
-     "close": 276.83,
-     "day_value": "₹299.2 Cr",
-     "day_value_raw": 2991982370.0,
-     "flag": false,
-     "name": "Hubtown Limited",
-     "returns": {
-      "1m": 0.6353,
-      "3m": 0.5109,
-      "6m": 0.3983
-     },
-     "symbol": "HUBTOWN"
-    },
-    {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHALPAINTS",
-     "close": 155.29,
-     "day_value": "₹285.0 Cr",
-     "day_value_raw": 2850127936.0,
-     "flag": false,
-     "name": "Shalimar Paints Limited",
-     "returns": {
-      "1m": 0.578,
-      "3m": 0.8175,
-      "6m": 2.0083
-     },
-     "symbol": "SHALPAINTS"
-    },
-    {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:SETL",
-     "close": 549.15,
-     "day_value": "₹83.4 Cr",
-     "day_value_raw": 833557568.0,
+     "close": 564.35,
+     "day_value": "₹60.2 Cr",
+     "day_value_raw": 601593688.0,
      "flag": false,
      "name": "Standard Engineering Technology Limited",
      "returns": {
-      "1m": 0.4986,
-      "3m": 0.2316,
-      "6m": 2.048
+      "1m": 0.5583,
+      "3m": 0.2055,
+      "6m": 2.0323
      },
      "symbol": "SETL"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:RATNAVEER",
-     "close": 514.55,
-     "day_value": "₹58.9 Cr",
-     "day_value_raw": 589361954.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:NELCAST",
+     "close": 214.64,
+     "day_value": "₹49.3 Cr",
+     "day_value_raw": 492706333.0,
      "flag": false,
-     "name": "Ratnaveer Precision Engineering Limited",
+     "name": "Nelcast Limited",
      "returns": {
-      "1m": 0.3888,
-      "3m": 0.6566,
-      "6m": 1.7497
+      "1m": 0.5137,
+      "3m": 0.9772,
+      "6m": 0.5645
      },
-     "symbol": "RATNAVEER"
+     "symbol": "NELCAST"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:BAJAJHCARE",
+     "close": 477.0,
+     "day_value": "₹90.2 Cr",
+     "day_value_raw": 901764207.0,
+     "flag": false,
+     "name": "Bajaj Healthcare Limited",
+     "returns": {
+      "1m": 0.4976,
+      "3m": 0.4279,
+      "6m": 0.5242
+     },
+     "symbol": "BAJAJHCARE"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:ZETWERK",
+     "close": 249.71,
+     "day_value": "₹94.4 Cr",
+     "day_value_raw": 943511032.0,
+     "flag": false,
+     "name": "Zetwerk Manufacturing Businesses Limited",
+     "returns": {
+      "1m": 0.4713,
+      "3m": null,
+      "6m": null
+     },
+     "symbol": "ZETWERK"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:JSWHL",
+     "close": 14743.0,
+     "day_value": "₹730.8 Cr",
+     "day_value_raw": 7308340988.0,
+     "flag": false,
+     "name": "JSW Holdings Limited",
+     "returns": {
+      "1m": 0.3901,
+      "3m": 0.2877,
+      "6m": 0.1721
+     },
+     "symbol": "JSWHL"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:GREAVESCOT",
+     "close": 363.4,
+     "day_value": "₹155.5 Cr",
+     "day_value_raw": 1554904265.0,
+     "flag": false,
+     "name": "Greaves Cotton Limited",
+     "returns": {
+      "1m": 0.3791,
+      "3m": 0.8902,
+      "6m": 0.8304
+     },
+     "symbol": "GREAVESCOT"
     },
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:IVALUE",
-     "close": 315.72,
-     "day_value": "₹599.1 Cr",
-     "day_value_raw": 5990644002.0,
+     "close": 321.28,
+     "day_value": "₹384.2 Cr",
+     "day_value_raw": 3842235055.0,
      "flag": false,
      "name": "Ivalue Infosolutions Limited",
      "returns": {
-      "1m": 0.3515,
-      "3m": 0.3932,
-      "6m": 0.1929
+      "1m": 0.3644,
+      "3m": 0.4385,
+      "6m": 0.1785
      },
      "symbol": "IVALUE"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:GOKEX",
-     "close": 950.85,
-     "day_value": "₹109.5 Cr",
-     "day_value_raw": 1095253660.0,
-     "flag": false,
-     "name": "Gokaldas Exports Limited",
-     "returns": {
-      "1m": 0.3332,
-      "3m": 0.2282,
-      "6m": 0.2127
-     },
-     "symbol": "GOKEX"
-    },
-    {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:GREAVESCOT",
-     "close": 354.2,
-     "day_value": "₹80.9 Cr",
-     "day_value_raw": 809003100.0,
-     "flag": false,
-     "name": "Greaves Cotton Limited",
-     "returns": {
-      "1m": 0.3284,
-      "3m": 0.8295,
-      "6m": 0.8444
-     },
-     "symbol": "GREAVESCOT"
-    },
-    {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:INDOMIM",
-     "close": 1569.1,
-     "day_value": "₹136.2 Cr",
-     "day_value_raw": 1361823438.0,
-     "flag": false,
-     "name": "INDO-MIM Limited",
-     "returns": {
-      "1m": 0.3013,
-      "3m": 0.5589,
-      "6m": null
-     },
-     "symbol": "INDOMIM"
-    },
-    {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:IDEAFORGE",
-     "close": 877.45,
-     "day_value": "₹82.7 Cr",
-     "day_value_raw": 827203715.0,
+     "close": 901.7,
+     "day_value": "₹63.4 Cr",
+     "day_value_raw": 634025855.0,
      "flag": false,
      "name": "Ideaforge Technology Limited",
      "returns": {
-      "1m": 0.3008,
-      "3m": 0.1802,
-      "6m": -0.046
+      "1m": 0.3228,
+      "3m": 0.2286,
+      "6m": -0.0319
      },
      "symbol": "IDEAFORGE"
     },
     {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:AVALON",
+     "close": 2346.8,
+     "day_value": "₹136.4 Cr",
+     "day_value_raw": 1364035286.0,
+     "flag": false,
+     "name": "Avalon Technologies Limited",
+     "returns": {
+      "1m": 0.3165,
+      "3m": 0.0363,
+      "6m": 0.3452
+     },
+     "symbol": "AVALON"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:FORCEMOT",
+     "close": 26320.0,
+     "day_value": "₹456.2 Cr",
+     "day_value_raw": 4562019280.0,
+     "flag": false,
+     "name": "FORCE MOTORS LTD",
+     "returns": {
+      "1m": 0.2875,
+      "3m": 0.4866,
+      "6m": 0.4122
+     },
+     "symbol": "FORCEMOT"
+    },
+    {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:PARAS",
-     "close": 1613.4,
-     "day_value": "₹847.9 Cr",
-     "day_value_raw": 8479106050.0,
+     "close": 1642.0,
+     "day_value": "₹503.3 Cr",
+     "day_value_raw": 5033495172.0,
      "flag": false,
      "name": "Paras Defence and Space Technologies Li…",
      "returns": {
-      "1m": 0.2975,
-      "3m": 0.1102,
-      "6m": 0.2313
+      "1m": 0.2871,
+      "3m": 0.1438,
+      "6m": 0.1657
      },
      "symbol": "PARAS"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:DATAPATTNS",
+     "close": 5270.0,
+     "day_value": "₹684.3 Cr",
+     "day_value_raw": 6843342690.0,
+     "flag": false,
+     "name": "Data Patterns (India) Limited",
+     "returns": {
+      "1m": 0.2813,
+      "3m": 0.0913,
+      "6m": 0.0929
+     },
+     "symbol": "DATAPATTNS"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:ARFIN",
+     "close": 116.7,
+     "day_value": "₹91.4 Cr",
+     "day_value_raw": 913920155.0,
+     "flag": false,
+     "name": "Arfin India Limited",
+     "returns": {
+      "1m": 0.2735,
+      "3m": 0.3573,
+      "6m": 0.1802
+     },
+     "symbol": "ARFIN"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:INOXINDIA",
+     "close": 2708.1,
+     "day_value": "₹86.1 Cr",
+     "day_value_raw": 861167707.0,
+     "flag": false,
+     "name": "INOX India Limited",
+     "returns": {
+      "1m": 0.2728,
+      "3m": 0.2054,
+      "6m": 0.4121
+     },
+     "symbol": "INOXINDIA"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:HEGAM",
+     "close": 335.2,
+     "day_value": "₹58.7 Cr",
+     "day_value_raw": 587305282.0,
+     "flag": true,
+     "name": "HEG Advanced Materials Limited",
+     "returns": {
+      "1m": 0.2675,
+      "3m": 0.4132,
+      "6m": -0.3697
+     },
+     "symbol": "HEGAM"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:AEGISLOG",
+     "close": 1481.9,
+     "day_value": "₹91.2 Cr",
+     "day_value_raw": 912328786.0,
+     "flag": false,
+     "name": "Aegis Logistics Limited",
+     "returns": {
+      "1m": 0.2674,
+      "3m": 0.0948,
+      "6m": 0.4704
+     },
+     "symbol": "AEGISLOG"
     }
    ],
    "3m": [
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:QUICKHEAL",
-     "close": 286.52,
-     "day_value": "₹58.8 Cr",
-     "day_value_raw": 587783437.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:NELCAST",
+     "close": 214.64,
+     "day_value": "₹49.3 Cr",
+     "day_value_raw": 492706333.0,
      "flag": false,
-     "name": "Quick Heal Technologies Limited",
+     "name": "Nelcast Limited",
      "returns": {
-      "1m": 0.9112,
-      "3m": 0.9428,
-      "6m": 0.5717
+      "1m": 0.5137,
+      "3m": 0.9772,
+      "6m": 0.5645
      },
-     "symbol": "QUICKHEAL"
+     "symbol": "NELCAST"
     },
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:GREAVESCOT",
-     "close": 354.2,
-     "day_value": "₹80.9 Cr",
-     "day_value_raw": 809003100.0,
+     "close": 363.4,
+     "day_value": "₹155.5 Cr",
+     "day_value_raw": 1554904265.0,
      "flag": false,
      "name": "Greaves Cotton Limited",
      "returns": {
-      "1m": 0.3284,
-      "3m": 0.8295,
-      "6m": 0.8444
+      "1m": 0.3791,
+      "3m": 0.8902,
+      "6m": 0.8304
      },
      "symbol": "GREAVESCOT"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHALPAINTS",
-     "close": 155.29,
-     "day_value": "₹285.0 Cr",
-     "day_value_raw": 2850127936.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:QUICKHEAL",
+     "close": 272.2,
+     "day_value": "₹61.0 Cr",
+     "day_value_raw": 610433025.0,
      "flag": false,
-     "name": "Shalimar Paints Limited",
+     "name": "Quick Heal Technologies Limited",
      "returns": {
-      "1m": 0.578,
-      "3m": 0.8175,
-      "6m": 2.0083
+      "1m": 0.8549,
+      "3m": 0.8452,
+      "6m": 0.5232
      },
-     "symbol": "SHALPAINTS"
+     "symbol": "QUICKHEAL"
     },
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:STYLEBAAZA",
-     "close": 693.9,
-     "day_value": "₹66.0 Cr",
-     "day_value_raw": 659905862.0,
+     "close": 634.05,
+     "day_value": "₹368.0 Cr",
+     "day_value_raw": 3679808016.0,
      "flag": false,
      "name": "Baazar Style Retail Limited",
      "returns": {
-      "1m": 0.2863,
-      "3m": 0.784,
-      "6m": 0.9905
+      "1m": 0.2094,
+      "3m": 0.6337,
+      "6m": 0.8456
      },
      "symbol": "STYLEBAAZA"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:RATNAVEER",
-     "close": 514.55,
-     "day_value": "₹58.9 Cr",
-     "day_value_raw": 589361954.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:IGIL",
+     "close": 474.75,
+     "day_value": "₹75.1 Cr",
+     "day_value_raw": 751378280.0,
      "flag": false,
-     "name": "Ratnaveer Precision Engineering Limited",
+     "name": "International Gemological Institute Lim…",
      "returns": {
-      "1m": 0.3888,
-      "3m": 0.6566,
-      "6m": 1.7497
+      "1m": 0.0856,
+      "3m": 0.5105,
+      "6m": 0.3345
      },
-     "symbol": "RATNAVEER"
+     "symbol": "IGIL"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:MARSONS",
-     "close": 205.44,
-     "day_value": "₹98.5 Cr",
-     "day_value_raw": 985443099.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:SYMBIOTEC",
+     "close": 1701.9,
+     "day_value": "₹56.5 Cr",
+     "day_value_raw": 565131220.0,
      "flag": false,
-     "name": "Marsons Limited",
+     "name": "Symbiotec Pharmalab Limited",
      "returns": {
-      "1m": 0.2468,
-      "3m": 0.6385,
-      "6m": 0.7487
+      "1m": 0.0605,
+      "3m": 0.5015,
+      "6m": null
      },
-     "symbol": "MARSONS"
+     "symbol": "SYMBIOTEC"
     },
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:INDOMIM",
-     "close": 1569.1,
-     "day_value": "₹136.2 Cr",
-     "day_value_raw": 1361823438.0,
+     "close": 1519.4,
+     "day_value": "₹108.2 Cr",
+     "day_value_raw": 1081619854.0,
      "flag": false,
      "name": "INDO-MIM Limited",
      "returns": {
-      "1m": 0.3013,
-      "3m": 0.5589,
+      "1m": 0.1827,
+      "3m": 0.4922,
       "6m": null
      },
      "symbol": "INDOMIM"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:CUPID",
-     "close": 431.7,
-     "day_value": "₹221.4 Cr",
-     "day_value_raw": 2214208789.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:FORCEMOT",
+     "close": 26320.0,
+     "day_value": "₹456.2 Cr",
+     "day_value_raw": 4562019280.0,
      "flag": false,
-     "name": "Cupid Limited",
+     "name": "FORCE MOTORS LTD",
      "returns": {
-      "1m": 0.1886,
-      "3m": 0.556,
-      "6m": 1.5516
+      "1m": 0.2875,
+      "3m": 0.4866,
+      "6m": 0.4122
      },
-     "symbol": "CUPID"
+     "symbol": "FORCEMOT"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:HUBTOWN",
-     "close": 276.83,
-     "day_value": "₹299.2 Cr",
-     "day_value_raw": 2991982370.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:PROTEAN",
+     "close": 721.35,
+     "day_value": "₹56.0 Cr",
+     "day_value_raw": 559789943.0,
      "flag": false,
-     "name": "Hubtown Limited",
+     "name": "Protean eGov Technologies Limited",
      "returns": {
-      "1m": 0.6353,
-      "3m": 0.5109,
-      "6m": 0.3983
+      "1m": 0.013,
+      "3m": 0.4651,
+      "6m": 0.1895
      },
-     "symbol": "HUBTOWN"
+     "symbol": "PROTEAN"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:BBOX",
-     "close": 1122.6,
-     "day_value": "₹212.1 Cr",
-     "day_value_raw": 2120951708.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHALPAINTS",
+     "close": 125.01,
+     "day_value": "₹505.3 Cr",
+     "day_value_raw": 5052745774.0,
      "flag": false,
-     "name": "Black Box Limited",
+     "name": "Shalimar Paints Limited",
      "returns": {
-      "1m": 0.2757,
-      "3m": 0.5071,
-      "6m": 0.0774
+      "1m": 0.2622,
+      "3m": 0.4582,
+      "6m": 1.306
      },
-     "symbol": "BBOX"
-    },
-    {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:IGIL",
-     "close": 460.85,
-     "day_value": "₹47.0 Cr",
-     "day_value_raw": 469553158.0,
-     "flag": false,
-     "name": "International Gemological Institute Lim…",
-     "returns": {
-      "1m": 0.0377,
-      "3m": 0.4809,
-      "6m": 0.2956
-     },
-     "symbol": "IGIL"
-    },
-    {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:PGIL",
-     "close": 1760.8,
-     "day_value": "₹61.0 Cr",
-     "day_value_raw": 610383098.0,
-     "flag": false,
-     "name": "Pearl Global Industries Limited",
-     "returns": {
-      "1m": 0.2446,
-      "3m": 0.4807,
-      "6m": 1.0198
-     },
-     "symbol": "PGIL"
+     "symbol": "SHALPAINTS"
     },
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:ROSSTECH",
-     "close": 1747.0,
-     "day_value": "₹73.3 Cr",
-     "day_value_raw": 733373130.0,
+     "close": 1755.7,
+     "day_value": "₹79.4 Cr",
+     "day_value_raw": 793802863.0,
      "flag": false,
      "name": "Rossell Techsys Limited",
      "returns": {
-      "1m": 0.1406,
-      "3m": 0.4479,
-      "6m": 0.6761
+      "1m": 0.127,
+      "3m": 0.4459,
+      "6m": 0.7085
      },
      "symbol": "ROSSTECH"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:PROTEAN",
-     "close": 710.85,
-     "day_value": "₹52.4 Cr",
-     "day_value_raw": 524312279.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:CUPID",
+     "close": 402.9,
+     "day_value": "₹914.6 Cr",
+     "day_value_raw": 9146321802.0,
      "flag": false,
-     "name": "Protean eGov Technologies Limited",
+     "name": "Cupid Limited",
      "returns": {
-      "1m": 0.0581,
-      "3m": 0.4426,
-      "6m": 0.1382
+      "1m": 0.101,
+      "3m": 0.4389,
+      "6m": 1.2773
      },
-     "symbol": "PROTEAN"
+     "symbol": "CUPID"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:IVALUE",
+     "close": 321.28,
+     "day_value": "₹384.2 Cr",
+     "day_value_raw": 3842235055.0,
+     "flag": false,
+     "name": "Ivalue Infosolutions Limited",
+     "returns": {
+      "1m": 0.3644,
+      "3m": 0.4385,
+      "6m": 0.1785
+     },
+     "symbol": "IVALUE"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:BAJAJHCARE",
+     "close": 477.0,
+     "day_value": "₹90.2 Cr",
+     "day_value_raw": 901764207.0,
+     "flag": false,
+     "name": "Bajaj Healthcare Limited",
+     "returns": {
+      "1m": 0.4976,
+      "3m": 0.4279,
+      "6m": 0.5242
+     },
+     "symbol": "BAJAJHCARE"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:RATNAVEER",
+     "close": 411.65,
+     "day_value": "₹144.4 Cr",
+     "day_value_raw": 1444260831.0,
+     "flag": false,
+     "name": "Ratnaveer Precision Engineering Limited",
+     "returns": {
+      "1m": 0.1214,
+      "3m": 0.4279,
+      "6m": 1.1782
+     },
+     "symbol": "RATNAVEER"
+    },
+    {
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:HEGAM",
+     "close": 335.2,
+     "day_value": "₹58.7 Cr",
+     "day_value_raw": 587305282.0,
+     "flag": true,
+     "name": "HEG Advanced Materials Limited",
+     "returns": {
+      "1m": 0.2675,
+      "3m": 0.4132,
+      "6m": -0.3697
+     },
+     "symbol": "HEGAM"
     }
    ],
    "6m": [
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:SETL",
-     "close": 549.15,
-     "day_value": "₹83.4 Cr",
-     "day_value_raw": 833557568.0,
+     "close": 564.35,
+     "day_value": "₹60.2 Cr",
+     "day_value_raw": 601593688.0,
      "flag": false,
      "name": "Standard Engineering Technology Limited",
      "returns": {
-      "1m": 0.4986,
-      "3m": 0.2316,
-      "6m": 2.048
+      "1m": 0.5583,
+      "3m": 0.2055,
+      "6m": 2.0323
      },
      "symbol": "SETL"
     },
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHALPAINTS",
-     "close": 155.29,
-     "day_value": "₹285.0 Cr",
-     "day_value_raw": 2850127936.0,
+     "close": 125.01,
+     "day_value": "₹505.3 Cr",
+     "day_value_raw": 5052745774.0,
      "flag": false,
      "name": "Shalimar Paints Limited",
      "returns": {
-      "1m": 0.578,
-      "3m": 0.8175,
-      "6m": 2.0083
+      "1m": 0.2622,
+      "3m": 0.4582,
+      "6m": 1.306
      },
      "symbol": "SHALPAINTS"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:RATNAVEER",
-     "close": 514.55,
-     "day_value": "₹58.9 Cr",
-     "day_value_raw": 589361954.0,
-     "flag": false,
-     "name": "Ratnaveer Precision Engineering Limited",
-     "returns": {
-      "1m": 0.3888,
-      "3m": 0.6566,
-      "6m": 1.7497
-     },
-     "symbol": "RATNAVEER"
-    },
-    {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:CUPID",
-     "close": 431.7,
-     "day_value": "₹221.4 Cr",
-     "day_value_raw": 2214208789.0,
+     "close": 402.9,
+     "day_value": "₹914.6 Cr",
+     "day_value_raw": 9146321802.0,
      "flag": false,
      "name": "Cupid Limited",
      "returns": {
-      "1m": 0.1886,
-      "3m": 0.556,
-      "6m": 1.5516
+      "1m": 0.101,
+      "3m": 0.4389,
+      "6m": 1.2773
      },
      "symbol": "CUPID"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:SSWL",
-     "close": 472.2,
-     "day_value": "₹55.3 Cr",
-     "day_value_raw": 553446746.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:RATNAVEER",
+     "close": 411.65,
+     "day_value": "₹144.4 Cr",
+     "day_value_raw": 1444260831.0,
      "flag": false,
-     "name": "Steel Strips Wheels Limited",
+     "name": "Ratnaveer Precision Engineering Limited",
      "returns": {
-      "1m": -0.1348,
-      "3m": 0.2639,
-      "6m": 1.0846
+      "1m": 0.1214,
+      "3m": 0.4279,
+      "6m": 1.1782
      },
-     "symbol": "SSWL"
+     "symbol": "RATNAVEER"
     },
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:DIACABS",
-     "close": 418.1,
-     "day_value": "₹92.5 Cr",
-     "day_value_raw": 925010725.0,
+     "close": 392.55,
+     "day_value": "₹152.7 Cr",
+     "day_value_raw": 1526750163.0,
      "flag": false,
      "name": "Diamond Power Infrastructure Limited",
      "returns": {
-      "1m": 0.1515,
-      "3m": 0.1895,
-      "6m": 1.0672
+      "1m": 0.0724,
+      "3m": 0.0637,
+      "6m": 0.8761
      },
      "symbol": "DIACABS"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:PGIL",
-     "close": 1760.8,
-     "day_value": "₹61.0 Cr",
-     "day_value_raw": 610383098.0,
-     "flag": false,
-     "name": "Pearl Global Industries Limited",
-     "returns": {
-      "1m": 0.2446,
-      "3m": 0.4807,
-      "6m": 1.0198
-     },
-     "symbol": "PGIL"
-    },
-    {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:STYLEBAAZA",
-     "close": 693.9,
-     "day_value": "₹66.0 Cr",
-     "day_value_raw": 659905862.0,
+     "close": 634.05,
+     "day_value": "₹368.0 Cr",
+     "day_value_raw": 3679808016.0,
      "flag": false,
      "name": "Baazar Style Retail Limited",
      "returns": {
-      "1m": 0.2863,
-      "3m": 0.784,
-      "6m": 0.9905
+      "1m": 0.2094,
+      "3m": 0.6337,
+      "6m": 0.8456
      },
      "symbol": "STYLEBAAZA"
     },
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:GREAVESCOT",
-     "close": 354.2,
-     "day_value": "₹80.9 Cr",
-     "day_value_raw": 809003100.0,
+     "close": 363.4,
+     "day_value": "₹155.5 Cr",
+     "day_value_raw": 1554904265.0,
      "flag": false,
      "name": "Greaves Cotton Limited",
      "returns": {
-      "1m": 0.3284,
-      "3m": 0.8295,
-      "6m": 0.8444
+      "1m": 0.3791,
+      "3m": 0.8902,
+      "6m": 0.8304
      },
      "symbol": "GREAVESCOT"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:AARTIPHARM",
-     "close": 1183.3,
-     "day_value": "₹51.8 Cr",
-     "day_value_raw": 517528109.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:SKYGOLD",
+     "close": 898.1,
+     "day_value": "₹88.6 Cr",
+     "day_value_raw": 885937008.0,
      "flag": false,
-     "name": "Aarti Pharmalabs Limited",
+     "name": "SKY GOLD AND DIAMONDS LIMITED",
      "returns": {
-      "1m": 0.1677,
-      "3m": 0.433,
-      "6m": 0.797
+      "1m": -0.0304,
+      "3m": 0.0854,
+      "6m": 0.7631
      },
-     "symbol": "AARTIPHARM"
+     "symbol": "SKYGOLD"
     },
     {
-     "chart": "https://www.tradingview.com/chart/?symbol=NSE:UNIMECH",
-     "close": 2027.1,
-     "day_value": "₹58.9 Cr",
-     "day_value_raw": 589150256.0,
+     "chart": "https://www.tradingview.com/chart/?symbol=NSE:KMEW",
+     "close": 728.45,
+     "day_value": "₹57.9 Cr",
+     "day_value_raw": 579338480.0,
      "flag": false,
-     "name": "Unimech Aerospace and Manufacturing Lim…",
+     "name": "Knowledge Marine & Engineering Works Li…",
      "returns": {
-      "1m": 0.1284,
-      "3m": 0.2927,
-      "6m": 0.7881
+      "1m": 0.0001,
+      "3m": 0.2694,
+      "6m": 0.7571
      },
-     "symbol": "UNIMECH"
+     "symbol": "KMEW"
     }
    ]
   },
@@ -673,7 +754,7 @@
  },
  "market": "india",
  "rating_note": {
-  "rated": 37,
+  "rated": 32,
   "validation": {
    "first": "2022-11-21",
    "generated": "2026-12-18",
@@ -718,187 +799,174 @@
    "trend": 0.15,
    "volatility": 0.15
   },
-  "with_fundamentals": 33
+  "with_fundamentals": 30
  },
  "sectors": {
-  "classified": 293,
-  "coverage": 92.1,
+  "classified": 308,
+  "coverage": 91.9,
   "industries": [
    {
-    "above_pct": 100.0,
-    "d_above": 20.0,
-    "leader_pct": 60.0,
-    "leaders": 3,
-    "median_ret": 0.2282,
-    "name": "Apparel Manufacturing",
-    "names": 5,
-    "score": 96.7,
-    "sector": "Consumer Cyclical",
-    "trigger_bars": 0,
-    "watchlist": 2
-   },
-   {
-    "above_pct": 100.0,
-    "d_above": 0.0,
-    "leader_pct": 33.3,
-    "leaders": 2,
-    "median_ret": 0.3462,
-    "name": "Textile Manufacturing",
-    "names": 6,
-    "score": 94.2,
-    "sector": "Consumer Cyclical",
+    "above_pct": 90.0,
+    "d_above": 10.0,
+    "leader_pct": 50.0,
+    "leaders": 5,
+    "median_ret": 0.111,
+    "name": "Aerospace & Defense",
+    "names": 10,
+    "score": 87.7,
+    "sector": "Industrials",
     "trigger_bars": 0,
     "watchlist": 1
    },
    {
+    "above_pct": 71.4,
+    "d_above": -28.6,
+    "leader_pct": 28.6,
+    "leaders": 2,
+    "median_ret": 0.2065,
+    "name": "Textile Manufacturing",
+    "names": 7,
+    "score": 86.0,
+    "sector": "Consumer Cyclical",
+    "trigger_bars": 0,
+    "watchlist": 2
+   },
+   {
+    "above_pct": 100.0,
+    "d_above": 0.0,
+    "leader_pct": 20.0,
+    "leaders": 1,
+    "median_ret": 0.1761,
+    "name": "Apparel Manufacturing",
+    "names": 5,
+    "score": 84.2,
+    "sector": "Consumer Cyclical",
+    "trigger_bars": 1,
+    "watchlist": 2
+   },
+   {
     "above_pct": 100.0,
     "d_above": 10.0,
-    "leader_pct": 30.0,
-    "leaders": 3,
-    "median_ret": 0.1588,
+    "leader_pct": 20.0,
+    "leaders": 2,
+    "median_ret": 0.1528,
     "name": "Metal Fabrication",
     "names": 10,
-    "score": 86.7,
+    "score": 82.5,
     "sector": "Industrials",
-    "trigger_bars": 3,
-    "watchlist": 4
-   },
-   {
-    "above_pct": 88.9,
-    "d_above": 11.1,
-    "leader_pct": 55.6,
-    "leaders": 5,
-    "median_ret": 0.0866,
-    "name": "Aerospace & Defense",
-    "names": 9,
-    "score": 85.0,
-    "sector": "Industrials",
-    "trigger_bars": 0,
-    "watchlist": 2
-   },
-   {
-    "above_pct": 66.7,
-    "d_above": 0.0,
-    "leader_pct": 33.3,
-    "leaders": 2,
-    "median_ret": 0.1782,
-    "name": "Information Technology Services",
-    "names": 6,
-    "score": 81.7,
-    "sector": "Technology",
-    "trigger_bars": 0,
-    "watchlist": 0
-   },
-   {
-    "above_pct": 73.7,
-    "d_above": 5.3,
-    "leader_pct": 26.3,
-    "leaders": 5,
-    "median_ret": 0.0258,
-    "name": "Specialty Industrial Machinery",
-    "names": 19,
-    "score": 68.3,
-    "sector": "Industrials",
-    "trigger_bars": 1,
-    "watchlist": 6
-   },
-   {
-    "above_pct": 66.7,
-    "d_above": -11.1,
-    "leader_pct": 11.1,
-    "leaders": 1,
-    "median_ret": 0.0974,
-    "name": "Real Estate - Development",
-    "names": 9,
-    "score": 60.8,
-    "sector": "Real Estate",
-    "trigger_bars": 0,
-    "watchlist": 0
-   },
-   {
-    "above_pct": 64.7,
-    "d_above": -5.9,
-    "leader_pct": 29.4,
-    "leaders": 5,
-    "median_ret": 0.0095,
-    "name": "Drug Manufacturers - Specialty & Generic",
-    "names": 17,
-    "score": 60.0,
-    "sector": "Healthcare",
-    "trigger_bars": 0,
-    "watchlist": 3
-   },
-   {
-    "above_pct": 60.0,
-    "d_above": 0.0,
-    "leader_pct": 20.0,
-    "leaders": 1,
-    "median_ret": 0.0591,
-    "name": "Chemicals",
-    "names": 5,
-    "score": 59.2,
-    "sector": "Basic Materials",
-    "trigger_bars": 1,
-    "watchlist": 2
-   },
-   {
-    "above_pct": 60.0,
-    "d_above": -40.0,
-    "leader_pct": 20.0,
-    "leaders": 1,
-    "median_ret": 0.0459,
-    "name": "Confectioners",
-    "names": 5,
-    "score": 57.5,
-    "sector": "Consumer Defensive",
-    "trigger_bars": 1,
-    "watchlist": 0
-   },
-   {
-    "above_pct": 50.0,
-    "d_above": 0.0,
-    "leader_pct": 16.7,
-    "leaders": 2,
-    "median_ret": 0.0631,
-    "name": "Auto Parts",
-    "names": 12,
-    "score": 55.0,
-    "sector": "Consumer Cyclical",
     "trigger_bars": 1,
     "watchlist": 2
    },
    {
     "above_pct": 71.4,
     "d_above": -14.3,
-    "leader_pct": 0.0,
-    "leaders": 0,
-    "median_ret": -0.0786,
-    "name": "Packaged Foods",
+    "leader_pct": 28.6,
+    "leaders": 2,
+    "median_ret": 0.148,
+    "name": "Information Technology Services",
     "names": 7,
-    "score": 40.8,
-    "sector": "Consumer Defensive",
+    "score": 80.7,
+    "sector": "Technology",
     "trigger_bars": 0,
     "watchlist": 1
    },
    {
+    "above_pct": 68.4,
+    "d_above": 5.3,
+    "leader_pct": 36.8,
+    "leaders": 7,
+    "median_ret": 0.1277,
+    "name": "Specialty Industrial Machinery",
+    "names": 19,
+    "score": 77.2,
+    "sector": "Industrials",
+    "trigger_bars": 0,
+    "watchlist": 6
+   },
+   {
+    "above_pct": 60.0,
+    "d_above": -20.0,
+    "leader_pct": 20.0,
+    "leaders": 1,
+    "median_ret": 0.08,
+    "name": "Confectioners",
+    "names": 5,
+    "score": 59.6,
+    "sector": "Consumer Defensive",
+    "trigger_bars": 0,
+    "watchlist": 0
+   },
+   {
+    "above_pct": 57.1,
+    "d_above": 0.0,
+    "leader_pct": 21.4,
+    "leaders": 3,
+    "median_ret": 0.0711,
+    "name": "Auto Parts",
+    "names": 14,
+    "score": 58.8,
+    "sector": "Consumer Cyclical",
+    "trigger_bars": 0,
+    "watchlist": 2
+   },
+   {
+    "above_pct": 68.8,
+    "d_above": 6.2,
+    "leader_pct": 18.8,
+    "leaders": 3,
+    "median_ret": -0.0243,
+    "name": "Drug Manufacturers - Specialty & Generic",
+    "names": 16,
+    "score": 56.1,
+    "sector": "Healthcare",
+    "trigger_bars": 0,
+    "watchlist": 3
+   },
+   {
+    "above_pct": 80.0,
+    "d_above": 10.0,
+    "leader_pct": 0.0,
+    "leaders": 0,
+    "median_ret": 0.0882,
+    "name": "Real Estate - Development",
+    "names": 10,
+    "score": 54.4,
+    "sector": "Real Estate",
+    "trigger_bars": 0,
+    "watchlist": 0
+   },
+   {
     "above_pct": 40.0,
+    "d_above": -20.0,
+    "leader_pct": 40.0,
+    "leaders": 2,
+    "median_ret": -0.0591,
+    "name": "Chemicals",
+    "names": 5,
+    "score": 52.6,
+    "sector": "Basic Materials",
+    "trigger_bars": 0,
+    "watchlist": 2
+   },
+   {
+    "above_pct": 60.0,
     "d_above": 0.0,
     "leader_pct": 20.0,
     "leaders": 1,
-    "median_ret": -0.1549,
+    "median_ret": -0.0551,
     "name": "Steel",
     "names": 5,
-    "score": 39.2,
+    "score": 52.6,
     "sector": "Basic Materials",
-    "trigger_bars": 1,
+    "trigger_bars": 0,
     "watchlist": 1
    },
    {
-    "above_pct": 35.7,
-    "d_above": -21.4,
-    "leader_pct": 14.3,
-    "leaders": 2,
-    "median_ret": -0.0426,
+    "above_pct": 28.6,
+    "d_above": -28.6,
+    "leader_pct": 7.1,
+    "leaders": 1,
+    "median_ret": -0.0417,
     "name": "Software - Application",
     "names": 14,
     "score": 33.3,
@@ -907,66 +975,53 @@
     "watchlist": 2
    },
    {
-    "above_pct": 40.0,
-    "d_above": 0.0,
+    "above_pct": 57.1,
+    "d_above": -14.3,
     "leader_pct": 0.0,
     "leaders": 0,
-    "median_ret": 0.0222,
-    "name": "Medical Care Facilities",
-    "names": 5,
-    "score": 31.7,
-    "sector": "Healthcare",
+    "median_ret": -0.0878,
+    "name": "Packaged Foods",
+    "names": 7,
+    "score": 28.9,
+    "sector": "Consumer Defensive",
     "trigger_bars": 0,
     "watchlist": 1
    },
    {
-    "above_pct": 46.2,
-    "d_above": -7.7,
-    "leader_pct": 7.7,
+    "above_pct": 46.7,
+    "d_above": 0.0,
+    "leader_pct": 6.7,
     "leaders": 1,
-    "median_ret": -0.183,
+    "median_ret": -0.1585,
     "name": "Electrical Equipment & Parts",
-    "names": 13,
-    "score": 30.0,
+    "names": 15,
+    "score": 26.3,
     "sector": "Industrials",
     "trigger_bars": 0,
-    "watchlist": 1
+    "watchlist": 0
    },
    {
-    "above_pct": 37.5,
-    "d_above": 0.0,
-    "leader_pct": 12.5,
+    "above_pct": 10.0,
+    "d_above": -20.0,
+    "leader_pct": 10.0,
     "leaders": 1,
-    "median_ret": -0.1865,
-    "name": "Solar",
-    "names": 8,
-    "score": 25.0,
-    "sector": "Technology",
+    "median_ret": -0.1079,
+    "name": "Luxury Goods",
+    "names": 10,
+    "score": 22.8,
+    "sector": "Consumer Cyclical",
     "trigger_bars": 0,
     "watchlist": 0
    },
    {
-    "above_pct": 27.3,
-    "d_above": 9.1,
-    "leader_pct": 0.0,
-    "leaders": 0,
-    "median_ret": -0.0808,
-    "name": "Luxury Goods",
-    "names": 11,
-    "score": 17.5,
-    "sector": "Consumer Cyclical",
-    "trigger_bars": 1,
-    "watchlist": 0
-   },
-   {
-    "above_pct": 38.5,
+    "above_pct": 41.7,
     "d_above": 0.0,
     "leader_pct": 0.0,
     "leaders": 0,
-    "median_ret": -0.1925,
+    "median_ret": -0.1396,
     "name": "Specialty Chemicals",
-    "names": 13,
-    "score": 14.2,
+    "names": 12,
+    "score": 21.1,
     "sector": "Basic Materials",
     "trigger_bars": 0,
     "watchlist": 0
@@ -974,908 +1029,394 @@
    {
     "above_pct": 25.0,
     "d_above": 0.0,
+    "leader_pct": 12.5,
+    "leaders": 1,
+    "median_ret": -0.2055,
+    "name": "Solar",
+    "names": 8,
+    "score": 20.2,
+    "sector": "Technology",
+    "trigger_bars": 0,
+    "watchlist": 0
+   },
+   {
+    "above_pct": 25.0,
+    "d_above": -6.2,
     "leader_pct": 6.2,
     "leaders": 1,
-    "median_ret": -0.1877,
+    "median_ret": -0.1888,
     "name": "Engineering & Construction",
     "names": 16,
-    "score": 13.3,
+    "score": 14.9,
     "sector": "Industrials",
     "trigger_bars": 0,
     "watchlist": 1
    }
   ],
-  "liquid": 318,
+  "liquid": 335,
   "sectors": [
    {
-    "above_pct": 63.3,
-    "d_above": -6.7,
-    "leader_pct": 20.0,
-    "leaders": 6,
-    "median_ret": 0.0276,
+    "above_pct": 58.2,
+    "d_above": -1.0,
+    "leader_pct": 17.3,
+    "leaders": 17,
+    "median_ret": 0.0351,
+    "name": "Industrials",
+    "names": 98,
+    "score": 81.5,
+    "trigger_bars": 1,
+    "watchlist": 11
+   },
+   {
+    "above_pct": 51.8,
+    "d_above": -12.5,
+    "leader_pct": 16.1,
+    "leaders": 9,
+    "median_ret": 0.0379,
+    "name": "Consumer Cyclical",
+    "names": 56,
+    "score": 74.1,
+    "trigger_bars": 1,
+    "watchlist": 7
+   },
+   {
+    "above_pct": 65.0,
+    "d_above": -15.0,
+    "leader_pct": 15.0,
+    "leaders": 3,
+    "median_ret": 0.021,
+    "name": "Consumer Defensive",
+    "names": 20,
+    "score": 70.4,
+    "trigger_bars": 0,
+    "watchlist": 2
+   },
+   {
+    "above_pct": 81.8,
+    "d_above": 9.1,
+    "leader_pct": 0.0,
+    "leaders": 0,
+    "median_ret": 0.0882,
+    "name": "Real Estate",
+    "names": 11,
+    "score": 70.4,
+    "trigger_bars": 0,
+    "watchlist": 0
+   },
+   {
+    "above_pct": 64.3,
+    "d_above": 7.1,
+    "leader_pct": 14.3,
+    "leaders": 4,
+    "median_ret": 0.0122,
     "name": "Healthcare",
-    "names": 30,
-    "score": 85.2,
+    "names": 28,
+    "score": 59.3,
     "trigger_bars": 0,
     "watchlist": 5
    },
    {
-    "above_pct": 61.1,
-    "d_above": 5.6,
-    "leader_pct": 14.8,
-    "leaders": 8,
-    "median_ret": 0.0547,
-    "name": "Consumer Cyclical",
-    "names": 54,
-    "score": 75.9,
-    "trigger_bars": 2,
-    "watchlist": 6
+    "above_pct": 46.9,
+    "d_above": -3.1,
+    "leader_pct": 15.6,
+    "leaders": 5,
+    "median_ret": -0.0956,
+    "name": "Basic Materials",
+    "names": 32,
+    "score": 48.1,
+    "trigger_bars": 0,
+    "watchlist": 3
    },
    {
-    "above_pct": 70.0,
-    "d_above": -10.0,
-    "leader_pct": 10.0,
+    "above_pct": 33.3,
+    "d_above": -16.7,
+    "leader_pct": 16.7,
     "leaders": 1,
-    "median_ret": 0.0974,
-    "name": "Real Estate",
-    "names": 10,
-    "score": 74.1,
+    "median_ret": -0.1063,
+    "name": "Energy",
+    "names": 6,
+    "score": 44.4,
     "trigger_bars": 0,
     "watchlist": 0
    },
    {
-    "above_pct": 61.1,
-    "d_above": 2.2,
-    "leader_pct": 17.8,
-    "leaders": 16,
-    "median_ret": 0.0255,
-    "name": "Industrials",
-    "names": 90,
-    "score": 72.2,
-    "trigger_bars": 5,
-    "watchlist": 15
-   },
-   {
-    "above_pct": 70.6,
-    "d_above": -11.8,
-    "leader_pct": 11.8,
-    "leaders": 2,
-    "median_ret": 0.0037,
-    "name": "Consumer Defensive",
-    "names": 17,
-    "score": 66.7,
-    "trigger_bars": 1,
-    "watchlist": 2
-   },
-   {
-    "above_pct": 38.5,
-    "d_above": -7.7,
-    "leader_pct": 12.8,
+    "above_pct": 34.1,
+    "d_above": -12.2,
+    "leader_pct": 12.2,
     "leaders": 5,
-    "median_ret": -0.0968,
+    "median_ret": -0.1413,
     "name": "Technology",
-    "names": 39,
-    "score": 40.7,
+    "names": 41,
+    "score": 25.9,
     "trigger_bars": 1,
-    "watchlist": 2
+    "watchlist": 3
    },
    {
-    "above_pct": 45.5,
+    "above_pct": 30.0,
     "d_above": 0.0,
-    "leader_pct": 12.1,
-    "leaders": 4,
-    "median_ret": -0.1145,
-    "name": "Basic Materials",
-    "names": 33,
-    "score": 33.3,
-    "trigger_bars": 3,
-    "watchlist": 4
-   },
-   {
-    "above_pct": 50.0,
-    "d_above": 0.0,
-    "leader_pct": 0.0,
-    "leaders": 0,
-    "median_ret": -0.1056,
-    "name": "Energy",
-    "names": 6,
-    "score": 27.8,
-    "trigger_bars": 1,
-    "watchlist": 0
-   },
-   {
-    "above_pct": 22.2,
-    "d_above": -11.1,
-    "leader_pct": 0.0,
-    "leaders": 0,
-    "median_ret": -0.0764,
+    "leader_pct": 10.0,
+    "leaders": 1,
+    "median_ret": -0.0699,
     "name": "Financial Services",
-    "names": 9,
-    "score": 24.1,
-    "trigger_bars": 1,
-    "watchlist": 1
+    "names": 10,
+    "score": 25.9,
+    "trigger_bars": 0,
+    "watchlist": 0
    }
   ],
   "sort_window": "3m"
  },
  "summary": {
   "breakouts_ok": 0,
-  "breakouts_wide": 1,
+  "breakouts_wide": 0,
   "leaders": {
-   "1m": 23,
-   "3m": 21,
+   "1m": 24,
+   "3m": 22,
    "6m": 20
   },
-  "liquid": 318,
-  "qualified_today": 20,
-  "symbols_with_data": 2452,
-  "watchlist": 37
+  "liquid": 335,
+  "qualified_today": 15,
+  "symbols_with_data": 2450,
+  "watchlist": 32
  },
  "title": "India",
  "trigger_bars": {
-  "count": 53,
+  "count": 20,
   "items": [
    {
-    "adr_pct": 5.44,
-    "avg_value": "₹6.0 Cr",
-    "avg_value_raw": 59813606.0,
-    "below_high_pct": 9.7,
-    "buy_above": 1019.35,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ALICON",
-    "close": 1004.55,
+    "adr_pct": 8.4,
+    "avg_value": "₹346.3 Cr",
+    "avg_value_raw": 3463396010.0,
+    "below_high_pct": 17.5,
+    "buy_above": 280.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:QUICKHEAL",
+    "close": 272.2,
     "flag": false,
     "ma": "10 EMA",
-    "name": "Alicon Castalloy Limited",
-    "ours": "watchlist",
+    "name": "Quick Heal Technologies Limited",
+    "ours": "leader",
     "returns": {
-     "1m": 0.0076,
-     "3m": 0.3564,
-     "6m": 0.5314
+     "1m": 0.8549,
+     "3m": 0.8452,
+     "6m": 0.5232
     },
-    "risk_pct": 1.81,
+    "risk_pct": 2.8,
     "risk_vs_adr": 0.33,
+    "score": 2,
+    "sector": "Technology",
+    "signs": [
+     "low volume 0.2×",
+     "range under half an ADR"
+    ],
+    "stop": 272.15,
+    "symbol": "QUICKHEAL",
+    "vol_ratio": 0.23
+   },
+   {
+    "adr_pct": 5.14,
+    "avg_value": "₹5.6 Cr",
+    "avg_value_raw": 56480419.0,
+    "below_high_pct": 9.4,
+    "buy_above": 1010.6,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ALICON",
+    "close": 1007.0,
+    "flag": false,
+    "ma": "21 EMA",
+    "name": "Alicon Castalloy Limited",
+    "ours": "",
+    "returns": {
+     "1m": -0.0113,
+     "3m": 0.3731,
+     "6m": 0.5465
+    },
+    "risk_pct": 1.75,
+    "risk_vs_adr": 0.34,
     "score": 5,
     "sector": "Industrials",
     "signs": [
-     "inside bar",
      "tightest of recent bars",
      "low volume 0.1×",
+     "strong close",
      "range under half an ADR",
      "2+ key averages"
     ],
-    "stop": 1000.95,
+    "stop": 992.95,
     "symbol": "ALICON",
-    "vol_ratio": 0.07
+    "vol_ratio": 0.09
    },
    {
-    "adr_pct": 5.55,
-    "avg_value": "₹67.2 Cr",
-    "avg_value_raw": 672188724.0,
-    "below_high_pct": 3.0,
-    "buy_above": 1608.6,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:GMMPFAUDLR",
-    "close": 1594.6,
+    "adr_pct": 3.95,
+    "avg_value": "₹701.1 Cr",
+    "avg_value_raw": 7011333659.0,
+    "below_high_pct": 4.5,
+    "buy_above": 702.6,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:KALYANKJIL",
+    "close": 701.0,
     "flag": false,
     "ma": "10 EMA",
-    "name": "GMM Pfaudler Limited",
-    "ours": "watchlist",
+    "name": "Kalyan Jewellers India Limited",
+    "ours": "",
     "returns": {
-     "1m": 0.3393,
-     "3m": 0.2088,
-     "6m": 0.9697
+     "1m": 0.0605,
+     "3m": 0.1661,
+     "6m": 0.8279
     },
-    "risk_pct": 2.46,
-    "risk_vs_adr": 0.44,
+    "risk_pct": 2.21,
+    "risk_vs_adr": 0.56,
     "score": 4,
-    "sector": "Industrials",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.4×",
-     "strong close",
-     "range under half an ADR"
-    ],
-    "stop": 1569.05,
-    "symbol": "GMMPFAUDLR",
-    "vol_ratio": 0.38
-   },
-   {
-    "adr_pct": 5.16,
-    "avg_value": "₹13.5 Cr",
-    "avg_value_raw": 135133558.0,
-    "below_high_pct": 2.6,
-    "buy_above": 735.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MMFL",
-    "close": 730.3,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "MM Forgings Limited",
-    "ours": "watchlist",
-    "returns": {
-     "1m": 0.1081,
-     "3m": 0.1338,
-     "6m": 0.5492
-    },
-    "risk_pct": 2.46,
-    "risk_vs_adr": 0.48,
-    "score": 4,
-    "sector": "Industrials",
-    "signs": [
-     "inside bar",
-     "low volume 0.3×",
-     "strong close",
-     "range under half an ADR"
-    ],
-    "stop": 716.95,
-    "symbol": "MMFL",
-    "vol_ratio": 0.33
-   },
-   {
-    "adr_pct": 4.89,
-    "avg_value": "₹84.0 Cr",
-    "avg_value_raw": 840100471.0,
-    "below_high_pct": 9.2,
-    "buy_above": 468.6,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:IGIL",
-    "close": 460.85,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "International Gemological Institute Lim…",
-    "ours": "watchlist",
-    "returns": {
-     "1m": 0.0377,
-     "3m": 0.4809,
-     "6m": 0.2956
-    },
-    "risk_pct": 2.88,
-    "risk_vs_adr": 0.59,
-    "score": 3,
-    "sector": "Basic Materials",
+    "sector": "",
     "signs": [
      "inside bar",
      "low volume 0.6×",
-     "2+ key averages"
-    ],
-    "stop": 455.1,
-    "symbol": "IGIL",
-    "vol_ratio": 0.64
-   },
-   {
-    "adr_pct": 5.43,
-    "avg_value": "₹200.5 Cr",
-    "avg_value_raw": 2005492454.0,
-    "below_high_pct": 3.7,
-    "buy_above": 521.45,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:RATNAVEER",
-    "close": 514.55,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Ratnaveer Precision Engineering Limited",
-    "ours": "watchlist",
-    "returns": {
-     "1m": 0.3888,
-     "3m": 0.6566,
-     "6m": 1.7497
-    },
-    "risk_pct": 2.42,
-    "risk_vs_adr": 0.45,
-    "score": 2,
-    "sector": "Basic Materials",
-    "signs": [
-     "low volume 0.3×",
-     "range under half an ADR"
-    ],
-    "stop": 508.85,
-    "symbol": "RATNAVEER",
-    "vol_ratio": 0.32
-   },
-   {
-    "adr_pct": 6.66,
-    "avg_value": "₹66.7 Cr",
-    "avg_value_raw": 667007929.0,
-    "below_high_pct": 6.5,
-    "buy_above": 343.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:CHEMPLASTS",
-    "close": 338.4,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Chemplast Sanmar Limited",
-    "ours": "watchlist",
-    "returns": {
-     "1m": 0.3623,
-     "3m": 0.9211,
-     "6m": 0.5035
-    },
-    "risk_pct": 3.8,
-    "risk_vs_adr": 0.57,
-    "score": 2,
-    "sector": "Basic Materials",
-    "signs": [
-     "low volume 0.2×",
-     "strong close"
-    ],
-    "stop": 329.95,
-    "symbol": "CHEMPLASTS",
-    "vol_ratio": 0.24
-   },
-   {
-    "adr_pct": 5.69,
-    "avg_value": "₹90.8 Cr",
-    "avg_value_raw": 907517517.0,
-    "below_high_pct": 13.3,
-    "buy_above": 615.9,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:CARRARO",
-    "close": 598.25,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Carraro India Limited",
-    "ours": "watchlist",
-    "returns": {
-     "1m": 0.2761,
-     "3m": 0.0839,
-     "6m": 0.1132
-    },
-    "risk_pct": 3.39,
-    "risk_vs_adr": 0.59,
-    "score": 2,
-    "sector": "Consumer Cyclical",
-    "signs": [
-     "low volume 0.1×",
-     "2+ key averages"
-    ],
-    "stop": 595.05,
-    "symbol": "CARRARO",
-    "vol_ratio": 0.07
-   },
-   {
-    "adr_pct": 2.25,
-    "avg_value": "₹688.5 Cr",
-    "avg_value_raw": 6884729600.0,
-    "below_high_pct": 9.3,
-    "buy_above": 3489.1,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:M_M",
-    "close": 3484.6,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Mahindra & Mahindra Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0374,
-     "3m": 0.1155,
-     "6m": 0.111
-    },
-    "risk_pct": 1.09,
-    "risk_vs_adr": 0.49,
-    "score": 6,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars",
-     "low volume 0.4×",
-     "strong close",
-     "range under half an ADR",
-     "2+ key averages"
-    ],
-    "stop": 3450.95,
-    "symbol": "M&M",
-    "vol_ratio": 0.38
-   },
-   {
-    "adr_pct": 3.36,
-    "avg_value": "₹175.0 Cr",
-    "avg_value_raw": 1750076563.0,
-    "below_high_pct": 1.6,
-    "buy_above": 1315.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MOTILALOFS",
-    "close": 1309.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Motilal Oswal Financial Services Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0651,
-     "3m": 0.2897,
-     "6m": 0.3806
-    },
-    "risk_pct": 1.43,
-    "risk_vs_adr": 0.42,
-    "score": 5,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars",
-     "low volume 0.5×",
-     "strong close",
-     "range under half an ADR"
-    ],
-    "stop": 1296.25,
-    "symbol": "MOTILALOFS",
-    "vol_ratio": 0.54
-   },
-   {
-    "adr_pct": 3.88,
-    "avg_value": "₹10.1 Cr",
-    "avg_value_raw": 101040067.0,
-    "below_high_pct": 2.1,
-    "buy_above": 298.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MANOMAY",
-    "close": 297.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Manomay Tex India Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0985,
-     "3m": 0.2646,
-     "6m": 0.5723
-    },
-    "risk_pct": 1.78,
-    "risk_vs_adr": 0.46,
-    "score": 5,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars",
-     "low volume 0.9×",
-     "strong close",
-     "range under half an ADR"
-    ],
-    "stop": 292.7,
-    "symbol": "MANOMAY",
-    "vol_ratio": 0.94
-   },
-   {
-    "adr_pct": 2.07,
-    "avg_value": "₹594.9 Cr",
-    "avg_value_raw": 5948633891.0,
-    "below_high_pct": 21.5,
-    "buy_above": 13639.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MARUTI",
-    "close": 13639.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Maruti Suzuki India Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0797,
-     "3m": 0.0833,
-     "6m": 0.0115
-    },
-    "risk_pct": 1.0,
-    "risk_vs_adr": 0.48,
-    "score": 5,
-    "sector": "",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.4×",
-     "strong close",
-     "range under half an ADR",
-     "2+ key averages"
-    ],
-    "stop": 13501.95,
-    "symbol": "MARUTI",
-    "vol_ratio": 0.39
-   },
-   {
-    "adr_pct": 5.41,
-    "avg_value": "₹16.6 Cr",
-    "avg_value_raw": 165552469.0,
-    "below_high_pct": 13.3,
-    "buy_above": 212.98,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:HINDOILEXP",
-    "close": 210.55,
-    "flag": false,
-    "ma": "21 EMA",
-    "name": "Hindustan Oil Exploration Company Limit…",
-    "ours": "",
-    "returns": {
-     "1m": -0.0759,
-     "3m": 0.122,
-     "6m": 0.3191
-    },
-    "risk_pct": 2.64,
-    "risk_vs_adr": 0.49,
-    "score": 5,
-    "sector": "Energy",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.1×",
-     "strong close",
-     "range under half an ADR",
-     "2+ key averages"
-    ],
-    "stop": 207.35,
-    "symbol": "HINDOILEXP",
-    "vol_ratio": 0.13
-   },
-   {
-    "adr_pct": 2.19,
-    "avg_value": "₹763.2 Cr",
-    "avg_value_raw": 7632095653.0,
-    "below_high_pct": 2.8,
-    "buy_above": 525.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:KOTAKBANK",
-    "close": 522.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Kotak Mahindra Bank Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0549,
-     "3m": 0.2532,
-     "6m": 0.2954
-    },
-    "risk_pct": 1.43,
-    "risk_vs_adr": 0.65,
-    "score": 5,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars",
-     "low volume 0.8×",
      "strong close",
      "2+ key averages"
     ],
-    "stop": 517.5,
-    "symbol": "KOTAKBANK",
-    "vol_ratio": 0.84
+    "stop": 687.05,
+    "symbol": "KALYANKJIL",
+    "vol_ratio": 0.63
    },
    {
-    "adr_pct": 5.19,
-    "avg_value": "₹15.8 Cr",
-    "avg_value_raw": 158324660.0,
-    "below_high_pct": 12.3,
-    "buy_above": 377.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:UTTAMSUGAR",
-    "close": 373.45,
-    "flag": false,
-    "ma": "50 SMA",
-    "name": "Uttam Sugar Mills Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0511,
-     "3m": 0.3224,
-     "6m": 0.5566
-    },
-    "risk_pct": 2.67,
-    "risk_vs_adr": 0.51,
-    "score": 4,
-    "sector": "Consumer Defensive",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.3×",
-     "strong close",
-     "2+ key averages"
-    ],
-    "stop": 366.95,
-    "symbol": "UTTAMSUGAR",
-    "vol_ratio": 0.34
-   },
-   {
-    "adr_pct": 3.2,
-    "avg_value": "₹11.5 Cr",
-    "avg_value_raw": 115426496.0,
-    "below_high_pct": 8.5,
-    "buy_above": 18699.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:LMW",
-    "close": 18433.0,
+    "adr_pct": 1.73,
+    "avg_value": "₹330.0 Cr",
+    "avg_value_raw": 3299650718.0,
+    "below_high_pct": 1.1,
+    "buy_above": 9650.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:APOLLOHOSP",
+    "close": 9611.5,
     "flag": false,
     "ma": "10 EMA",
-    "name": "LMW Limited",
+    "name": "Apollo Hospitals Enterprise Limited",
     "ours": "",
     "returns": {
-     "1m": 0.0411,
-     "3m": 0.0465,
-     "6m": 0.1025
+     "1m": 0.1,
+     "3m": 0.0878,
+     "6m": 0.1322
     },
-    "risk_pct": 1.73,
-    "risk_vs_adr": 0.54,
-    "score": 4,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars",
-     "low volume 0.7×",
-     "2+ key averages"
-    ],
-    "stop": 18374.95,
-    "symbol": "LMW",
-    "vol_ratio": 0.67
-   },
-   {
-    "adr_pct": 2.01,
-    "avg_value": "₹158.9 Cr",
-    "avg_value_raw": 1589023015.0,
-    "below_high_pct": 23.8,
-    "buy_above": 145.69,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:IOC",
-    "close": 144.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Indian Oil Corporation Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0013,
-     "3m": 0.0671,
-     "6m": -0.0144
-    },
-    "risk_pct": 1.19,
-    "risk_vs_adr": 0.59,
-    "score": 4,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars",
-     "low volume 1.0×",
-     "2+ key averages"
-    ],
-    "stop": 143.95,
-    "symbol": "IOC",
-    "vol_ratio": 0.99
-   },
-   {
-    "adr_pct": 3.5,
-    "avg_value": "₹492.9 Cr",
-    "avg_value_raw": 4929275132.0,
-    "below_high_pct": 15.1,
-    "buy_above": 12861.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:DIXON",
-    "close": 12740.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Dixon Technologies (India) Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0099,
-     "3m": -0.0563,
-     "6m": 0.0058
-    },
-    "risk_pct": 2.03,
+    "risk_pct": 1.01,
     "risk_vs_adr": 0.58,
     "score": 4,
     "sector": "",
     "signs": [
      "inside bar",
-     "low volume 0.9×",
-     "strong close",
-     "2+ key averages"
-    ],
-    "stop": 12599.95,
-    "symbol": "DIXON",
-    "vol_ratio": 0.85
-   },
-   {
-    "adr_pct": 3.18,
-    "avg_value": "₹562.1 Cr",
-    "avg_value_raw": 5621072312.0,
-    "below_high_pct": 18.4,
-    "buy_above": 1457.8,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:HCLTECH",
-    "close": 1451.7,
-    "flag": false,
-    "ma": "21 EMA",
-    "name": "HCL Technologies Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0796,
-     "3m": 0.2027,
-     "6m": 0.2495
-    },
-    "risk_pct": 1.91,
-    "risk_vs_adr": 0.6,
-    "score": 4,
-    "sector": "",
-    "signs": [
      "tightest of recent bars",
-     "low volume 0.6×",
-     "strong close",
-     "2+ key averages"
+     "low volume 0.5×",
+     "strong close"
     ],
-    "stop": 1429.95,
-    "symbol": "HCLTECH",
-    "vol_ratio": 0.57
+    "stop": 9552.45,
+    "symbol": "APOLLOHOSP",
+    "vol_ratio": 0.52
    },
    {
-    "adr_pct": 3.72,
-    "avg_value": "₹31.4 Cr",
-    "avg_value_raw": 313652845.0,
-    "below_high_pct": 8.1,
-    "buy_above": 363.35,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:EIHOTEL",
-    "close": 361.45,
+    "adr_pct": 2.78,
+    "avg_value": "₹6.4 Cr",
+    "avg_value_raw": 64006348.0,
+    "below_high_pct": 22.6,
+    "buy_above": 3233.6,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:STYLAMIND",
+    "close": 3213.1,
     "flag": false,
-    "ma": "10 EMA",
-    "name": "EIH Limited",
+    "ma": "50 SMA",
+    "name": "Stylam Industries Limited",
     "ours": "",
     "returns": {
-     "1m": 0.1531,
-     "3m": 0.268,
-     "6m": 0.142
+     "1m": -0.0354,
+     "3m": -0.0351,
+     "6m": -0.0345
     },
-    "risk_pct": 2.24,
-    "risk_vs_adr": 0.6,
-    "score": 4,
-    "sector": "",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.3×",
-     "strong close",
-     "2+ key averages"
-    ],
-    "stop": 355.2,
-    "symbol": "EIHOTEL",
-    "vol_ratio": 0.26
-   },
-   {
-    "adr_pct": 3.23,
-    "avg_value": "₹21.2 Cr",
-    "avg_value_raw": 211963551.0,
-    "below_high_pct": 17.7,
-    "buy_above": 1330.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SOBHA",
-    "close": 1317.6,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Sobha Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0377,
-     "3m": 0.0663,
-     "6m": -0.0766
-    },
-    "risk_pct": 1.95,
-    "risk_vs_adr": 0.6,
+    "risk_pct": 1.62,
+    "risk_vs_adr": 0.58,
     "score": 4,
     "sector": "",
     "signs": [
      "inside bar",
-     "low volume 0.2×",
+     "low volume 0.6×",
      "strong close",
      "2+ key averages"
     ],
-    "stop": 1304.05,
-    "symbol": "SOBHA",
-    "vol_ratio": 0.23
+    "stop": 3181.35,
+    "symbol": "STYLAMIND",
+    "vol_ratio": 0.57
    },
    {
-    "adr_pct": 2.27,
-    "avg_value": "₹212.8 Cr",
-    "avg_value_raw": 2128077787.0,
-    "below_high_pct": 3.1,
-    "buy_above": 792.15,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:DLF",
-    "close": 791.1,
+    "adr_pct": 3.3,
+    "avg_value": "₹385.8 Cr",
+    "avg_value_raw": 3858324799.0,
+    "below_high_pct": 6.1,
+    "buy_above": 165.35,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MOTHERSON",
+    "close": 164.22,
     "flag": false,
-    "ma": "21 EMA",
-    "name": "DLF Limited",
+    "ma": "50 SMA",
+    "name": "Samvardhana Motherson International Lim…",
     "ours": "",
     "returns": {
-     "1m": 0.0351,
-     "3m": 0.2062,
-     "6m": 0.2347
+     "1m": -0.0074,
+     "3m": -0.0014,
+     "6m": 0.1283
     },
-    "risk_pct": 1.4,
+    "risk_pct": 1.95,
+    "risk_vs_adr": 0.59,
+    "score": 4,
+    "sector": "",
+    "signs": [
+     "tightest of recent bars",
+     "low volume 0.5×",
+     "strong close",
+     "2+ key averages"
+    ],
+    "stop": 162.12,
+    "symbol": "MOTHERSON",
+    "vol_ratio": 0.53
+   },
+   {
+    "adr_pct": 3.16,
+    "avg_value": "₹35.7 Cr",
+    "avg_value_raw": 357005880.0,
+    "below_high_pct": 36.5,
+    "buy_above": 431.95,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SYNGENE",
+    "close": 430.95,
+    "flag": false,
+    "ma": "50 SMA",
+    "name": "Syngene International Limited",
+    "ours": "",
+    "returns": {
+     "1m": -0.0146,
+     "3m": 0.1262,
+     "6m": -0.0222
+    },
+    "risk_pct": 1.96,
     "risk_vs_adr": 0.62,
     "score": 4,
     "sector": "",
     "signs": [
      "tightest of recent bars",
-     "low volume 0.3×",
+     "low volume 0.4×",
      "strong close",
      "2+ key averages"
     ],
-    "stop": 781.05,
-    "symbol": "DLF",
-    "vol_ratio": 0.34
+    "stop": 423.5,
+    "symbol": "SYNGENE",
+    "vol_ratio": 0.37
    },
    {
-    "adr_pct": 2.7,
-    "avg_value": "₹50.2 Cr",
-    "avg_value_raw": 501663909.0,
-    "below_high_pct": 4.5,
-    "buy_above": 4525.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:LTTS",
-    "close": 4508.6,
+    "adr_pct": 2.76,
+    "avg_value": "₹480.0 Cr",
+    "avg_value_raw": 4800475929.0,
+    "below_high_pct": 25.7,
+    "buy_above": 3252.3,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:TRENT",
+    "close": 3225.2,
     "flag": false,
     "ma": "10 EMA",
-    "name": "L&T Technology Services Limited",
+    "name": "Trent Limited",
     "ours": "",
     "returns": {
-     "1m": 0.1008,
-     "3m": 0.3347,
-     "6m": 0.323
+     "1m": 0.0001,
+     "3m": 0.1509,
+     "6m": 0.0061
     },
-    "risk_pct": 1.7,
-    "risk_vs_adr": 0.63,
-    "score": 4,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "low volume 0.5×",
-     "strong close",
-     "2+ key averages"
-    ],
-    "stop": 4447.95,
-    "symbol": "LTTS",
-    "vol_ratio": 0.45
-   },
-   {
-    "adr_pct": 2.29,
-    "avg_value": "₹956.7 Cr",
-    "avg_value_raw": 9567127679.0,
-    "below_high_pct": 6.0,
-    "buy_above": 1405.4,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:AXISBANK",
-    "close": 1392.5,
-    "flag": false,
-    "ma": "21 EMA",
-    "name": "Axis Bank Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0239,
-     "3m": 0.1176,
-     "6m": 0.0238
-    },
-    "risk_pct": 1.06,
-    "risk_vs_adr": 0.47,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.5×",
-     "range under half an ADR"
-    ],
-    "stop": 1390.45,
-    "symbol": "AXISBANK",
-    "vol_ratio": 0.45
-   },
-   {
-    "adr_pct": 4.06,
-    "avg_value": "₹85.9 Cr",
-    "avg_value_raw": 859390326.0,
-    "below_high_pct": 9.5,
-    "buy_above": 11850.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:BAJAJHLDNG",
-    "close": 11680.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Bajaj Holdings & Investment Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0386,
-     "3m": 0.0626,
-     "6m": 0.094
-    },
-    "risk_pct": 2.04,
-    "risk_vs_adr": 0.5,
-    "score": 3,
-    "sector": "Financial Services",
-    "signs": [
-     "inside bar",
-     "low volume 0.3×",
-     "2+ key averages"
-    ],
-    "stop": 11607.95,
-    "symbol": "BAJAJHLDNG",
-    "vol_ratio": 0.34
-   },
-   {
-    "adr_pct": 2.36,
-    "avg_value": "₹83.4 Cr",
-    "avg_value_raw": 833632766.0,
-    "below_high_pct": 15.9,
-    "buy_above": 2664.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SRF",
-    "close": 2641.8,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "SRF Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0805,
-     "3m": 0.0487,
-     "6m": -0.0226
-    },
-    "risk_pct": 1.23,
+    "risk_pct": 1.43,
     "risk_vs_adr": 0.52,
     "score": 3,
     "sector": "",
@@ -1884,389 +1425,149 @@
      "low volume 0.6×",
      "2+ key averages"
     ],
-    "stop": 2631.15,
-    "symbol": "SRF",
-    "vol_ratio": 0.63
+    "stop": 3205.75,
+    "symbol": "TRENT",
+    "vol_ratio": 0.62
    },
    {
-    "adr_pct": 2.49,
-    "avg_value": "₹142.0 Cr",
-    "avg_value_raw": 1420493990.0,
-    "below_high_pct": 8.4,
-    "buy_above": 3818.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SIEMENS",
-    "close": 3799.6,
+    "adr_pct": 4.0,
+    "avg_value": "₹37.8 Cr",
+    "avg_value_raw": 377769088.0,
+    "below_high_pct": 29.7,
+    "buy_above": 829.85,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SIGNATURE",
+    "close": 811.5,
     "flag": false,
-    "ma": "10 EMA",
-    "name": "Siemens Limited",
+    "ma": "200 SMA",
+    "name": "Signatureglobal (India) Limited",
     "ours": "",
     "returns": {
-     "1m": 0.0794,
-     "3m": -0.0391,
-     "6m": 0.0143
+     "1m": -0.0443,
+     "3m": 0.0666,
+     "6m": 0.0159
     },
-    "risk_pct": 1.34,
-    "risk_vs_adr": 0.54,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "low volume 0.9×",
-     "strong close"
-    ],
-    "stop": 3766.75,
-    "symbol": "SIEMENS",
-    "vol_ratio": 0.86
-   },
-   {
-    "adr_pct": 3.03,
-    "avg_value": "₹6.3 Cr",
-    "avg_value_raw": 62638168.0,
-    "below_high_pct": 4.1,
-    "buy_above": 391.2,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:CEIGALL",
-    "close": 389.1,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Ceigall India Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.005,
-     "3m": 0.0264,
-     "6m": 0.0245
-    },
-    "risk_pct": 1.69,
-    "risk_vs_adr": 0.56,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "low volume 0.5×",
-     "strong close",
-     "2+ key averages"
-    ],
-    "stop": 384.6,
-    "symbol": "CEIGALL",
-    "vol_ratio": 0.46
-   },
-   {
-    "adr_pct": 2.7,
-    "avg_value": "₹26.9 Cr",
-    "avg_value_raw": 269209404.0,
-    "below_high_pct": 11.2,
-    "buy_above": 2804.3,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:GLAXO",
-    "close": 2771.7,
-    "flag": false,
-    "ma": "21 EMA",
-    "name": "GlaxoSmithKline Pharmaceuticals Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0506,
-     "3m": -0.0244,
-     "6m": 0.2231
-    },
-    "risk_pct": 1.51,
-    "risk_vs_adr": 0.56,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.3×",
-     "2+ key averages"
-    ],
-    "stop": 2762.05,
-    "symbol": "GLAXO",
-    "vol_ratio": 0.34
-   },
-   {
-    "adr_pct": 2.13,
-    "avg_value": "₹15.5 Cr",
-    "avg_value_raw": 155359125.0,
-    "below_high_pct": 10.6,
-    "buy_above": 1123.7,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MGL",
-    "close": 1119.3,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Mahanagar Gas Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0034,
-     "3m": 0.0168,
-     "6m": -0.0755
-    },
-    "risk_pct": 1.21,
-    "risk_vs_adr": 0.57,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "low volume 0.5×",
-     "strong close"
-    ],
-    "stop": 1110.05,
-    "symbol": "MGL",
-    "vol_ratio": 0.51
-   },
-   {
-    "adr_pct": 5.11,
-    "avg_value": "₹6.2 Cr",
-    "avg_value_raw": 61928743.0,
-    "below_high_pct": 41.8,
-    "buy_above": 576.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:RAMCOSYS",
-    "close": 563.25,
-    "flag": false,
-    "ma": "21 EMA",
-    "name": "Ramco Systems Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.039,
-     "3m": -0.0775,
-     "6m": 0.0045
-    },
-    "risk_pct": 2.95,
+    "risk_pct": 2.34,
     "risk_vs_adr": 0.58,
     "score": 3,
-    "sector": "Technology",
+    "sector": "",
     "signs": [
-     "tightest of recent bars",
-     "low volume 0.3×",
+     "inside bar",
+     "low volume 0.5×",
      "2+ key averages"
     ],
-    "stop": 559.0,
-    "symbol": "RAMCOSYS",
-    "vol_ratio": 0.31
+    "stop": 810.45,
+    "symbol": "SIGNATURE",
+    "vol_ratio": 0.52
    },
    {
-    "adr_pct": 2.02,
-    "avg_value": "₹2677.0 Cr",
-    "avg_value_raw": 26770189829.0,
-    "below_high_pct": 13.7,
-    "buy_above": 878.95,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:HDFCBANK",
-    "close": 868.45,
+    "adr_pct": 3.9,
+    "avg_value": "₹252.6 Cr",
+    "avg_value_raw": 2525541209.0,
+    "below_high_pct": 15.9,
+    "buy_above": 7370.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MTARTECH",
+    "close": 7331.0,
     "flag": false,
     "ma": "10 EMA",
-    "name": "HDFC Bank Limited",
+    "name": "Mtar Technologies Limited",
     "ours": "",
     "returns": {
-     "1m": 0.0746,
-     "3m": 0.2517,
-     "6m": 0.0869
+     "1m": 0.2313,
+     "3m": 0.0025,
+     "6m": -0.1246
     },
-    "risk_pct": 1.2,
-    "risk_vs_adr": 0.59,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars",
-     "low volume 0.5×"
-    ],
-    "stop": 868.4,
-    "symbol": "HDFCBANK",
-    "vol_ratio": 0.5
-   },
-   {
-    "adr_pct": 3.5,
-    "avg_value": "₹113.7 Cr",
-    "avg_value_raw": 1137105598.0,
-    "below_high_pct": 4.2,
-    "buy_above": 5340.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SANSERA",
-    "close": 5270.6,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Sansera Engineering Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.1712,
-     "3m": 0.283,
-     "6m": 0.8258
-    },
-    "risk_pct": 2.06,
-    "risk_vs_adr": 0.59,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars",
-     "low volume 0.6×"
-    ],
-    "stop": 5229.95,
-    "symbol": "SANSERA",
-    "vol_ratio": 0.59
-   },
-   {
-    "adr_pct": 2.55,
-    "avg_value": "₹14.9 Cr",
-    "avg_value_raw": 149319631.0,
-    "below_high_pct": 5.9,
-    "buy_above": 197.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MBAPL",
-    "close": 196.68,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Madhya Bharat Agro Products Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0196,
-     "3m": 0.2201,
-     "6m": 0.7378
-    },
-    "risk_pct": 1.55,
+    "risk_pct": 2.38,
     "risk_vs_adr": 0.61,
     "score": 3,
     "sector": "",
     "signs": [
+     "inside bar",
+     "low volume 0.4×",
+     "strong close"
+    ],
+    "stop": 7194.45,
+    "symbol": "MTARTECH",
+    "vol_ratio": 0.44
+   },
+   {
+    "adr_pct": 2.02,
+    "avg_value": "₹526.6 Cr",
+    "avg_value_raw": 5265634529.0,
+    "below_high_pct": 21.6,
+    "buy_above": 13674.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MARUTI",
+    "close": 13625.0,
+    "flag": false,
+    "ma": "10 EMA",
+    "name": "Maruti Suzuki India Limited",
+    "ours": "",
+    "returns": {
+     "1m": 0.0026,
+     "3m": 0.0988,
+     "6m": 0.0172
+    },
+    "risk_pct": 1.26,
+    "risk_vs_adr": 0.62,
+    "score": 3,
+    "sector": "",
+    "signs": [
      "low volume 0.5×",
      "strong close",
      "2+ key averages"
     ],
-    "stop": 193.94,
-    "symbol": "MBAPL",
-    "vol_ratio": 0.48
+    "stop": 13501.95,
+    "symbol": "MARUTI",
+    "vol_ratio": 0.52
    },
    {
-    "adr_pct": 2.86,
-    "avg_value": "₹1052.8 Cr",
-    "avg_value_raw": 10528167261.0,
-    "below_high_pct": 25.0,
-    "buy_above": 2539.9,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:TCS",
-    "close": 2513.7,
-    "flag": false,
-    "ma": "50 SMA",
-    "name": "Tata Consultancy Services Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0564,
-     "3m": 0.1405,
-     "6m": 0.1409
-    },
-    "risk_pct": 1.73,
-    "risk_vs_adr": 0.6,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "low volume 0.9×",
-     "2+ key averages"
-    ],
-    "stop": 2496.05,
-    "symbol": "TCS",
-    "vol_ratio": 0.86
-   },
-   {
-    "adr_pct": 2.0,
-    "avg_value": "₹489.4 Cr",
-    "avg_value_raw": 4894079344.0,
-    "below_high_pct": 26.5,
-    "buy_above": 304.05,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ITC",
-    "close": 301.0,
+    "adr_pct": 2.82,
+    "avg_value": "₹234.8 Cr",
+    "avg_value_raw": 2347896545.0,
+    "below_high_pct": 3.2,
+    "buy_above": 1135.5,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MAXHEALTH",
+    "close": 1130.0,
     "flag": false,
     "ma": "10 EMA",
-    "name": "ITC Limited",
+    "name": "Max Healthcare Institute Limited",
     "ours": "",
     "returns": {
-     "1m": 0.0148,
-     "3m": 0.1608,
-     "6m": 0.0338
+     "1m": 0.0859,
+     "3m": 0.0889,
+     "6m": 0.0322
     },
-    "risk_pct": 1.23,
+    "risk_pct": 1.76,
     "risk_vs_adr": 0.62,
     "score": 3,
     "sector": "",
     "signs": [
      "inside bar",
-     "low volume 0.7×",
-     "2+ key averages"
+     "low volume 0.3×",
+     "strong close"
     ],
-    "stop": 300.3,
-    "symbol": "ITC",
-    "vol_ratio": 0.68
+    "stop": 1115.55,
+    "symbol": "MAXHEALTH",
+    "vol_ratio": 0.31
    },
    {
-    "adr_pct": 2.14,
-    "avg_value": "₹153.4 Cr",
-    "avg_value_raw": 1533590214.0,
-    "below_high_pct": 6.4,
-    "buy_above": 1612.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:PIDILITIND",
-    "close": 1598.6,
+    "adr_pct": 3.2,
+    "avg_value": "₹7.7 Cr",
+    "avg_value_raw": 77185382.0,
+    "below_high_pct": 20.8,
+    "buy_above": 485.7,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MANYAVAR",
+    "close": 485.0,
     "flag": false,
     "ma": "10 EMA",
-    "name": "Pidilite Industries Limited",
+    "name": "Vedant Fashions Limited",
     "ours": "",
     "returns": {
-     "1m": 0.0447,
-     "3m": 0.0189,
-     "6m": 0.0111
+     "1m": 0.0363,
+     "3m": -0.1672,
+     "6m": 0.1758
     },
-    "risk_pct": 1.37,
-    "risk_vs_adr": 0.64,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "low volume 0.8×",
-     "2+ key averages"
-    ],
-    "stop": 1589.95,
-    "symbol": "PIDILITIND",
-    "vol_ratio": 0.78
-   },
-   {
-    "adr_pct": 2.27,
-    "avg_value": "₹480.9 Cr",
-    "avg_value_raw": 4809478621.0,
-    "below_high_pct": 12.3,
-    "buy_above": 2184.9,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:HINDUNILVR",
-    "close": 2175.3,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Hindustan Unilever Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0915,
-     "3m": 0.12,
-     "6m": -0.0195
-    },
-    "risk_pct": 1.45,
-    "risk_vs_adr": 0.64,
-    "score": 3,
-    "sector": "",
-    "signs": [
-     "low volume 0.5×",
-     "strong close",
-     "2+ key averages"
-    ],
-    "stop": 2153.15,
-    "symbol": "HINDUNILVR",
-    "vol_ratio": 0.52
-   },
-   {
-    "adr_pct": 3.22,
-    "avg_value": "₹20.4 Cr",
-    "avg_value_raw": 203750222.0,
-    "below_high_pct": 15.9,
-    "buy_above": 2190.5,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SJS",
-    "close": 2178.9,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "S.J.S. Enterprises Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0617,
-     "3m": -0.0699,
-     "6m": -0.0168
-    },
-    "risk_pct": 2.07,
-    "risk_vs_adr": 0.64,
+    "risk_pct": 2.01,
+    "risk_vs_adr": 0.63,
     "score": 3,
     "sector": "",
     "signs": [
@@ -2274,174 +1575,117 @@
      "strong close",
      "2+ key averages"
     ],
-    "stop": 2145.05,
-    "symbol": "SJS",
-    "vol_ratio": 0.41
+    "stop": 475.95,
+    "symbol": "MANYAVAR",
+    "vol_ratio": 0.38
    },
    {
-    "adr_pct": 4.24,
-    "avg_value": "₹30.6 Cr",
-    "avg_value_raw": 305850624.0,
-    "below_high_pct": 23.5,
-    "buy_above": 750.5,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:BLUESTONE",
-    "close": 741.5,
+    "adr_pct": 3.84,
+    "avg_value": "₹70.9 Cr",
+    "avg_value_raw": 709433305.0,
+    "below_high_pct": 9.6,
+    "buy_above": 201.59,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:TIMETECHNO",
+    "close": 197.72,
     "flag": false,
     "ma": "10 EMA",
-    "name": "BlueStone Jewellery and Lifestyle Limit…",
+    "name": "Time Technoplast Limited",
     "ours": "",
     "returns": {
-     "1m": 0.0635,
-     "3m": -0.1329,
-     "6m": 0.4714
+     "1m": 0.0304,
+     "3m": 0.0936,
+     "6m": 0.1082
     },
-    "risk_pct": 2.74,
+    "risk_pct": 2.5,
     "risk_vs_adr": 0.65,
     "score": 3,
-    "sector": "Consumer Cyclical",
+    "sector": "",
     "signs": [
-     "low volume 0.3×",
-     "strong close",
+     "tightest of recent bars",
+     "low volume 0.8×",
      "2+ key averages"
     ],
-    "stop": 729.9,
-    "symbol": "BLUESTONE",
-    "vol_ratio": 0.29
+    "stop": 196.56,
+    "symbol": "TIMETECHNO",
+    "vol_ratio": 0.8
    },
    {
-    "adr_pct": 2.58,
-    "avg_value": "₹35.6 Cr",
-    "avg_value_raw": 355880175.0,
-    "below_high_pct": 13.2,
-    "buy_above": 1095.1,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:INDIGOPNTS",
-    "close": 1086.6,
+    "adr_pct": 2.72,
+    "avg_value": "₹50.7 Cr",
+    "avg_value_raw": 507044572.0,
+    "below_high_pct": 19.0,
+    "buy_above": 434.4,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:APOLLOTYRE",
+    "close": 431.1,
     "flag": false,
-    "ma": "10 EMA",
-    "name": "Indigo Paints Limited",
+    "ma": "21 EMA",
+    "name": "Apollo Tyres Limited",
     "ours": "",
     "returns": {
-     "1m": 0.0969,
-     "3m": 0.0082,
-     "6m": 0.0577
+     "1m": 0.0279,
+     "3m": 0.0322,
+     "6m": 0.0132
     },
-    "risk_pct": 1.08,
-    "risk_vs_adr": 0.42,
-    "score": 2,
-    "sector": "",
-    "signs": [
-     "low volume 0.1×",
-     "range under half an ADR"
-    ],
-    "stop": 1083.3,
-    "symbol": "INDIGOPNTS",
-    "vol_ratio": 0.11
-   },
-   {
-    "adr_pct": 3.01,
-    "avg_value": "₹51.5 Cr",
-    "avg_value_raw": 515325147.0,
-    "below_high_pct": 17.4,
-    "buy_above": 2093.6,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:COROMANDEL",
-    "close": 2065.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Coromandel International Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0541,
-     "3m": 0.0526,
-     "6m": -0.0015
-    },
-    "risk_pct": 1.69,
-    "risk_vs_adr": 0.56,
-    "score": 2,
-    "sector": "",
-    "signs": [
-     "inside bar",
-     "tightest of recent bars"
-    ],
-    "stop": 2058.15,
-    "symbol": "COROMANDEL",
-    "vol_ratio": 1.16
-   },
-   {
-    "adr_pct": 3.44,
-    "avg_value": "₹18.7 Cr",
-    "avg_value_raw": 187377755.0,
-    "below_high_pct": 4.1,
-    "buy_above": 6498.5,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:FINEORG",
-    "close": 6450.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Fine Organic Industries Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.1687,
-     "3m": 0.251,
-     "6m": 0.2522
-    },
-    "risk_pct": 1.97,
-    "risk_vs_adr": 0.57,
-    "score": 2,
+    "risk_pct": 1.8,
+    "risk_vs_adr": 0.66,
+    "score": 3,
     "sector": "",
     "signs": [
      "low volume 0.5×",
-     "strong close"
+     "strong close",
+     "2+ key averages"
     ],
-    "stop": 6370.45,
-    "symbol": "FINEORG",
+    "stop": 426.6,
+    "symbol": "APOLLOTYRE",
     "vol_ratio": 0.48
    },
    {
-    "adr_pct": 3.96,
-    "avg_value": "₹65.1 Cr",
-    "avg_value_raw": 650847519.0,
-    "below_high_pct": 4.9,
-    "buy_above": 1184.8,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:JYOTICNC",
-    "close": 1163.2,
+    "adr_pct": 2.82,
+    "avg_value": "₹21.0 Cr",
+    "avg_value_raw": 210347351.0,
+    "below_high_pct": 4.6,
+    "buy_above": 247.48,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:KRISHANA",
+    "close": 244.74,
     "flag": false,
     "ma": "10 EMA",
-    "name": "Jyoti CNC Automation Limited",
+    "name": "Krishana Phoschem Limited",
     "ours": "",
     "returns": {
-     "1m": 0.1078,
-     "3m": 0.1587,
-     "6m": 0.6602
+     "1m": 0.0109,
+     "3m": 0.3622,
+     "6m": 0.8009
     },
-    "risk_pct": 2.32,
-    "risk_vs_adr": 0.59,
+    "risk_pct": 1.42,
+    "risk_vs_adr": 0.5,
     "score": 2,
     "sector": "",
     "signs": [
-     "inside bar",
-     "low volume 0.5×"
+     "low volume 0.2×",
+     "2+ key averages"
     ],
-    "stop": 1157.35,
-    "symbol": "JYOTICNC",
-    "vol_ratio": 0.55
+    "stop": 243.97,
+    "symbol": "KRISHANA",
+    "vol_ratio": 0.21
    },
    {
-    "adr_pct": 3.26,
-    "avg_value": "₹385.1 Cr",
-    "avg_value_raw": 3851022050.0,
-    "below_high_pct": 5.8,
-    "buy_above": 166.51,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MOTHERSON",
-    "close": 164.79,
+    "adr_pct": 3.47,
+    "avg_value": "₹473.2 Cr",
+    "avg_value_raw": 4731744082.0,
+    "below_high_pct": 16.0,
+    "buy_above": 12779.0,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:DIXON",
+    "close": 12605.0,
     "flag": false,
-    "ma": "21 EMA",
-    "name": "Samvardhana Motherson International Lim…",
+    "ma": "10 EMA",
+    "name": "Dixon Technologies (India) Limited",
     "ours": "",
     "returns": {
-     "1m": 0.048,
-     "3m": 0.0097,
-     "6m": 0.139
+     "1m": -0.0344,
+     "3m": -0.0611,
+     "6m": 0.007
     },
-    "risk_pct": 2.02,
+    "risk_pct": 2.14,
     "risk_vs_adr": 0.62,
     "score": 2,
     "sector": "",
@@ -2449,382 +1693,105 @@
      "low volume 0.6×",
      "2+ key averages"
     ],
-    "stop": 163.15,
-    "symbol": "MOTHERSON",
-    "vol_ratio": 0.64
-   },
-   {
-    "adr_pct": 3.01,
-    "avg_value": "₹81.5 Cr",
-    "avg_value_raw": 815220765.0,
-    "below_high_pct": 1.2,
-    "buy_above": 541.75,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:POONAWALLA",
-    "close": 537.7,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Poonawalla Fincorp Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0725,
-     "3m": 0.1965,
-     "6m": 0.3293
-    },
-    "risk_pct": 1.86,
-    "risk_vs_adr": 0.62,
-    "score": 2,
-    "sector": "",
-    "signs": [
-     "low volume 0.7×",
-     "strong close"
-    ],
-    "stop": 531.65,
-    "symbol": "POONAWALLA",
-    "vol_ratio": 0.69
-   },
-   {
-    "adr_pct": 3.67,
-    "avg_value": "₹17.5 Cr",
-    "avg_value_raw": 174663398.0,
-    "below_high_pct": 20.2,
-    "buy_above": 472.95,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:GHCL",
-    "close": 465.95,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "GHCL Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0262,
-     "3m": 0.0971,
-     "6m": 0.0601
-    },
-    "risk_pct": 2.33,
-    "risk_vs_adr": 0.63,
-    "score": 2,
-    "sector": "",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.6×"
-    ],
-    "stop": 461.95,
-    "symbol": "GHCL",
+    "stop": 12504.95,
+    "symbol": "DIXON",
     "vol_ratio": 0.57
    },
    {
-    "adr_pct": 3.87,
-    "avg_value": "₹69.9 Cr",
-    "avg_value_raw": 698910579.0,
-    "below_high_pct": 8.4,
-    "buy_above": 203.2,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:TIMETECHNO",
-    "close": 200.15,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Time Technoplast Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0541,
-     "3m": 0.0827,
-     "6m": 0.1226
-    },
-    "risk_pct": 2.51,
-    "risk_vs_adr": 0.65,
-    "score": 2,
-    "sector": "",
-    "signs": [
-     "low volume 0.8×",
-     "2+ key averages"
-    ],
-    "stop": 198.1,
-    "symbol": "TIMETECHNO",
-    "vol_ratio": 0.79
-   },
-   {
-    "adr_pct": 3.33,
-    "avg_value": "₹266.8 Cr",
-    "avg_value_raw": 2668401977.0,
-    "below_high_pct": 12.8,
-    "buy_above": 3505.7,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ENRIN",
-    "close": 3461.7,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Siemens Energy India Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.1675,
-     "3m": 0.0889,
-     "6m": -0.085
-    },
-    "risk_pct": 1.9,
-    "risk_vs_adr": 0.57,
-    "score": 1,
-    "sector": "",
-    "signs": [
-     "low volume 0.6×"
-    ],
-    "stop": 3439.05,
-    "symbol": "ENRIN",
-    "vol_ratio": 0.59
-   },
-   {
-    "adr_pct": 4.37,
-    "avg_value": "₹106.8 Cr",
-    "avg_value_raw": 1068040944.0,
-    "below_high_pct": 5.6,
-    "buy_above": 26815.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:PTCIL",
-    "close": 26315.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "PTC Industries Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.1092,
-     "3m": 0.1756,
-     "6m": 0.5106
-    },
-    "risk_pct": 2.55,
-    "risk_vs_adr": 0.58,
-    "score": 1,
-    "sector": "Industrials",
-    "signs": [
-     "low volume 0.7×"
-    ],
-    "stop": 26129.95,
-    "symbol": "PTCIL",
-    "vol_ratio": 0.69
-   },
-   {
-    "adr_pct": 4.68,
-    "avg_value": "₹307.8 Cr",
-    "avg_value_raw": 3077757820.0,
-    "below_high_pct": 8.2,
-    "buy_above": 2449.0,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:BEML",
-    "close": 2393.2,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "BEML Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.1846,
-     "3m": 0.1795,
-     "6m": 0.3495
-    },
-    "risk_pct": 2.82,
-    "risk_vs_adr": 0.6,
-    "score": 1,
-    "sector": "Industrials",
-    "signs": [
-     "low volume 0.3×"
-    ],
-    "stop": 2380.05,
-    "symbol": "BEML",
-    "vol_ratio": 0.33
-   },
-   {
-    "adr_pct": 2.3,
-    "avg_value": "₹191.5 Cr",
-    "avg_value_raw": 1914672767.0,
-    "below_high_pct": 4.9,
-    "buy_above": 7614.5,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ABB",
-    "close": 7535.0,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "ABB India Limited",
-    "ours": "",
-    "returns": {
-     "1m": 0.0998,
-     "3m": 0.0281,
-     "6m": 0.0423
-    },
-    "risk_pct": 1.45,
-    "risk_vs_adr": 0.63,
-    "score": 1,
-    "sector": "",
-    "signs": [
-     "low volume 0.6×"
-    ],
-    "stop": 7503.95,
-    "symbol": "ABB",
-    "vol_ratio": 0.64
-   },
-   {
-    "adr_pct": 3.77,
-    "avg_value": "₹412.8 Cr",
-    "avg_value_raw": 4127846207.0,
-    "below_high_pct": 3.3,
-    "buy_above": 406.4,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ANGELONE",
+    "adr_pct": 2.85,
+    "avg_value": "₹53.7 Cr",
+    "avg_value_raw": 536957635.0,
+    "below_high_pct": 19.9,
+    "buy_above": 401.75,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:EXIDEIND",
     "close": 397.4,
     "flag": false,
     "ma": "10 EMA",
-    "name": "Angel One Limited",
+    "name": "Exide Industries Limited",
     "ours": "",
     "returns": {
-     "1m": 0.1747,
-     "3m": 0.3367,
-     "6m": 0.1264
+     "1m": -0.0071,
+     "3m": -0.037,
+     "6m": 0.0437
     },
-    "risk_pct": 2.45,
-    "risk_vs_adr": 0.65,
-    "score": 1,
+    "risk_pct": 1.87,
+    "risk_vs_adr": 0.66,
+    "score": 2,
     "sector": "",
     "signs": [
-     "low volume 0.7×"
+     "low volume 0.4×",
+     "2+ key averages"
     ],
-    "stop": 396.45,
-    "symbol": "ANGELONE",
-    "vol_ratio": 0.67
+    "stop": 394.25,
+    "symbol": "EXIDEIND",
+    "vol_ratio": 0.4
    },
    {
-    "adr_pct": 3.88,
-    "avg_value": "₹46.9 Cr",
-    "avg_value_raw": 468787529.0,
-    "below_high_pct": 14.4,
-    "buy_above": 797.2,
-    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ABDL",
-    "close": 784.35,
+    "adr_pct": 2.61,
+    "avg_value": "₹945.3 Cr",
+    "avg_value_raw": 9453411330.0,
+    "below_high_pct": 3.9,
+    "buy_above": 401.35,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ETERNAL",
+    "close": 397.95,
     "flag": false,
-    "ma": "50 SMA",
-    "name": "Allied Blenders and Distillers Limited",
+    "ma": "10 EMA",
+    "name": "ETERNAL LIMITED",
     "ours": "",
     "returns": {
-     "1m": -0.0172,
-     "3m": 0.2828,
-     "6m": 0.2395
+     "1m": 0.0848,
+     "3m": 0.2301,
+     "6m": 0.5057
     },
-    "risk_pct": 2.53,
-    "risk_vs_adr": 0.65,
-    "score": 1,
+    "risk_pct": 1.72,
+    "risk_vs_adr": 0.66,
+    "score": 2,
     "sector": "",
+    "signs": [
+     "strong close",
+     "2+ key averages"
+    ],
+    "stop": 394.45,
+    "symbol": "ETERNAL",
+    "vol_ratio": 1.35
+   },
+   {
+    "adr_pct": 7.22,
+    "avg_value": "₹42.4 Cr",
+    "avg_value_raw": 424170248.0,
+    "below_high_pct": 13.7,
+    "buy_above": 231.5,
+    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SPAL",
+    "close": 223.45,
+    "flag": false,
+    "ma": "10 EMA",
+    "name": "S. P. Apparels Limited",
+    "ours": "",
+    "returns": {
+     "1m": 0.1922,
+     "3m": 0.0921,
+     "6m": 0.0864
+    },
+    "risk_pct": 4.25,
+    "risk_vs_adr": 0.59,
+    "score": 1,
+    "sector": "Consumer Cyclical",
     "signs": [
      "low volume 0.4×"
     ],
-    "stop": 777.0,
-    "symbol": "ABDL",
-    "vol_ratio": 0.37
+    "stop": 221.65,
+    "symbol": "SPAL",
+    "vol_ratio": 0.44
    }
   ]
  },
  "watchlist": [
   {
-   "adr_pct": 7.02,
-   "avg_value": "₹58.2 Cr",
-   "avg_value_raw": 582081014.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:NELCAST",
-   "close": 214.36,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Nelcast Limited",
-   "rating": {
-    "fundamentals": 71.0,
-    "momentum": 93.0,
-    "multibagger": 92.0,
-    "score": 79.0,
-    "setup": 49.0,
-    "trend": 100.0,
-    "volatility": 76.0
-   },
-   "returns": {
-    "1m": 0.4925,
-    "3m": 0.9487,
-    "6m": 0.5605
-   },
-   "risk_pct": 5.11,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 207.8,
-   "symbol": "NELCAST",
-   "to_trigger_pct": 2.16,
-   "trigger": 219.0,
-   "vol_ratio": 0.24
-  },
-  {
-   "adr_pct": 6.86,
-   "avg_value": "₹11.3 Cr",
-   "avg_value_raw": 113035469.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MENONBE",
-   "close": 398.25,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": true
-   },
-   "name": "Menon Bearings Limited",
-   "rating": {
-    "fundamentals": 96.0,
-    "momentum": 92.0,
-    "multibagger": 77.0,
-    "score": 78.0,
-    "setup": 41.0,
-    "trend": 100.0,
-    "volatility": 71.0
-   },
-   "returns": {
-    "1m": 0.2123,
-    "3m": 0.3202,
-    "6m": 1.3476
-   },
-   "risk_pct": 3.94,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 393.55,
-   "symbol": "MENONBE",
-   "to_trigger_pct": 2.88,
-   "trigger": 409.7,
-   "vol_ratio": 0.36
-  },
-  {
-   "adr_pct": 5.43,
-   "avg_value": "₹200.5 Cr",
-   "avg_value_raw": 2005492454.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:RATNAVEER",
-   "close": 514.55,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": true
-   },
-   "name": "Ratnaveer Precision Engineering Limited",
-   "rating": {
-    "fundamentals": 60.0,
-    "momentum": 98.0,
-    "multibagger": 91.0,
-    "score": 78.0,
-    "setup": 49.0,
-    "trend": 100.0,
-    "volatility": 72.0
-   },
-   "returns": {
-    "1m": 0.3888,
-    "3m": 0.6566,
-    "6m": 1.7497
-   },
-   "risk_pct": 4.79,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 508.9,
-   "symbol": "RATNAVEER",
-   "to_trigger_pct": 3.88,
-   "trigger": 534.5,
-   "vol_ratio": 0.26
-  },
-  {
-   "adr_pct": 6.42,
-   "avg_value": "₹52.7 Cr",
-   "avg_value_raw": 527414674.0,
+   "adr_pct": 6.63,
+   "avg_value": "₹53.8 Cr",
+   "avg_value_raw": 537833873.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ARIS",
-   "close": 218.61,
+   "close": 210.45,
    "flag": false,
    "leader": {
     "1m": true,
@@ -2835,32 +1802,140 @@
    "rating": {
     "fundamentals": 78.0,
     "momentum": 96.0,
-    "multibagger": 97.0,
-    "score": 78.0,
-    "setup": 48.0,
+    "multibagger": 81.0,
+    "score": 84.0,
+    "setup": 91.0,
     "trend": 100.0,
-    "volatility": 52.0
+    "volatility": 54.0
    },
    "returns": {
-    "1m": 0.4961,
-    "3m": 0.7216,
-    "6m": 0.8335
+    "1m": 0.3321,
+    "3m": 0.6774,
+    "6m": 0.7455
    },
-   "risk_pct": 7.61,
+   "risk_pct": 7.86,
    "risk_wide": true,
-   "setup_age": 0,
-   "stop": 204.16,
+   "setup_age": 1,
+   "stop": 203.61,
    "symbol": "ARIS",
-   "to_trigger_pct": 1.08,
+   "to_trigger_pct": 5.0,
    "trigger": 220.97,
-   "vol_ratio": 0.62
+   "vol_ratio": 0.74
   },
   {
-   "adr_pct": 4.02,
-   "avg_value": "₹17.4 Cr",
-   "avg_value_raw": 173809798.0,
+   "adr_pct": 5.64,
+   "avg_value": "₹22.9 Cr",
+   "avg_value_raw": 229229101.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:KRISHNADEF",
+   "close": 1581.5,
+   "flag": false,
+   "leader": {
+    "1m": false,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Krishna Defence And Allied Industries L…",
+   "rating": {
+    "fundamentals": 100.0,
+    "momentum": 78.0,
+    "multibagger": 96.0,
+    "score": 79.0,
+    "setup": 69.0,
+    "trend": 100.0,
+    "volatility": 35.0
+   },
+   "returns": {
+    "1m": 0.2351,
+    "3m": 0.4843,
+    "6m": 0.171
+   },
+   "risk_pct": 9.15,
+   "risk_wide": true,
+   "setup_age": 3,
+   "stop": 1479.9,
+   "symbol": "KRISHNADEF",
+   "to_trigger_pct": 3.0,
+   "trigger": 1629.0,
+   "vol_ratio": 1.91
+  },
+  {
+   "adr_pct": 7.03,
+   "avg_value": "₹60.0 Cr",
+   "avg_value_raw": 599793569.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:NELCAST",
+   "close": 214.64,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Nelcast Limited",
+   "rating": {
+    "fundamentals": 71.0,
+    "momentum": 94.0,
+    "multibagger": 89.0,
+    "score": 79.0,
+    "setup": 45.0,
+    "trend": 100.0,
+    "volatility": 81.0
+   },
+   "returns": {
+    "1m": 0.5137,
+    "3m": 0.9772,
+    "6m": 0.5645
+   },
+   "risk_pct": 5.47,
+   "risk_wide": false,
+   "setup_age": 1,
+   "stop": 207.02,
+   "symbol": "NELCAST",
+   "to_trigger_pct": 2.03,
+   "trigger": 219.0,
+   "vol_ratio": 0.74
+  },
+  {
+   "adr_pct": 4.8,
+   "avg_value": "₹69.9 Cr",
+   "avg_value_raw": 698791754.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ICIL",
+   "close": 672.45,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": true
+   },
+   "name": "Indo Count Industries Limited",
+   "rating": {
+    "fundamentals": 73.0,
+    "momentum": 94.0,
+    "multibagger": 65.0,
+    "score": 76.0,
+    "setup": 91.0,
+    "trend": 100.0,
+    "volatility": 22.0
+   },
+   "returns": {
+    "1m": 0.1674,
+    "3m": 0.5171,
+    "6m": 0.7041
+   },
+   "risk_pct": 9.88,
+   "risk_wide": true,
+   "setup_age": 1,
+   "stop": 657.0,
+   "symbol": "ICIL",
+   "to_trigger_pct": 8.41,
+   "trigger": 729.0,
+   "vol_ratio": 0.29
+  },
+  {
+   "adr_pct": 4.05,
+   "avg_value": "₹17.3 Cr",
+   "avg_value_raw": 172779868.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHARDAMOTR",
-   "close": 1119.3,
+   "close": 1120.3,
    "flag": false,
    "leader": {
     "1m": true,
@@ -2875,100 +1950,28 @@
     "score": 74.0,
     "setup": 81.0,
     "trend": 100.0,
-    "volatility": 29.0
+    "volatility": 33.0
    },
    "returns": {
-    "1m": 0.197,
-    "3m": 0.1829,
-    "6m": 0.3746
+    "1m": 0.1556,
+    "3m": 0.1871,
+    "6m": 0.3565
    },
-   "risk_pct": 7.79,
+   "risk_pct": 7.3,
    "risk_wide": true,
-   "setup_age": 1,
-   "stop": 1092.1,
+   "setup_age": 2,
+   "stop": 1097.9,
    "symbol": "SHARDAMOTR",
-   "to_trigger_pct": 5.82,
+   "to_trigger_pct": 5.72,
    "trigger": 1184.4,
-   "vol_ratio": 0.37
+   "vol_ratio": 0.34
   },
   {
-   "adr_pct": 4.65,
-   "avg_value": "₹93.0 Cr",
-   "avg_value_raw": 930197619.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:DIACABS",
-   "close": 418.1,
-   "flag": false,
-   "leader": {
-    "1m": false,
-    "3m": false,
-    "6m": true
-   },
-   "name": "Diamond Power Infrastructure Limited",
-   "rating": {
-    "fundamentals": 73.0,
-    "momentum": 87.0,
-    "multibagger": 97.0,
-    "score": 73.0,
-    "setup": 34.0,
-    "trend": 100.0,
-    "volatility": 59.0
-   },
-   "returns": {
-    "1m": 0.1515,
-    "3m": 0.1895,
-    "6m": 1.0672
-   },
-   "risk_pct": 3.25,
-   "risk_wide": false,
-   "setup_age": 1,
-   "stop": 415.55,
-   "symbol": "DIACABS",
-   "to_trigger_pct": 2.73,
-   "trigger": 429.5,
-   "vol_ratio": 0.9
-  },
-  {
-   "adr_pct": 5.16,
-   "avg_value": "₹13.5 Cr",
-   "avg_value_raw": 135133558.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MMFL",
-   "close": 730.3,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "MM Forgings Limited",
-   "rating": {
-    "fundamentals": 83.0,
-    "momentum": 77.0,
-    "multibagger": 89.0,
-    "score": 73.0,
-    "setup": 43.0,
-    "trend": 100.0,
-    "volatility": 55.0
-   },
-   "returns": {
-    "1m": 0.1081,
-    "3m": 0.1338,
-    "6m": 0.5492
-   },
-   "risk_pct": 4.36,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 717.0,
-   "symbol": "MMFL",
-   "to_trigger_pct": 2.66,
-   "trigger": 749.7,
-   "vol_ratio": 0.63
-  },
-  {
-   "adr_pct": 6.66,
-   "avg_value": "₹66.7 Cr",
-   "avg_value_raw": 667007929.0,
+   "adr_pct": 6.79,
+   "avg_value": "₹67.0 Cr",
+   "avg_value_raw": 669903405.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:CHEMPLASTS",
-   "close": 338.4,
+   "close": 329.45,
    "flag": false,
    "leader": {
     "1m": true,
@@ -2978,105 +1981,33 @@
    "name": "Chemplast Sanmar Limited",
    "rating": {
     "fundamentals": 36.0,
-    "momentum": 91.0,
-    "multibagger": 36.0,
-    "score": 73.0,
+    "momentum": 93.0,
+    "multibagger": 39.0,
+    "score": 72.0,
     "setup": 100.0,
     "trend": 100.0,
-    "volatility": 59.0
+    "volatility": 48.0
    },
    "returns": {
-    "1m": 0.3623,
-    "3m": 0.9211,
-    "6m": 0.5035
+    "1m": 0.3176,
+    "3m": 0.9227,
+    "6m": 0.5361
    },
-   "risk_pct": 8.84,
+   "risk_pct": 12.14,
    "risk_wide": true,
    "setup_age": 0,
-   "stop": 330.0,
+   "stop": 318.05,
    "symbol": "CHEMPLASTS",
-   "to_trigger_pct": 6.97,
+   "to_trigger_pct": 9.88,
    "trigger": 362.0,
-   "vol_ratio": 0.25
-  },
-  {
-   "adr_pct": 6.4,
-   "avg_value": "₹294.9 Cr",
-   "avg_value_raw": 2948780188.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:BBOX",
-   "close": 1122.6,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Black Box Limited",
-   "rating": {
-    "fundamentals": 71.0,
-    "momentum": 71.0,
-    "multibagger": 79.0,
-    "score": 73.0,
-    "setup": 55.0,
-    "trend": 100.0,
-    "volatility": 65.0
-   },
-   "returns": {
-    "1m": 0.2757,
-    "3m": 0.5071,
-    "6m": 0.0774
-   },
-   "risk_pct": 5.35,
-   "risk_wide": false,
-   "setup_age": 2,
-   "stop": 1102.7,
-   "symbol": "BBOX",
-   "to_trigger_pct": 3.78,
-   "trigger": 1165.0,
-   "vol_ratio": 0.69
-  },
-  {
-   "adr_pct": 4.89,
-   "avg_value": "₹84.0 Cr",
-   "avg_value_raw": 840100471.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:IGIL",
-   "close": 460.85,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "International Gemological Institute Lim…",
-   "rating": {
-    "fundamentals": 99.0,
-    "momentum": 82.0,
-    "multibagger": 55.0,
-    "score": 72.0,
-    "setup": 64.0,
-    "trend": 100.0,
-    "volatility": 33.0
-   },
-   "returns": {
-    "1m": 0.0377,
-    "3m": 0.4809,
-    "6m": 0.2956
-   },
-   "risk_pct": 10.29,
-   "risk_wide": true,
-   "setup_age": 4,
-   "stop": 455.15,
-   "symbol": "IGIL",
-   "to_trigger_pct": 10.09,
-   "trigger": 507.35,
-   "vol_ratio": 0.57
+   "vol_ratio": 0.15
   },
   {
    "adr_pct": 5.97,
-   "avg_value": "₹14.7 Cr",
-   "avg_value_raw": 147477682.0,
+   "avg_value": "₹14.9 Cr",
+   "avg_value_raw": 148514828.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:MACPOWER",
-   "close": 2464.9,
+   "close": 2383.7,
    "flag": false,
    "leader": {
     "1m": true,
@@ -3086,105 +2017,141 @@
    "name": "Macpower CNC Machines Limited",
    "rating": {
     "fundamentals": 94.0,
-    "momentum": 92.0,
-    "multibagger": 43.0,
-    "score": 72.0,
-    "setup": 65.0,
-    "trend": 100.0,
-    "volatility": 34.0
-   },
-   "returns": {
-    "1m": 0.1365,
-    "3m": 0.3178,
-    "6m": 1.3429
-   },
-   "risk_pct": 11.56,
-   "risk_wide": true,
-   "setup_age": 2,
-   "stop": 2446.6,
-   "symbol": "MACPOWER",
-   "to_trigger_pct": 12.23,
-   "trigger": 2766.4,
-   "vol_ratio": 0.71
-  },
-  {
-   "adr_pct": 4.64,
-   "avg_value": "₹70.6 Cr",
-   "avg_value_raw": 706054170.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ICIL",
-   "close": 694.75,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": true
-   },
-   "name": "Indo Count Industries Limited",
-   "rating": {
-    "fundamentals": 73.0,
     "momentum": 93.0,
-    "multibagger": 86.0,
+    "multibagger": 54.0,
     "score": 71.0,
     "setup": 48.0,
     "trend": 100.0,
-    "volatility": 25.0
+    "volatility": 33.0
    },
    "returns": {
-    "1m": 0.205,
-    "3m": 0.581,
-    "6m": 0.7118
+    "1m": 0.1187,
+    "3m": 0.2934,
+    "6m": 1.0166
+   },
+   "risk_pct": 16.48,
+   "risk_wide": true,
+   "setup_age": 3,
+   "stop": 2310.5,
+   "symbol": "MACPOWER",
+   "to_trigger_pct": 16.05,
+   "trigger": 2766.4,
+   "vol_ratio": 0.95
+  },
+  {
+   "adr_pct": 4.89,
+   "avg_value": "₹5.5 Cr",
+   "avg_value_raw": 55493383.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:DBOL",
+   "close": 158.9,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Dhampur Bio Organics Limited",
+   "rating": {
+    "fundamentals": 66.0,
+    "momentum": 83.0,
+    "multibagger": 67.0,
+    "score": 70.0,
+    "setup": 70.0,
+    "trend": 100.0,
+    "volatility": 32.0
+   },
+   "returns": {
+    "1m": 0.1416,
+    "3m": 0.3404,
+    "6m": 0.3536
+   },
+   "risk_pct": 6.85,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 153.58,
+   "symbol": "DBOL",
+   "to_trigger_pct": 3.76,
+   "trigger": 164.87,
+   "vol_ratio": 0.4
+  },
+  {
+   "adr_pct": 5.98,
+   "avg_value": "₹29.6 Cr",
+   "avg_value_raw": 296257184.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ROSSTECH",
+   "close": 1755.7,
+   "flag": false,
+   "leader": {
+    "1m": false,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Rossell Techsys Limited",
+   "rating": {
+    "fundamentals": 66.0,
+    "momentum": 93.0,
+    "multibagger": 98.0,
+    "score": 69.0,
+    "setup": 20.0,
+    "trend": 100.0,
+    "volatility": 45.0
+   },
+   "returns": {
+    "1m": 0.127,
+    "3m": 0.4459,
+    "6m": 0.7085
    },
    "risk_pct": 5.99,
    "risk_wide": true,
-   "setup_age": 0,
-   "stop": 685.3,
-   "symbol": "ICIL",
-   "to_trigger_pct": 4.93,
-   "trigger": 729.0,
-   "vol_ratio": 0.24
+   "setup_age": 2,
+   "stop": 1661.7,
+   "symbol": "ROSSTECH",
+   "to_trigger_pct": 0.67,
+   "trigger": 1767.5,
+   "vol_ratio": 2.77
   },
   {
-   "adr_pct": 8.44,
-   "avg_value": "₹343.4 Cr",
-   "avg_value_raw": 3433654929.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:QUICKHEAL",
-   "close": 286.52,
+   "adr_pct": 6.25,
+   "avg_value": "₹299.9 Cr",
+   "avg_value_raw": 2999409054.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:BBOX",
+   "close": 1120.1,
    "flag": false,
    "leader": {
     "1m": true,
     "3m": true,
     "6m": false
    },
-   "name": "Quick Heal Technologies Limited",
+   "name": "Black Box Limited",
    "rating": {
-    "fundamentals": null,
-    "momentum": 93.0,
-    "multibagger": 67.0,
-    "score": 71.0,
-    "setup": 50.0,
+    "fundamentals": 71.0,
+    "momentum": 72.0,
+    "multibagger": 37.0,
+    "score": 68.0,
+    "setup": 59.0,
     "trend": 100.0,
-    "volatility": 44.0
+    "volatility": 67.0
    },
    "returns": {
-    "1m": 0.9112,
-    "3m": 0.9428,
-    "6m": 0.5717
+    "1m": 0.2344,
+    "3m": 0.3987,
+    "6m": 0.0949
    },
-   "risk_pct": 13.15,
-   "risk_wide": true,
+   "risk_pct": 5.32,
+   "risk_wide": false,
    "setup_age": 0,
-   "stop": 286.52,
-   "symbol": "QUICKHEAL",
-   "to_trigger_pct": 15.14,
-   "trigger": 329.9,
-   "vol_ratio": 0.14
+   "stop": 1103.0,
+   "symbol": "BBOX",
+   "to_trigger_pct": 4.01,
+   "trigger": 1165.0,
+   "vol_ratio": 0.47
   },
   {
-   "adr_pct": 4.66,
-   "avg_value": "₹74.1 Cr",
-   "avg_value_raw": 740527029.0,
+   "adr_pct": 4.56,
+   "avg_value": "₹72.1 Cr",
+   "avg_value_raw": 720724513.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHILPAMED",
-   "close": 965.85,
+   "close": 940.7,
    "flag": false,
    "leader": {
     "1m": false,
@@ -3194,69 +2161,213 @@
    "name": "Shilpa Medicare Limited",
    "rating": {
     "fundamentals": null,
-    "momentum": 73.0,
-    "multibagger": 78.0,
-    "score": 70.0,
-    "setup": 71.0,
+    "momentum": 70.0,
+    "multibagger": 72.0,
+    "score": 67.0,
+    "setup": 70.0,
     "trend": 100.0,
-    "volatility": 25.0
+    "volatility": 20.0
    },
    "returns": {
-    "1m": 0.0552,
-    "3m": 0.0276,
-    "6m": 0.7703
+    "1m": 0.0444,
+    "3m": -0.0213,
+    "6m": 0.7062
    },
-   "risk_pct": 7.02,
+   "risk_pct": 10.02,
    "risk_wide": true,
    "setup_age": 0,
-   "stop": 955.85,
+   "stop": 925.0,
    "symbol": "SHILPAMED",
-   "to_trigger_pct": 6.43,
+   "to_trigger_pct": 9.28,
    "trigger": 1028.0,
-   "vol_ratio": 0.52
+   "vol_ratio": 0.61
   },
   {
-   "adr_pct": 6.59,
-   "avg_value": "₹60.3 Cr",
-   "avg_value_raw": 603331547.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MANAKCOAT",
-   "close": 200.39,
+   "adr_pct": 4.02,
+   "avg_value": "₹65.3 Cr",
+   "avg_value_raw": 653001143.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:JYOTICNC",
+   "close": 1173.8,
+   "flag": false,
+   "leader": {
+    "1m": false,
+    "3m": false,
+    "6m": true
+   },
+   "name": "Jyoti CNC Automation Limited",
+   "rating": {
+    "fundamentals": 67.0,
+    "momentum": 83.0,
+    "multibagger": 75.0,
+    "score": 67.0,
+    "setup": 57.0,
+    "trend": 100.0,
+    "volatility": 16.0
+   },
+   "returns": {
+    "1m": 0.0952,
+    "3m": 0.1917,
+    "6m": 0.5906
+   },
+   "risk_pct": 8.22,
+   "risk_wide": true,
+   "setup_age": 3,
+   "stop": 1122.4,
+   "symbol": "JYOTICNC",
+   "to_trigger_pct": 4.18,
+   "trigger": 1222.9,
+   "vol_ratio": 0.65
+  },
+  {
+   "adr_pct": 6.42,
+   "avg_value": "₹44.4 Cr",
+   "avg_value_raw": 443695824.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:FAZE3Q",
+   "close": 682.0,
    "flag": false,
    "leader": {
     "1m": true,
-    "3m": true,
-    "6m": true
+    "3m": false,
+    "6m": false
    },
-   "name": "Manaksia Coated Metals & Industries Lim…",
+   "name": "Faze Three Limited",
    "rating": {
-    "fundamentals": 74.0,
-    "momentum": 94.0,
-    "multibagger": 48.0,
-    "score": 69.0,
+    "fundamentals": 65.0,
+    "momentum": 75.0,
+    "multibagger": 80.0,
+    "score": 66.0,
     "setup": 47.0,
     "trend": 100.0,
-    "volatility": 50.0
+    "volatility": 35.0
    },
    "returns": {
-    "1m": 0.2384,
-    "3m": 0.6112,
-    "6m": 0.756
+    "1m": 0.1614,
+    "3m": 0.3934,
+    "6m": 0.1414
    },
-   "risk_pct": 6.73,
+   "risk_pct": 8.76,
    "risk_wide": true,
    "setup_age": 0,
-   "stop": 199.61,
-   "symbol": "MANAKCOAT",
-   "to_trigger_pct": 6.8,
-   "trigger": 214.02,
-   "vol_ratio": 0.32
+   "stop": 653.25,
+   "symbol": "FAZE3Q",
+   "to_trigger_pct": 4.98,
+   "trigger": 715.95,
+   "vol_ratio": 0.28
   },
   {
-   "adr_pct": 5.55,
-   "avg_value": "₹67.2 Cr",
-   "avg_value_raw": 672188724.0,
+   "adr_pct": 7.19,
+   "avg_value": "₹11.6 Cr",
+   "avg_value_raw": 116045365.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MENONBE",
+   "close": 374.75,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": true
+   },
+   "name": "Menon Bearings Limited",
+   "rating": {
+    "fundamentals": 96.0,
+    "momentum": 92.0,
+    "multibagger": 32.0,
+    "score": 66.0,
+    "setup": 36.0,
+    "trend": 100.0,
+    "volatility": 42.0
+   },
+   "returns": {
+    "1m": 0.1678,
+    "3m": 0.2597,
+    "6m": 1.1362
+   },
+   "risk_pct": 13.81,
+   "risk_wide": true,
+   "setup_age": 1,
+   "stop": 353.1,
+   "symbol": "MENONBE",
+   "to_trigger_pct": 9.33,
+   "trigger": 409.7,
+   "vol_ratio": 1.2
+  },
+  {
+   "adr_pct": 4.84,
+   "avg_value": "₹145.2 Cr",
+   "avg_value_raw": 1452012905.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:GOKEX",
+   "close": 923.85,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Gokaldas Exports Limited",
+   "rating": {
+    "fundamentals": 57.0,
+    "momentum": 66.0,
+    "multibagger": 47.0,
+    "score": 66.0,
+    "setup": 79.0,
+    "trend": 100.0,
+    "volatility": 41.0
+   },
+   "returns": {
+    "1m": 0.2507,
+    "3m": 0.1761,
+    "6m": 0.1284
+   },
+   "risk_pct": 7.78,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 908.4,
+   "symbol": "GOKEX",
+   "to_trigger_pct": 6.62,
+   "trigger": 985.0,
+   "vol_ratio": 0.53
+  },
+  {
+   "adr_pct": 5.32,
+   "avg_value": "₹162.7 Cr",
+   "avg_value_raw": 1626894045.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:COHANCE",
+   "close": 575.45,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Cohance Lifesciences Limited",
+   "rating": {
+    "fundamentals": 22.0,
+    "momentum": 85.0,
+    "multibagger": 85.0,
+    "score": 65.0,
+    "setup": 56.0,
+    "trend": 100.0,
+    "volatility": 38.0
+   },
+   "returns": {
+    "1m": 0.2525,
+    "3m": 0.3072,
+    "6m": 0.4179
+   },
+   "risk_pct": 6.86,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 545.0,
+   "symbol": "COHANCE",
+   "to_trigger_pct": 1.69,
+   "trigger": 585.15,
+   "vol_ratio": 0.35
+  },
+  {
+   "adr_pct": 5.54,
+   "avg_value": "₹67.0 Cr",
+   "avg_value_raw": 669558104.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:GMMPFAUDLR",
-   "close": 1594.6,
+   "close": 1566.5,
    "flag": false,
    "leader": {
     "1m": true,
@@ -3266,141 +2377,69 @@
    "name": "GMM Pfaudler Limited",
    "rating": {
     "fundamentals": 34.0,
-    "momentum": 87.0,
-    "multibagger": 87.0,
-    "score": 68.0,
+    "momentum": 88.0,
+    "multibagger": 70.0,
+    "score": 64.0,
     "setup": 41.0,
-    "trend": 100.0,
-    "volatility": 64.0
-   },
-   "returns": {
-    "1m": 0.3393,
-    "3m": 0.2088,
-    "6m": 0.9697
-   },
-   "risk_pct": 4.53,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 1569.1,
-   "symbol": "GMMPFAUDLR",
-   "to_trigger_pct": 3.07,
-   "trigger": 1643.6,
-   "vol_ratio": 0.32
-  },
-  {
-   "adr_pct": 5.99,
-   "avg_value": "₹14.4 Cr",
-   "avg_value_raw": 144305743.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:JAYKAY",
-   "close": 220.77,
-   "flag": false,
-   "leader": {
-    "1m": false,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Jaykay Enterprises Limited",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 77.0,
-    "multibagger": 31.0,
-    "score": 67.0,
-    "setup": 69.0,
     "trend": 100.0,
     "volatility": 54.0
    },
    "returns": {
-    "1m": 0.2408,
-    "3m": 0.3373,
-    "6m": 0.2467
+    "1m": 0.3415,
+    "3m": 0.1977,
+    "6m": 0.9348
    },
-   "risk_pct": 4.67,
-   "risk_wide": false,
+   "risk_pct": 6.15,
+   "risk_wide": true,
    "setup_age": 0,
-   "stop": 218.07,
-   "symbol": "JAYKAY",
-   "to_trigger_pct": 3.62,
-   "trigger": 228.76,
+   "stop": 1542.6,
+   "symbol": "GMMPFAUDLR",
+   "to_trigger_pct": 4.92,
+   "trigger": 1643.6,
+   "vol_ratio": 0.36
+  },
+  {
+   "adr_pct": 5.65,
+   "avg_value": "₹44.0 Cr",
+   "avg_value_raw": 439717453.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SUDEEPPHRM",
+   "close": 1489.2,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": true
+   },
+   "name": "Sudeep Pharma Limited",
+   "rating": {
+    "fundamentals": 82.0,
+    "momentum": 89.0,
+    "multibagger": 37.0,
+    "score": 64.0,
+    "setup": 46.0,
+    "trend": 100.0,
+    "volatility": 24.0
+   },
+   "returns": {
+    "1m": 0.2286,
+    "3m": 0.2381,
+    "6m": 0.7667
+   },
+   "risk_pct": 11.01,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 1468.5,
+   "symbol": "SUDEEPPHRM",
+   "to_trigger_pct": 10.8,
+   "trigger": 1650.1,
    "vol_ratio": 0.63
   },
   {
-   "adr_pct": 5.44,
-   "avg_value": "₹6.0 Cr",
-   "avg_value_raw": 59813606.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ALICON",
-   "close": 1004.55,
-   "flag": false,
-   "leader": {
-    "1m": false,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Alicon Castalloy Limited",
-   "rating": {
-    "fundamentals": 64.0,
-    "momentum": 86.0,
-    "multibagger": 46.0,
-    "score": 66.0,
-    "setup": 70.0,
-    "trend": 100.0,
-    "volatility": 23.0
-   },
-   "returns": {
-    "1m": 0.0076,
-    "3m": 0.3564,
-    "6m": 0.5314
-   },
-   "risk_pct": 8.81,
-   "risk_wide": true,
-   "setup_age": 4,
-   "stop": 1001.0,
-   "symbol": "ALICON",
-   "to_trigger_pct": 9.27,
-   "trigger": 1097.7,
-   "vol_ratio": 0.14
-  },
-  {
-   "adr_pct": 5.41,
-   "avg_value": "₹21.0 Cr",
-   "avg_value_raw": 210074293.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:KRISHNADEF",
-   "close": 1502.4,
-   "flag": false,
-   "leader": {
-    "1m": false,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Krishna Defence And Allied Industries L…",
-   "rating": {
-    "fundamentals": 100.0,
-    "momentum": 74.0,
-    "multibagger": 27.0,
-    "score": 66.0,
-    "setup": 55.0,
-    "trend": 100.0,
-    "volatility": 41.0
-   },
-   "returns": {
-    "1m": 0.1835,
-    "3m": 0.4041,
-    "6m": 0.1382
-   },
-   "risk_pct": 9.56,
-   "risk_wide": true,
-   "setup_age": 2,
-   "stop": 1473.3,
-   "symbol": "KRISHNADEF",
-   "to_trigger_pct": 8.43,
-   "trigger": 1629.0,
-   "vol_ratio": 0.82
-  },
-  {
-   "adr_pct": 6.93,
-   "avg_value": "₹267.7 Cr",
-   "avg_value_raw": 2676819191.0,
+   "adr_pct": 7.04,
+   "avg_value": "₹271.3 Cr",
+   "avg_value_raw": 2712500975.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:GREAVESCOT",
-   "close": 354.2,
+   "close": 363.4,
    "flag": false,
    "leader": {
     "1m": true,
@@ -3411,140 +2450,104 @@
    "rating": {
     "fundamentals": 39.0,
     "momentum": 97.0,
-    "multibagger": 78.0,
-    "score": 66.0,
+    "multibagger": 56.0,
+    "score": 63.0,
     "setup": 45.0,
     "trend": 100.0,
-    "volatility": 33.0
+    "volatility": 34.0
    },
    "returns": {
-    "1m": 0.3284,
-    "3m": 0.8295,
-    "6m": 0.8444
+    "1m": 0.3791,
+    "3m": 0.8902,
+    "6m": 0.8304
    },
-   "risk_pct": 12.07,
+   "risk_pct": 13.31,
    "risk_wide": true,
-   "setup_age": 1,
-   "stop": 351.45,
+   "setup_age": 2,
+   "stop": 346.5,
    "symbol": "GREAVESCOT",
-   "to_trigger_pct": 12.85,
+   "to_trigger_pct": 9.99,
    "trigger": 399.7,
-   "vol_ratio": 0.26
+   "vol_ratio": 0.53
   },
   {
-   "adr_pct": 4.7,
-   "avg_value": "₹15.6 Cr",
-   "avg_value_raw": 156386850.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:CYIENTDLM",
-   "close": 869.85,
+   "adr_pct": 6.01,
+   "avg_value": "₹14.8 Cr",
+   "avg_value_raw": 147946818.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:JAYKAY",
+   "close": 212.26,
    "flag": false,
    "leader": {
     "1m": false,
-    "3m": false,
-    "6m": true
-   },
-   "name": "Cyient DLM Limited",
-   "rating": {
-    "fundamentals": 60.0,
-    "momentum": 69.0,
-    "multibagger": 55.0,
-    "score": 65.0,
-    "setup": 74.0,
-    "trend": 100.0,
-    "volatility": 29.0
-   },
-   "returns": {
-    "1m": 0.0614,
-    "3m": -0.0579,
-    "6m": 0.8543
-   },
-   "risk_pct": 7.22,
-   "risk_wide": true,
-   "setup_age": 4,
-   "stop": 845.0,
-   "symbol": "CYIENTDLM",
-   "to_trigger_pct": 4.71,
-   "trigger": 910.8,
-   "vol_ratio": 0.68
-  },
-  {
-   "adr_pct": 4.77,
-   "avg_value": "₹5.5 Cr",
-   "avg_value_raw": 55057935.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:DBOL",
-   "close": 160.05,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
+    "3m": true,
     "6m": false
    },
-   "name": "Dhampur Bio Organics Limited",
+   "name": "Jaykay Enterprises Limited",
    "rating": {
-    "fundamentals": 66.0,
-    "momentum": 81.0,
-    "multibagger": 45.0,
-    "score": 65.0,
-    "setup": 66.0,
+    "fundamentals": null,
+    "momentum": 73.0,
+    "multibagger": 31.0,
+    "score": 61.0,
+    "setup": 69.0,
     "trend": 100.0,
-    "volatility": 28.0
+    "volatility": 27.0
    },
    "returns": {
-    "1m": 0.2354,
-    "3m": 0.3295,
-    "6m": 0.3756
+    "1m": 0.184,
+    "3m": 0.2839,
+    "6m": 0.1506
    },
-   "risk_pct": 5.99,
+   "risk_pct": 9.94,
    "risk_wide": true,
    "setup_age": 0,
-   "stop": 155.0,
-   "symbol": "DBOL",
-   "to_trigger_pct": 3.01,
-   "trigger": 164.87,
-   "vol_ratio": 0.47
+   "stop": 206.01,
+   "symbol": "JAYKAY",
+   "to_trigger_pct": 7.77,
+   "trigger": 228.76,
+   "vol_ratio": 0.69
   },
   {
-   "adr_pct": 4.78,
-   "avg_value": "₹142.9 Cr",
-   "avg_value_raw": 1428511873.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:GOKEX",
-   "close": 950.85,
+   "adr_pct": 4.91,
+   "avg_value": "₹248.4 Cr",
+   "avg_value_raw": 2484438840.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:URBANCO",
+   "close": 198.58,
    "flag": false,
    "leader": {
     "1m": true,
     "3m": false,
     "6m": false
    },
-   "name": "Gokaldas Exports Limited",
+   "name": "Urban Company Limited",
    "rating": {
-    "fundamentals": 57.0,
-    "momentum": 71.0,
-    "multibagger": 94.0,
-    "score": 65.0,
-    "setup": 38.0,
+    "fundamentals": 49.0,
+    "momentum": 81.0,
+    "multibagger": 67.0,
+    "score": 61.0,
+    "setup": 44.0,
     "trend": 100.0,
-    "volatility": 38.0
+    "volatility": 23.0
    },
    "returns": {
-    "1m": 0.3332,
-    "3m": 0.2282,
-    "6m": 0.2127
+    "1m": 0.128,
+    "3m": 0.1899,
+    "6m": 0.5258
    },
-   "risk_pct": 5.45,
+   "risk_pct": 7.28,
    "risk_wide": true,
-   "setup_age": 1,
-   "stop": 931.3,
-   "symbol": "GOKEX",
-   "to_trigger_pct": 3.59,
-   "trigger": 985.0,
-   "vol_ratio": 0.71
+   "setup_age": 0,
+   "stop": 193.7,
+   "symbol": "URBANCO",
+   "to_trigger_pct": 5.2,
+   "trigger": 208.9,
+   "vol_ratio": 0.59
   },
   {
-   "adr_pct": 5.91,
-   "avg_value": "₹117.4 Cr",
-   "avg_value_raw": 1173579159.0,
+   "adr_pct": 6.13,
+   "avg_value": "₹119.7 Cr",
+   "avg_value_raw": 1196837613.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:PARAGMILK",
-   "close": 379.05,
+   "close": 359.15,
    "flag": false,
    "leader": {
     "1m": true,
@@ -3554,141 +2557,141 @@
    "name": "Parag Milk Foods Limited",
    "rating": {
     "fundamentals": 48.0,
-    "momentum": 90.0,
-    "multibagger": 70.0,
-    "score": 65.0,
+    "momentum": 89.0,
+    "multibagger": 66.0,
+    "score": 60.0,
     "setup": 30.0,
     "trend": 100.0,
-    "volatility": 54.0
+    "volatility": 28.0
    },
    "returns": {
-    "1m": 0.1487,
-    "3m": 0.4312,
-    "6m": 0.6416
+    "1m": 0.0456,
+    "3m": 0.3376,
+    "6m": 0.5642
    },
-   "risk_pct": 4.46,
-   "risk_wide": false,
-   "setup_age": 3,
-   "stop": 376.35,
-   "symbol": "PARAGMILK",
-   "to_trigger_pct": 3.92,
-   "trigger": 393.9,
-   "vol_ratio": 1.08
-  },
-  {
-   "adr_pct": 5.83,
-   "avg_value": "₹26.7 Cr",
-   "avg_value_raw": 267154853.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ROSSTECH",
-   "close": 1747.0,
-   "flag": false,
-   "leader": {
-    "1m": false,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Rossell Techsys Limited",
-   "rating": {
-    "fundamentals": 66.0,
-    "momentum": 91.0,
-    "multibagger": 63.0,
-    "score": 63.0,
-    "setup": 25.0,
-    "trend": 100.0,
-    "volatility": 37.0
-   },
-   "returns": {
-    "1m": 0.1406,
-    "3m": 0.4479,
-    "6m": 0.6761
-   },
-   "risk_pct": 6.93,
+   "risk_pct": 9.34,
    "risk_wide": true,
-   "setup_age": 1,
-   "stop": 1645.0,
-   "symbol": "ROSSTECH",
-   "to_trigger_pct": 1.17,
-   "trigger": 1767.5,
-   "vol_ratio": 2.88
+   "setup_age": 4,
+   "stop": 357.1,
+   "symbol": "PARAGMILK",
+   "to_trigger_pct": 9.68,
+   "trigger": 393.9,
+   "vol_ratio": 0.81
   },
   {
-   "adr_pct": 5.31,
-   "avg_value": "₹149.5 Cr",
-   "avg_value_raw": 1495194197.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SHUKRAMED",
-   "close": 110.27,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Shukra Medtech Limited",
-   "rating": {
-    "fundamentals": 98.0,
-    "momentum": 100.0,
-    "multibagger": 18.0,
-    "score": 62.0,
-    "setup": 50.0,
-    "trend": 17.0,
-    "volatility": 82.0
-   },
-   "returns": {
-    "1m": 0.3415,
-    "3m": 1.0432,
-    "6m": null
-   },
-   "risk_pct": 2.03,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 110.17,
-   "symbol": "SHUKRAMED",
-   "to_trigger_pct": 1.98,
-   "trigger": 112.45,
-   "vol_ratio": 0.23
-  },
-  {
-   "adr_pct": 5.27,
-   "avg_value": "₹161.6 Cr",
-   "avg_value_raw": 1616154496.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:COHANCE",
-   "close": 555.4,
+   "adr_pct": 5.32,
+   "avg_value": "₹14.1 Cr",
+   "avg_value_raw": 140732893.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MMFL",
+   "close": 698.35,
    "flag": false,
    "leader": {
     "1m": true,
     "3m": false,
     "6m": false
    },
-   "name": "Cohance Lifesciences Limited",
+   "name": "MM Forgings Limited",
    "rating": {
-    "fundamentals": 22.0,
-    "momentum": 77.0,
-    "multibagger": 70.0,
-    "score": 61.0,
-    "setup": 59.0,
+    "fundamentals": 83.0,
+    "momentum": 75.0,
+    "multibagger": 40.0,
+    "score": 59.0,
+    "setup": 38.0,
     "trend": 100.0,
-    "volatility": 35.0
+    "volatility": 23.0
    },
    "returns": {
-    "1m": 0.2169,
-    "3m": 0.2472,
-    "6m": 0.3422
+    "1m": 0.0814,
+    "3m": 0.1055,
+    "6m": 0.4865
    },
-   "risk_pct": 8.52,
+   "risk_pct": 8.28,
+   "risk_wide": true,
+   "setup_age": 1,
+   "stop": 687.65,
+   "symbol": "MMFL",
+   "to_trigger_pct": 7.35,
+   "trigger": 749.7,
+   "vol_ratio": 1.52
+  },
+  {
+   "adr_pct": 6.79,
+   "avg_value": "₹43.7 Cr",
+   "avg_value_raw": 437360378.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:KOPRAN",
+   "close": 286.05,
+   "flag": false,
+   "leader": {
+    "1m": false,
+    "3m": true,
+    "6m": true
+   },
+   "name": "Kopran Limited",
+   "rating": {
+    "fundamentals": 65.0,
+    "momentum": 82.0,
+    "multibagger": 22.0,
+    "score": 58.0,
+    "setup": 34.0,
+    "trend": 100.0,
+    "volatility": 44.0
+   },
+   "returns": {
+    "1m": 0.0711,
+    "3m": 0.2159,
+    "6m": 0.4744
+   },
+   "risk_pct": 10.92,
    "risk_wide": true,
    "setup_age": 0,
-   "stop": 535.3,
-   "symbol": "COHANCE",
-   "to_trigger_pct": 5.36,
-   "trigger": 585.15,
+   "stop": 280.55,
+   "symbol": "KOPRAN",
+   "to_trigger_pct": 10.1,
+   "trigger": 314.95,
    "vol_ratio": 0.34
   },
   {
-   "adr_pct": 5.69,
-   "avg_value": "₹90.8 Cr",
-   "avg_value_raw": 907517517.0,
+   "adr_pct": 5.01,
+   "avg_value": "₹96.7 Cr",
+   "avg_value_raw": 966909831.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:DIACABS",
+   "close": 392.55,
+   "flag": false,
+   "leader": {
+    "1m": false,
+    "3m": false,
+    "6m": true
+   },
+   "name": "Diamond Power Infrastructure Limited",
+   "rating": {
+    "fundamentals": 73.0,
+    "momentum": 79.0,
+    "multibagger": 54.0,
+    "score": 58.0,
+    "setup": 24.0,
+    "trend": 100.0,
+    "volatility": 20.0
+   },
+   "returns": {
+    "1m": 0.0724,
+    "3m": 0.0637,
+    "6m": 0.8761
+   },
+   "risk_pct": 12.39,
+   "risk_wide": true,
+   "setup_age": 2,
+   "stop": 376.3,
+   "symbol": "DIACABS",
+   "to_trigger_pct": 9.41,
+   "trigger": 429.5,
+   "vol_ratio": 1.58
+  },
+  {
+   "adr_pct": 5.81,
+   "avg_value": "₹91.2 Cr",
+   "avg_value_raw": 911804421.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:CARRARO",
-   "close": 598.25,
+   "close": 618.55,
    "flag": false,
    "leader": {
     "1m": true,
@@ -3698,141 +2701,69 @@
    "name": "Carraro India Limited",
    "rating": {
     "fundamentals": 68.0,
-    "momentum": 58.0,
-    "multibagger": 22.0,
-    "score": 58.0,
-    "setup": 64.0,
+    "momentum": 63.0,
+    "multibagger": 20.0,
+    "score": 55.0,
+    "setup": 50.0,
     "trend": 83.0,
-    "volatility": 54.0
+    "volatility": 46.0
    },
    "returns": {
-    "1m": 0.2761,
-    "3m": 0.0839,
-    "6m": 0.1132
+    "1m": 0.3434,
+    "3m": 0.1488,
+    "6m": 0.1035
    },
-   "risk_pct": 13.74,
+   "risk_pct": 15.58,
    "risk_wide": true,
-   "setup_age": 1,
-   "stop": 595.1,
+   "setup_age": 2,
+   "stop": 582.4,
    "symbol": "CARRARO",
-   "to_trigger_pct": 15.32,
+   "to_trigger_pct": 11.54,
    "trigger": 689.9,
-   "vol_ratio": 0.05
+   "vol_ratio": 0.15
   },
   {
-   "adr_pct": 7.59,
-   "avg_value": "₹205.0 Cr",
-   "avg_value_raw": 2050186087.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:KITEX",
-   "close": 179.59,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Kitex Garments Limited",
-   "rating": {
-    "fundamentals": 37.0,
-    "momentum": 73.0,
-    "multibagger": 1.0,
-    "score": 57.0,
-    "setup": 72.0,
-    "trend": 67.0,
-    "volatility": 81.0
-   },
-   "returns": {
-    "1m": 0.3622,
-    "3m": 0.4293,
-    "6m": 0.114
-   },
-   "risk_pct": 7.46,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 176.5,
-   "symbol": "KITEX",
-   "to_trigger_pct": 6.2,
-   "trigger": 190.72,
-   "vol_ratio": 0.17
-  },
-  {
-   "adr_pct": 5.33,
-   "avg_value": "₹26.4 Cr",
-   "avg_value_raw": 263844128.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SUNSHINE",
-   "close": 579.4,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Sunshine Pictures Limited",
-   "rating": {
-    "fundamentals": 75.0,
-    "momentum": 71.0,
-    "multibagger": 11.0,
-    "score": 54.0,
-    "setup": 85.0,
-    "trend": 17.0,
-    "volatility": 47.0
-   },
-   "returns": {
-    "1m": 0.1548,
-    "3m": 0.1367,
-    "6m": null
-   },
-   "risk_pct": 10.01,
-   "risk_wide": true,
-   "setup_age": 1,
-   "stop": 571.0,
-   "symbol": "SUNSHINE",
-   "to_trigger_pct": 9.51,
-   "trigger": 634.5,
-   "vol_ratio": 0.16
-  },
-  {
-   "adr_pct": 7.69,
-   "avg_value": "₹31.7 Cr",
-   "avg_value_raw": 316704320.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:MOMSBELIEF",
-   "close": 294.45,
+   "adr_pct": 4.99,
+   "avg_value": "₹9.1 Cr",
+   "avg_value_raw": 91342908.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:SASKEN",
+   "close": 2235.8,
    "flag": false,
    "leader": {
     "1m": true,
     "3m": false,
     "6m": false
    },
-   "name": "Rays of Belief Limited",
+   "name": "Sasken Technologies Limited",
    "rating": {
-    "fundamentals": 82.0,
-    "momentum": 88.0,
-    "multibagger": 1.0,
-    "score": 53.0,
-    "setup": 58.0,
-    "trend": 17.0,
-    "volatility": 60.0
+    "fundamentals": 80.0,
+    "momentum": 56.0,
+    "multibagger": 17.0,
+    "score": 54.0,
+    "setup": 40.0,
+    "trend": 100.0,
+    "volatility": 36.0
    },
    "returns": {
-    "1m": 0.0353,
-    "3m": 0.3447,
-    "6m": null
+    "1m": 0.2065,
+    "3m": 0.2535,
+    "6m": -0.1355
    },
-   "risk_pct": 14.93,
+   "risk_pct": 6.04,
    "risk_wide": true,
-   "setup_age": 4,
-   "stop": 285.0,
-   "symbol": "MOMSBELIEF",
-   "to_trigger_pct": 13.77,
-   "trigger": 335.0,
-   "vol_ratio": 0.43
+   "setup_age": 0,
+   "stop": 2226.0,
+   "symbol": "SASKEN",
+   "to_trigger_pct": 5.96,
+   "trigger": 2369.0,
+   "vol_ratio": 0.56
   },
   {
-   "adr_pct": 4.35,
-   "avg_value": "₹67.6 Cr",
-   "avg_value_raw": 676448648.0,
+   "adr_pct": 4.41,
+   "avg_value": "₹69.0 Cr",
+   "avg_value_raw": 689693238.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:SYMBIOTEC",
-   "close": 1695.8,
+   "close": 1701.9,
    "flag": false,
    "leader": {
     "1m": true,
@@ -3842,69 +2773,33 @@
    "name": "Symbiotec Pharmalab Limited",
    "rating": {
     "fundamentals": 94.0,
-    "momentum": 95.0,
-    "multibagger": 10.0,
-    "score": 50.0,
-    "setup": 47.0,
+    "momentum": 97.0,
+    "multibagger": 19.0,
+    "score": 49.0,
+    "setup": 37.0,
     "trend": 17.0,
-    "volatility": 23.0
+    "volatility": 16.0
    },
    "returns": {
-    "1m": 0.046,
-    "3m": 0.4889,
+    "1m": 0.0605,
+    "3m": 0.5015,
     "6m": null
    },
-   "risk_pct": 5.66,
+   "risk_pct": 9.04,
    "risk_wide": true,
-   "setup_age": 0,
-   "stop": 1685.0,
+   "setup_age": 1,
+   "stop": 1624.6,
    "symbol": "SYMBIOTEC",
-   "to_trigger_pct": 5.32,
+   "to_trigger_pct": 4.94,
    "trigger": 1786.0,
-   "vol_ratio": 0.56
+   "vol_ratio": 0.79
   },
   {
-   "adr_pct": 7.66,
-   "avg_value": "₹400.3 Cr",
-   "avg_value_raw": 4003076185.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:HEGAM",
-   "close": 345.8,
-   "flag": true,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "HEG Advanced Materials Limited",
-   "rating": {
-    "fundamentals": 70.0,
-    "momentum": 49.0,
-    "multibagger": 3.0,
-    "score": 49.0,
-    "setup": 80.0,
-    "trend": 33.0,
-    "volatility": 49.0
-   },
-   "returns": {
-    "1m": 0.2923,
-    "3m": 0.3851,
-    "6m": -0.358
-   },
-   "risk_pct": 10.8,
-   "risk_wide": true,
-   "setup_age": 4,
-   "stop": 343.35,
-   "symbol": "HEGAM",
-   "to_trigger_pct": 11.31,
-   "trigger": 384.9,
-   "vol_ratio": 0.25
-  },
-  {
-   "adr_pct": 4.97,
-   "avg_value": "₹43.2 Cr",
-   "avg_value_raw": 432073801.0,
+   "adr_pct": 4.98,
+   "avg_value": "₹43.6 Cr",
+   "avg_value_raw": 435870068.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:ACI",
-   "close": 555.95,
+   "close": 565.25,
    "flag": false,
    "leader": {
     "1m": true,
@@ -3914,69 +2809,69 @@
    "name": "Archean Chemical Industries Limited",
    "rating": {
     "fundamentals": 63.0,
-    "momentum": 58.0,
-    "multibagger": 15.0,
-    "score": 49.0,
+    "momentum": 64.0,
+    "multibagger": 12.0,
+    "score": 48.0,
     "setup": 39.0,
     "trend": 67.0,
-    "volatility": 50.0
+    "volatility": 41.0
    },
    "returns": {
-    "1m": 0.2753,
-    "3m": 0.1569,
-    "6m": 0.0601
+    "1m": 0.2935,
+    "3m": 0.2015,
+    "6m": 0.0711
    },
-   "risk_pct": 5.03,
+   "risk_pct": 6.27,
    "risk_wide": true,
    "setup_age": 0,
-   "stop": 554.0,
+   "stop": 546.75,
    "symbol": "ACI",
-   "to_trigger_pct": 4.93,
+   "to_trigger_pct": 3.2,
    "trigger": 583.35,
-   "vol_ratio": 0.15
+   "vol_ratio": 0.26
   },
   {
-   "adr_pct": 4.02,
-   "avg_value": "₹6.9 Cr",
-   "avg_value_raw": 68984851.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:ANUP",
-   "close": 1733.1,
+   "adr_pct": 7.92,
+   "avg_value": "₹206.6 Cr",
+   "avg_value_raw": 2065669911.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:KITEX",
+   "close": 168.8,
    "flag": false,
    "leader": {
     "1m": true,
-    "3m": false,
+    "3m": true,
     "6m": false
    },
-   "name": "The Anup Engineering Limited",
+   "name": "Kitex Garments Limited",
    "rating": {
-    "fundamentals": null,
-    "momentum": 35.0,
-    "multibagger": 6.0,
-    "score": 40.0,
-    "setup": 78.0,
-    "trend": 33.0,
-    "volatility": 36.0
+    "fundamentals": 37.0,
+    "momentum": 67.0,
+    "multibagger": 1.0,
+    "score": 46.0,
+    "setup": 52.0,
+    "trend": 50.0,
+    "volatility": 61.0
    },
    "returns": {
-    "1m": -0.0316,
-    "3m": 0.008,
-    "6m": -0.2189
+    "1m": 0.2634,
+    "3m": 0.3627,
+    "6m": 0.033
    },
-   "risk_pct": 6.49,
+   "risk_pct": 14.91,
    "risk_wide": true,
-   "setup_age": 0,
-   "stop": 1715.9,
-   "symbol": "ANUP",
-   "to_trigger_pct": 5.88,
-   "trigger": 1835.0,
-   "vol_ratio": 0.57
+   "setup_age": 1,
+   "stop": 162.29,
+   "symbol": "KITEX",
+   "to_trigger_pct": 12.99,
+   "trigger": 190.72,
+   "vol_ratio": 0.19
   },
   {
-   "adr_pct": 4.68,
-   "avg_value": "₹34.0 Cr",
-   "avg_value_raw": 340009539.0,
+   "adr_pct": 4.46,
+   "avg_value": "₹33.2 Cr",
+   "avg_value_raw": 332227701.0,
    "chart": "https://www.tradingview.com/chart/?symbol=NSE:YATRA",
-   "close": 102.03,
+   "close": 102.04,
    "flag": false,
    "leader": {
     "1m": true,
@@ -3986,62 +2881,62 @@
    "name": "Yatra Online Limited",
    "rating": {
     "fundamentals": 29.0,
-    "momentum": 34.0,
+    "momentum": 33.0,
     "multibagger": 6.0,
     "score": 32.0,
-    "setup": 18.0,
+    "setup": 17.0,
     "trend": 33.0,
-    "volatility": 72.0
+    "volatility": 76.0
    },
    "returns": {
-    "1m": 0.1239,
-    "3m": -0.1048,
-    "6m": -0.0819
+    "1m": 0.1344,
+    "3m": -0.1159,
+    "6m": -0.0967
    },
-   "risk_pct": 4.03,
+   "risk_pct": 3.07,
    "risk_wide": false,
    "setup_age": 0,
-   "stop": 100.62,
+   "stop": 101.63,
    "symbol": "YATRA",
-   "to_trigger_pct": 2.76,
+   "to_trigger_pct": 2.75,
    "trigger": 104.85,
-   "vol_ratio": 0.29
+   "vol_ratio": 0.19
   },
   {
-   "adr_pct": 4.28,
-   "avg_value": "₹459.9 Cr",
-   "avg_value_raw": 4599459737.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NSE:POLICYBZR",
-   "close": 1243.5,
-   "flag": true,
+   "adr_pct": 5.05,
+   "avg_value": "₹76.5 Cr",
+   "avg_value_raw": 765019570.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NSE:AONESTEELS",
+   "close": 524.05,
+   "flag": false,
    "leader": {
     "1m": true,
     "3m": false,
     "6m": false
    },
-   "name": "PB Fintech Limited",
+   "name": "A-One Steels India Limited",
    "rating": {
-    "fundamentals": 86.0,
-    "momentum": 13.0,
+    "fundamentals": 53.0,
+    "momentum": null,
     "multibagger": 6.0,
-    "score": 31.0,
-    "setup": 14.0,
-    "trend": 33.0,
-    "volatility": 45.0
+    "score": 28.0,
+    "setup": 39.0,
+    "trend": 17.0,
+    "volatility": 21.0
    },
    "returns": {
-    "1m": 0.2012,
-    "3m": -0.3092,
-    "6m": -0.2313
+    "1m": 0.1109,
+    "3m": null,
+    "6m": null
    },
-   "risk_pct": 2.95,
-   "risk_wide": false,
-   "setup_age": 4,
-   "stop": 1231.0,
-   "symbol": "POLICYBZR",
-   "to_trigger_pct": 2.0,
-   "trigger": 1268.4,
-   "vol_ratio": 1.03
+   "risk_pct": 12.6,
+   "risk_wide": true,
+   "setup_age": 1,
+   "stop": 509.3,
+   "symbol": "AONESTEELS",
+   "to_trigger_pct": 11.19,
+   "trigger": 582.7,
+   "vol_ratio": 0.67
   }
  ],
  "windows": [
