@@ -458,6 +458,7 @@ DNN,Energy,Uranium,2026-11-24,ok
 DNTH,Healthcare,Biotechnology,2026-11-24,ok
 DNUT,Consumer Defensive,Grocery Stores,2026-11-24,ok
 DOCN,Technology,Software - Infrastructure,2026-11-24,ok
+DOGZ,,,2026-12-22,none
 DPC,Industrials,Aerospace & Defense,2026-11-24,ok
 DQ,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 DRS,,,2026-11-25,none
@@ -924,6 +925,7 @@ MITK,Technology,Software - Application,2026-11-24,ok
 MITT,,,2026-12-18,none
 MKSI,Technology,Scientific & Technical Instruments,2026-11-24,ok
 MLCO,,,2026-12-15,none
+MLKN,,,2026-12-22,none
 MLTX,Healthcare,Biotechnology,2026-11-24,ok
 MLYS,Healthcare,Biotechnology,2026-11-24,ok
 MMED,Healthcare,Medical Instruments & Supplies,2026-11-24,ok
@@ -1054,6 +1056,7 @@ OCC,,,2026-12-17,none
 OCGN,,,2026-12-04,none
 OCS,,,2026-12-07,none
 OCUL,Healthcare,Biotechnology,2026-11-24,ok
+ODC,,,2026-12-22,none
 ODD,Consumer Defensive,Household & Personal Products,2026-11-24,ok
 ODTX,Healthcare,Biotechnology,2026-11-24,ok
 OFIX,Healthcare,Medical Devices,2026-11-24,ok
@@ -1139,6 +1142,7 @@ PLTR,Technology,Software - Infrastructure,2026-11-24,ok
 PLUG,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 PLX,Healthcare,Biotechnology,2026-11-24,ok
 PLXS,Technology,Electronic Components,2026-11-24,ok
+PMAX,,,2026-12-22,none
 PMTS,Financial Services,Credit Services,2026-11-24,ok
 PNNT,,,2026-12-18,none
 PNRG,,,2026-11-25,none
@@ -1325,6 +1329,7 @@ SHOP,Technology,Software - Application,2026-11-24,ok
 SI,,,2026-11-24,none
 SIBN,Healthcare,Medical Devices,2026-11-24,ok
 SIDU,,,2026-11-27,none
+SIF,,,2026-12-22,none
 SIG,,,2026-11-30,none
 SILC,Technology,Communication Equipment,2026-11-24,ok
 SIMO,Technology,Semiconductors,2026-11-24,ok
@@ -1341,6 +1346,7 @@ SLDP,Consumer Cyclical,Auto Parts,2026-11-24,ok
 SLGL,,,2026-11-30,none
 SLM,,,2026-12-14,none
 SLS,Healthcare,Biotechnology,2026-11-24,ok
+SLTE,,,2026-12-22,none
 SMCI,Technology,Computer Hardware,2026-11-24,ok
 SMHI,,,2026-11-30,none
 SMMT,Healthcare,Biotechnology,2026-11-24,ok
@@ -1612,6 +1618,7 @@ WW,Healthcare,Medical Care Facilities,2026-11-24,ok
 WWB,,,2026-12-11,none
 WWW,Consumer Cyclical,Footwear & Accessories,2026-11-24,ok
 WYFI,Technology,Information Technology Services,2026-11-24,ok
+WYY,,,2026-12-22,none
 XE,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 XERS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 XGN,Healthcare,Diagnostics & Research,2026-11-24,ok
@@ -1644,7 +1651,9 @@ YPF,,,2026-11-25,none
 YSS,Industrials,Aerospace & Defense,2026-11-24,ok
 YSWY,,,2026-11-27,none
 YSXT,,,2026-12-10,none
+ZBAO,,,2026-12-22,none
 ZBIO,Healthcare,Biotechnology,2026-11-24,ok
+ZCMD,,,2026-12-22,none
 ZETA,Technology,Software - Infrastructure,2026-11-24,ok
 ZIP,Communication Services,Internet Content & Information,2026-11-24,ok
 ZLAB,Healthcare,Biotechnology,2026-11-24,ok
