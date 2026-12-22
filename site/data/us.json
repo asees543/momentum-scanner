@@ -257,7 +257,7 @@
     "trigger": null
    }
   ],
-  "ours": 239,
+  "ours": 241,
   "passing": 48,
   "rule": "above 21 EMA, 50 & 200 SMA, ADR above 4%, 50-day value above $250.0M"
  },
@@ -3200,7 +3200,7 @@
  },
  "market": "us",
  "rating_note": {
-  "rated": 56,
+  "rated": 57,
   "validation": {
    "first": "2022-11-14",
    "generated": "2026-12-18",
@@ -3245,11 +3245,11 @@
    "trend": 0.15,
    "volatility": 0.15
   },
-  "with_fundamentals": 18
+  "with_fundamentals": 19
  },
  "sectors": {
   "classified": 856,
-  "coverage": 84.8,
+  "coverage": 84.7,
   "industries": [
    {
     "above_pct": 100.0,
@@ -3577,7 +3577,7 @@
     "watchlist": 2
    }
   ],
-  "liquid": 1009,
+  "liquid": 1011,
   "sectors": [
    {
     "above_pct": 62.2,
@@ -3718,14 +3718,14 @@
   "breakouts_ok": 0,
   "breakouts_wide": 0,
   "leaders": {
-   "1m": 187,
-   "3m": 62,
-   "6m": 21
+   "1m": 189,
+   "3m": 63,
+   "6m": 22
   },
-  "liquid": 1009,
-  "qualified_today": 44,
-  "symbols_with_data": 5827,
-  "watchlist": 56
+  "liquid": 1011,
+  "qualified_today": 45,
+  "symbols_with_data": 5889,
+  "watchlist": 57
  },
  "title": "US",
  "trigger_bars": {
@@ -7396,7 +7396,7 @@
    "name": "Coherent Corp.",
    "rating": {
     "fundamentals": 83.0,
-    "momentum": 59.0,
+    "momentum": 58.0,
     "multibagger": 63.0,
     "score": 64.0,
     "setup": 50.0,
@@ -7576,7 +7576,7 @@
    "name": "Septerna, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 89.0,
+    "momentum": 88.0,
     "multibagger": 11.0,
     "score": 61.0,
     "setup": 38.0,
@@ -7794,7 +7794,7 @@
     "fundamentals": 32.0,
     "momentum": 95.0,
     "multibagger": 19.0,
-    "score": 58.0,
+    "score": 57.0,
     "setup": 40.0,
     "trend": 100.0,
     "volatility": 53.0
@@ -7848,6 +7848,42 @@
    "to_trigger_pct": 1.5,
    "trigger": 10.81,
    "vol_ratio": 0.64
+  },
+  {
+   "adr_pct": 6.82,
+   "avg_value": "$5.1M",
+   "avg_value_raw": 5068207.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:MGN",
+   "close": 5.23,
+   "flag": true,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Megan Holdings Limited",
+   "rating": {
+    "fundamentals": 25.0,
+    "momentum": 44.0,
+    "multibagger": 57.0,
+    "score": 57.0,
+    "setup": 100.0,
+    "trend": 33.0,
+    "volatility": 73.0
+   },
+   "returns": {
+    "1m": 0.4135,
+    "3m": 0.3108,
+    "6m": -0.9747
+   },
+   "risk_pct": 8.25,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 5.23,
+   "symbol": "MGN",
+   "to_trigger_pct": 8.99,
+   "trigger": 5.7,
+   "vol_ratio": 0.0
   },
   {
    "adr_pct": 7.42,
@@ -8224,7 +8260,7 @@
    "name": "F5, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 76.0,
+    "momentum": 75.0,
     "multibagger": 4.0,
     "score": 51.0,
     "setup": 40.0,
@@ -8584,7 +8620,7 @@
    "name": "Apnimed, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 38.0,
+    "momentum": 37.0,
     "multibagger": 44.0,
     "score": 46.0,
     "setup": 54.0,
@@ -8714,6 +8750,42 @@
    "vol_ratio": 0.52
   },
   {
+   "adr_pct": 6.24,
+   "avg_value": "$32.3M",
+   "avg_value_raw": 32287332.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:NUVB",
+   "close": 5.57,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Nuvation Bio Inc.",
+   "rating": {
+    "fundamentals": 25.0,
+    "momentum": 64.0,
+    "multibagger": 18.0,
+    "score": 40.0,
+    "setup": 15.0,
+    "trend": 50.0,
+    "volatility": 70.0
+   },
+   "returns": {
+    "1m": 0.4735,
+    "3m": -0.0363,
+    "6m": -0.0778
+   },
+   "risk_pct": 5.68,
+   "risk_wide": false,
+   "setup_age": 4,
+   "stop": 5.31,
+   "symbol": "NUVB",
+   "to_trigger_pct": 1.08,
+   "trigger": 5.63,
+   "vol_ratio": 1.09
+  },
+  {
    "adr_pct": 14.19,
    "avg_value": "$6.1M",
    "avg_value_raw": 6069491.0,
@@ -8748,42 +8820,6 @@
    "to_trigger_pct": 16.13,
    "trigger": 11.95,
    "vol_ratio": 0.68
-  },
-  {
-   "adr_pct": 6.24,
-   "avg_value": "$32.3M",
-   "avg_value_raw": 32287332.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:NUVB",
-   "close": 5.57,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Nuvation Bio Inc.",
-   "rating": {
-    "fundamentals": 25.0,
-    "momentum": 64.0,
-    "multibagger": 10.0,
-    "score": 39.0,
-    "setup": 15.0,
-    "trend": 50.0,
-    "volatility": 70.0
-   },
-   "returns": {
-    "1m": 0.4735,
-    "3m": -0.0363,
-    "6m": -0.0778
-   },
-   "risk_pct": 5.68,
-   "risk_wide": false,
-   "setup_age": 4,
-   "stop": 5.31,
-   "symbol": "NUVB",
-   "to_trigger_pct": 1.08,
-   "trigger": 5.63,
-   "vol_ratio": 1.09
   },
   {
    "adr_pct": 5.66,
