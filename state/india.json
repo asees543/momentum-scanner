@@ -1,17 +1,17 @@
 {
-  "active_count": 2450,
-  "as_of": "2026-12-22",
+  "active_count": 2451,
+  "as_of": "2026-12-23",
   "breakouts": [],
   "market": "india",
-  "updated_at": "2026-12-22T12:33:09+00:00",
+  "updated_at": "2026-12-23T12:33:36+00:00",
   "watchlist": {
+    "AARTIPHARM.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 1244.8
+    },
     "ACI.NS": {
       "first_seen": "2026-12-17",
       "trigger": 583.35
-    },
-    "AONESTEELS.NS": {
-      "first_seen": "2026-12-22",
-      "trigger": 582.7
     },
     "ARIS.NS": {
       "first_seen": "2026-12-16",
@@ -29,13 +29,9 @@
       "first_seen": "2026-12-17",
       "trigger": 362.0
     },
-    "COHANCE.NS": {
-      "first_seen": "2026-12-17",
-      "trigger": 585.15
-    },
-    "DBOL.NS": {
-      "first_seen": "2026-12-08",
-      "trigger": 164.87
+    "DATAPATTNS.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 5321.0
     },
     "DIACABS.NS": {
       "first_seen": "2026-12-14",
@@ -61,13 +57,17 @@
       "first_seen": "2026-12-18",
       "trigger": 729.0
     },
+    "IDEAFORGE.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 941.0
+    },
+    "INOXINDIA.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 2783.8999
+    },
     "JAYKAY.NS": {
       "first_seen": "2026-12-21",
       "trigger": 228.76
-    },
-    "JYOTICNC.NS": {
-      "first_seen": "2026-12-22",
-      "trigger": 1222.9
     },
     "KITEX.NS": {
       "first_seen": "2026-12-10",
@@ -95,11 +95,15 @@
     },
     "NELCAST.NS": {
       "first_seen": "2026-12-17",
-      "trigger": 219.0
+      "trigger": 221.95
     },
-    "PARAGMILK.NS": {
-      "first_seen": "2026-12-11",
-      "trigger": 393.9
+    "ONIXSOLAR.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 324.45
+    },
+    "PARAS.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 1662.0
     },
     "ROSSTECH.NS": {
       "first_seen": "2026-12-18",
@@ -117,6 +121,14 @@
       "first_seen": "2026-12-21",
       "trigger": 1028.0
     },
+    "SHUKRAMED.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 112.45
+    },
+    "SPAL.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 258.9
+    },
     "SUDEEPPHRM.NS": {
       "first_seen": "2026-12-22",
       "trigger": 1650.1
@@ -124,6 +136,10 @@
     "SYMBIOTEC.NS": {
       "first_seen": "2026-12-21",
       "trigger": 1786.0
+    },
+    "UNIMECH.NS": {
+      "first_seen": "2026-12-23",
+      "trigger": 2126.0
     },
     "URBANCO.NS": {
       "first_seen": "2026-12-22",
