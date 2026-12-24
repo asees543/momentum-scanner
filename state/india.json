@@ -1,9 +1,9 @@
 {
-  "active_count": 2451,
-  "as_of": "2026-12-23",
+  "active_count": 2444,
+  "as_of": "2026-12-24",
   "breakouts": [],
   "market": "india",
-  "updated_at": "2026-12-23T12:33:36+00:00",
+  "updated_at": "2026-12-24T12:33:14+00:00",
   "watchlist": {
     "AARTIPHARM.NS": {
       "first_seen": "2026-12-23",
@@ -11,19 +11,31 @@
     },
     "ACI.NS": {
       "first_seen": "2026-12-17",
-      "trigger": 583.35
+      "trigger": 594.9
+    },
+    "AONESTEELS.NS": {
+      "first_seen": "2026-12-24",
+      "trigger": 582.7
     },
     "ARIS.NS": {
       "first_seen": "2026-12-16",
       "trigger": 220.97
     },
+    "BAJAJHCARE.NS": {
+      "first_seen": "2026-12-24",
+      "trigger": 498.0
+    },
     "BBOX.NS": {
       "first_seen": "2026-12-16",
-      "trigger": 1165.0
+      "trigger": 1157.85
     },
     "CARRARO.NS": {
       "first_seen": "2026-12-11",
       "trigger": 689.9
+    },
+    "CENTUM.NS": {
+      "first_seen": "2026-12-24",
+      "trigger": 5472.2002
     },
     "CHEMPLASTS.NS": {
       "first_seen": "2026-12-17",
@@ -43,7 +55,7 @@
     },
     "GMMPFAUDLR.NS": {
       "first_seen": "2026-12-16",
-      "trigger": 1643.6
+      "trigger": 1651.0
     },
     "GOKEX.NS": {
       "first_seen": "2026-12-18",
@@ -65,6 +77,10 @@
       "first_seen": "2026-12-23",
       "trigger": 2783.8999
     },
+    "IVALUE.NS": {
+      "first_seen": "2026-12-24",
+      "trigger": 343.77
+    },
     "JAYKAY.NS": {
       "first_seen": "2026-12-21",
       "trigger": 228.76
@@ -79,11 +95,7 @@
     },
     "KRISHNADEF.NS": {
       "first_seen": "2026-12-09",
-      "trigger": 1629.0
-    },
-    "MACPOWER.NS": {
-      "first_seen": "2026-12-10",
-      "trigger": 2766.3999
+      "trigger": 1599.0
     },
     "MENONBE.NS": {
       "first_seen": "2026-12-17",
@@ -97,17 +109,25 @@
       "first_seen": "2026-12-17",
       "trigger": 221.95
     },
-    "ONIXSOLAR.NS": {
-      "first_seen": "2026-12-23",
-      "trigger": 324.45
+    "ORCHPHARMA.NS": {
+      "first_seen": "2026-12-24",
+      "trigger": 1176.75
+    },
+    "PARAGMILK.NS": {
+      "first_seen": "2026-12-24",
+      "trigger": 404.05
     },
     "PARAS.NS": {
       "first_seen": "2026-12-23",
       "trigger": 1662.0
     },
+    "PROTEAN.NS": {
+      "first_seen": "2026-12-24",
+      "trigger": 754.4
+    },
     "ROSSTECH.NS": {
       "first_seen": "2026-12-18",
-      "trigger": 1767.5
+      "trigger": 1795.0
     },
     "SASKEN.NS": {
       "first_seen": "2026-12-22",
@@ -133,10 +153,6 @@
       "first_seen": "2026-12-22",
       "trigger": 1650.1
     },
-    "SYMBIOTEC.NS": {
-      "first_seen": "2026-12-21",
-      "trigger": 1786.0
-    },
     "UNIMECH.NS": {
       "first_seen": "2026-12-23",
       "trigger": 2126.0
@@ -144,11 +160,9 @@
     "URBANCO.NS": {
       "first_seen": "2026-12-22",
       "trigger": 208.9
-    },
-    "YATRA.NS": {
-      "first_seen": "2026-12-16",
-      "trigger": 104.85
     }
   },
-  "wide_breakouts": []
+  "wide_breakouts": [
+    "SYMBIOTEC.NS"
+  ]
 }
