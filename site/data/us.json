@@ -4163,8 +4163,8 @@
   "with_fundamentals": 29
  },
  "sectors": {
-  "classified": 801,
-  "coverage": 85.5,
+  "classified": 806,
+  "coverage": 86.0,
   "industries": [
    {
     "above_pct": 100.0,
@@ -4232,16 +4232,16 @@
     "watchlist": 3
    },
    {
-    "above_pct": 50.0,
-    "d_above": 7.1,
-    "leader_pct": 57.1,
-    "leaders": 8,
-    "median_ret": -0.0724,
-    "name": "Communication Equipment",
-    "names": 14,
-    "score": 78.0,
-    "sector": "Technology",
-    "trigger_bars": 1,
+    "above_pct": 53.8,
+    "d_above": 30.8,
+    "leader_pct": 46.2,
+    "leaders": 6,
+    "median_ret": -0.0245,
+    "name": "Internet Content & Information",
+    "names": 13,
+    "score": 78.5,
+    "sector": "Communication Services",
+    "trigger_bars": 2,
     "watchlist": 4
    },
    {
@@ -4258,6 +4258,19 @@
     "watchlist": 2
    },
    {
+    "above_pct": 50.0,
+    "d_above": 7.1,
+    "leader_pct": 57.1,
+    "leaders": 8,
+    "median_ret": -0.0724,
+    "name": "Communication Equipment",
+    "names": 14,
+    "score": 76.8,
+    "sector": "Technology",
+    "trigger_bars": 1,
+    "watchlist": 4
+   },
+   {
     "above_pct": 44.4,
     "d_above": 0.0,
     "leader_pct": 44.4,
@@ -4265,23 +4278,10 @@
     "median_ret": 0.0073,
     "name": "Medical Devices",
     "names": 18,
-    "score": 74.8,
+    "score": 74.0,
     "sector": "Healthcare",
     "trigger_bars": 4,
     "watchlist": 6
-   },
-   {
-    "above_pct": 54.2,
-    "d_above": 16.7,
-    "leader_pct": 45.8,
-    "leaders": 11,
-    "median_ret": -0.1799,
-    "name": "Aerospace & Defense",
-    "names": 24,
-    "score": 71.5,
-    "sector": "Industrials",
-    "trigger_bars": 0,
-    "watchlist": 3
    },
    {
     "above_pct": 60.0,
@@ -4297,17 +4297,17 @@
     "watchlist": 0
    },
    {
-    "above_pct": 50.0,
-    "d_above": 25.0,
-    "leader_pct": 41.7,
-    "leaders": 5,
-    "median_ret": -0.1297,
-    "name": "Internet Content & Information",
-    "names": 12,
-    "score": 69.5,
-    "sector": "Communication Services",
-    "trigger_bars": 2,
-    "watchlist": 4
+    "above_pct": 54.2,
+    "d_above": 16.7,
+    "leader_pct": 45.8,
+    "leaders": 11,
+    "median_ret": -0.1799,
+    "name": "Aerospace & Defense",
+    "names": 24,
+    "score": 70.7,
+    "sector": "Industrials",
+    "trigger_bars": 0,
+    "watchlist": 3
    },
    {
     "above_pct": 50.0,
@@ -4317,23 +4317,10 @@
     "median_ret": -0.1022,
     "name": "Diagnostics & Research",
     "names": 8,
-    "score": 69.5,
+    "score": 69.1,
     "sector": "Healthcare",
     "trigger_bars": 0,
     "watchlist": 1
-   },
-   {
-    "above_pct": 53.3,
-    "d_above": 16.7,
-    "leader_pct": 50.0,
-    "leaders": 15,
-    "median_ret": -0.226,
-    "name": "Semiconductors",
-    "names": 30,
-    "score": 67.1,
-    "sector": "Technology",
-    "trigger_bars": 1,
-    "watchlist": 7
    },
    {
     "above_pct": 60.0,
@@ -4349,6 +4336,19 @@
     "watchlist": 1
    },
    {
+    "above_pct": 53.3,
+    "d_above": 16.7,
+    "leader_pct": 50.0,
+    "leaders": 15,
+    "median_ret": -0.226,
+    "name": "Semiconductors",
+    "names": 30,
+    "score": 66.3,
+    "sector": "Technology",
+    "trigger_bars": 1,
+    "watchlist": 7
+   },
+   {
     "above_pct": 42.9,
     "d_above": 0.0,
     "leader_pct": 42.9,
@@ -4356,7 +4356,7 @@
     "median_ret": -0.1599,
     "name": "Packaged Foods",
     "names": 7,
-    "score": 63.4,
+    "score": 62.6,
     "sector": "Consumer Defensive",
     "trigger_bars": 2,
     "watchlist": 3
@@ -4375,19 +4375,6 @@
     "watchlist": 2
    },
    {
-    "above_pct": 50.0,
-    "d_above": 25.0,
-    "leader_pct": 25.0,
-    "leaders": 2,
-    "median_ret": -0.1526,
-    "name": "Health Information Services",
-    "names": 8,
-    "score": 62.2,
-    "sector": "Healthcare",
-    "trigger_bars": 2,
-    "watchlist": 1
-   },
-   {
     "above_pct": 47.4,
     "d_above": 15.8,
     "leader_pct": 78.9,
@@ -4399,6 +4386,19 @@
     "sector": "Technology",
     "trigger_bars": 0,
     "watchlist": 5
+   },
+   {
+    "above_pct": 50.0,
+    "d_above": 25.0,
+    "leader_pct": 25.0,
+    "leaders": 2,
+    "median_ret": -0.1526,
+    "name": "Health Information Services",
+    "names": 8,
+    "score": 61.8,
+    "sector": "Healthcare",
+    "trigger_bars": 2,
+    "watchlist": 1
    },
    {
     "above_pct": 40.0,
@@ -4414,26 +4414,26 @@
     "watchlist": 1
    },
    {
-    "above_pct": 33.3,
-    "d_above": 7.1,
-    "leader_pct": 23.8,
+    "above_pct": 32.6,
+    "d_above": 7.0,
+    "leader_pct": 23.3,
     "leaders": 10,
-    "median_ret": -0.0857,
+    "median_ret": -0.1188,
     "name": "Software - Application",
-    "names": 42,
-    "score": 56.1,
+    "names": 43,
+    "score": 53.7,
     "sector": "Technology",
     "trigger_bars": 5,
     "watchlist": 4
    },
    {
-    "above_pct": 42.6,
+    "above_pct": 42.4,
     "d_above": 1.2,
-    "leader_pct": 26.0,
-    "leaders": 44,
-    "median_ret": -0.1893,
+    "leader_pct": 26.2,
+    "leaders": 45,
+    "median_ret": -0.1934,
     "name": "Biotechnology",
-    "names": 169,
+    "names": 172,
     "score": 53.7,
     "sector": "Healthcare",
     "trigger_bars": 14,
@@ -4447,7 +4447,7 @@
     "median_ret": -0.4292,
     "name": "Electrical Equipment & Parts",
     "names": 13,
-    "score": 52.0,
+    "score": 51.6,
     "sector": "Industrials",
     "trigger_bars": 0,
     "watchlist": 3
@@ -4479,29 +4479,29 @@
     "watchlist": 1
    },
    {
-    "above_pct": 14.3,
-    "d_above": -14.3,
-    "leader_pct": 14.3,
+    "above_pct": 40.0,
+    "d_above": 20.0,
+    "leader_pct": 20.0,
     "leaders": 1,
-    "median_ret": -0.0451,
-    "name": "Apparel Retail",
-    "names": 7,
+    "median_ret": -0.286,
+    "name": "Specialty Business Services",
+    "names": 5,
     "score": 40.2,
-    "sector": "Consumer Cyclical",
+    "sector": "Industrials",
     "trigger_bars": 0,
-    "watchlist": 1
+    "watchlist": 0
    }
   ],
   "liquid": 937,
   "sectors": [
    {
-    "above_pct": 64.7,
-    "d_above": 11.8,
-    "leader_pct": 55.9,
-    "leaders": 19,
-    "median_ret": 0.0583,
+    "above_pct": 65.7,
+    "d_above": 14.3,
+    "leader_pct": 57.1,
+    "leaders": 20,
+    "median_ret": 0.0643,
     "name": "Communication Services",
-    "names": 34,
+    "names": 35,
     "score": 100.0,
     "trigger_bars": 8,
     "watchlist": 12
@@ -4531,13 +4531,13 @@
     "watchlist": 15
    },
    {
-    "above_pct": 44.9,
+    "above_pct": 44.7,
     "d_above": 12.0,
-    "leader_pct": 40.7,
+    "leader_pct": 40.6,
     "leaders": 88,
-    "median_ret": -0.2138,
+    "median_ret": -0.2142,
     "name": "Technology",
-    "names": 216,
+    "names": 217,
     "score": 69.7,
     "trigger_bars": 16,
     "watchlist": 38
@@ -4555,14 +4555,14 @@
     "watchlist": 4
    },
    {
-    "above_pct": 42.2,
+    "above_pct": 42.1,
     "d_above": 1.7,
-    "leader_pct": 25.9,
-    "leaders": 60,
-    "median_ret": -0.1633,
+    "leader_pct": 26.0,
+    "leaders": 61,
+    "median_ret": -0.1641,
     "name": "Healthcare",
-    "names": 232,
-    "score": 63.6,
+    "names": 235,
+    "score": 66.7,
     "trigger_bars": 21,
     "watchlist": 31
    },
@@ -4586,7 +4586,7 @@
     "median_ret": -0.3388,
     "name": "Basic Materials",
     "names": 54,
-    "score": 42.4,
+    "score": 39.4,
     "trigger_bars": 2,
     "watchlist": 2
    },
@@ -4639,7 +4639,7 @@
   },
   "liquid": 937,
   "qualified_today": 112,
-  "symbols_with_data": 5708,
+  "symbols_with_data": 5726,
   "watchlist": 125
  },
  "title": "US",

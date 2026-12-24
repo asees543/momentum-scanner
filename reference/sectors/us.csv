@@ -772,7 +772,7 @@ ITG,Industrials,Engineering & Construction,2026-11-24,ok
 ITRG,Basic Materials,Gold,2026-11-24,ok
 IVA,Healthcare,Biotechnology,2026-11-24,ok
 JACK,Consumer Cyclical,Restaurants,2026-11-24,ok
-JAGX,,,2026-11-24,none
+JAGX,Healthcare,Biotechnology,2026-12-24,ok
 JANX,Healthcare,Biotechnology,2026-11-24,ok
 JBI,Industrials,Building Products & Equipment,2026-11-24,ok
 JBIO,Healthcare,Biotechnology,2026-11-24,ok
@@ -1107,7 +1107,7 @@ PALI,Healthcare,Biotechnology,2026-11-24,ok
 PANL,Industrials,Marine Shipping,2026-11-24,ok
 PANW,Technology,Software - Infrastructure,2026-11-24,ok
 PAR,Technology,Software - Application,2026-11-24,ok
-PARA,,,2026-11-24,none
+PARA,Technology,Software - Application,2026-12-24,ok
 PARR,Energy,Oil & Gas Refining & Marketing,2026-11-24,ok
 PATH,,,2026-12-04,none
 PAY,,,2026-11-25,none
@@ -1119,7 +1119,7 @@ PBT,,,2026-12-01,none
 PBYI,Healthcare,Biotechnology,2026-11-24,ok
 PCLA,Communication Services,Telecom Services,2026-11-24,ok
 PCT,Industrials,Pollution & Treatment Controls,2026-11-24,ok
-PCVX,,,2026-11-24,none
+PCVX,Healthcare,Biotechnology,2026-12-24,ok
 PD,,,2026-12-09,none
 PDFS,Technology,Software - Application,2026-11-24,ok
 PDYN,Technology,Software - Infrastructure,2026-11-24,ok
@@ -1132,7 +1132,7 @@ PHAT,Healthcare,Biotechnology,2026-11-24,ok
 PHR,,,2026-12-03,none
 PI,Technology,Semiconductors,2026-11-24,ok
 PICS,Technology,Software - Infrastructure,2026-11-24,ok
-PINS,,,2026-11-24,none
+PINS,Communication Services,Internet Content & Information,2026-12-24,ok
 PKOH,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 PL,Industrials,Aerospace & Defense,2026-11-24,ok
 PLAB,,,2026-11-25,none
@@ -1328,7 +1328,7 @@ SHLS,Technology,Solar,2026-11-24,ok
 SHOE,Consumer Cyclical,Apparel Retail,2026-11-24,ok
 SHOO,Consumer Cyclical,Footwear & Accessories,2026-11-24,ok
 SHOP,Technology,Software - Application,2026-11-24,ok
-SI,,,2026-11-24,none
+SI,,,2026-12-24,none
 SIBN,Healthcare,Medical Devices,2026-11-24,ok
 SIDU,,,2026-11-27,none
 SIF,,,2026-12-22,none
@@ -1399,7 +1399,7 @@ STIM,Healthcare,Medical Devices,2026-11-24,ok
 STLN,Healthcare,Medical Care Facilities,2026-11-24,ok
 STM,,,2026-11-25,none
 STNE,Technology,Software - Infrastructure,2026-11-24,ok
-STOK,,,2026-11-24,none
+STOK,Healthcare,Biotechnology,2026-12-24,ok
 STRA,Consumer Defensive,Education & Training Services,2026-11-24,ok
 STRL,Industrials,Engineering & Construction,2026-11-24,ok
 STRO,Healthcare,Biotechnology,2026-11-24,ok
