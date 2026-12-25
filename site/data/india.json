@@ -186,8 +186,8 @@
     {
      "chart": "https://www.tradingview.com/chart/?symbol=NSE:ZETWERK",
      "close": 245.06,
-     "day_value": "₹57.1 Cr",
-     "day_value_raw": 570901818.0,
+     "day_value": "₹57.0 Cr",
+     "day_value_raw": 570327152.0,
      "flag": false,
      "name": "Zetwerk Manufacturing Businesses Limited",
      "returns": {
