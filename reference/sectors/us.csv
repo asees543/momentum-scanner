@@ -123,7 +123,7 @@ APMD,Healthcare,Biotechnology,2026-11-24,ok
 APP,Communication Services,Advertising Agencies,2026-11-24,ok
 APPN,Technology,Software - Infrastructure,2026-11-24,ok
 APPS,Technology,Software - Application,2026-11-24,ok
-APUS,,,2026-11-25,none
+APUS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-25,ok
 AQST,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 ARCT,Healthcare,Biotechnology,2026-11-24,ok
 ARDT,Healthcare,Medical Care Facilities,2026-11-24,ok
@@ -194,7 +194,7 @@ BAK,Basic Materials,Chemicals,2026-11-24,ok
 BAND,Technology,Software - Infrastructure,2026-11-24,ok
 BB,Technology,Software - Infrastructure,2026-11-24,ok
 BBAI,Technology,Information Technology Services,2026-11-24,ok
-BBAR,,,2026-11-25,none
+BBAR,Financial Services,Banks - Regional,2026-12-25,ok
 BBNX,Healthcare,Medical Devices,2026-11-24,ok
 BBTX,,,2026-11-27,none
 BBW,Consumer Cyclical,Specialty Retail,2026-11-24,ok
@@ -211,7 +211,7 @@ BENF,,,2026-11-27,none
 BETA,Industrials,Aerospace & Defense,2026-11-24,ok
 BETR,Financial Services,Mortgage Finance,2026-11-24,ok
 BFLY,Healthcare,Medical Devices,2026-11-24,ok
-BGLC,,,2026-11-25,none
+BGLC,Basic Materials,Specialty Chemicals,2026-12-25,ok
 BGS,Consumer Defensive,Packaged Foods,2026-11-24,ok
 BH,Consumer Cyclical,Restaurants,2026-11-24,ok
 BH-A,Consumer Cyclical,Restaurants,2026-11-24,ok
@@ -1006,7 +1006,7 @@ NGS,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 NHP,Real Estate,REIT - Healthcare Facilities,2026-11-24,ok
 NIO,,,2026-12-01,none
 NIQ,,,2026-11-25,none
-NKTR,,,2026-11-25,none
+NKTR,Healthcare,Biotechnology,2026-12-25,ok
 NLST,,,2026-12-02,none
 NMAX,Communication Services,Broadcasting,2026-11-24,ok
 NN,Technology,Software - Infrastructure,2026-11-24,ok
@@ -1401,7 +1401,7 @@ STAK,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 STC,Financial Services,Insurance - Property & Casualty,2026-11-24,ok
 STDN,Basic Materials,Specialty Chemicals,2026-11-24,ok
 STEP,Financial Services,Asset Management,2026-11-24,ok
-STFS,,,2026-11-25,none
+STFS,Communication Services,Advertising Agencies,2026-12-25,ok
 STGW,Communication Services,Advertising Agencies,2026-11-24,ok
 STIM,Healthcare,Medical Devices,2026-11-24,ok
 STLN,Healthcare,Medical Care Facilities,2026-11-24,ok

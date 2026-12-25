@@ -293,7 +293,7 @@
     "trigger": null
    }
   ],
-  "ours": 266,
+  "ours": 269,
   "passing": 34,
   "rule": "above 21 EMA, 50 & 200 SMA, ADR above 4%, 50-day value above $250.0M"
  },
@@ -2396,7 +2396,7 @@
  },
  "market": "us",
  "rating_note": {
-  "rated": 162,
+  "rated": 163,
   "validation": {
    "first": "2022-11-14",
    "generated": "2026-12-18",
@@ -2441,21 +2441,21 @@
    "trend": 0.15,
    "volatility": 0.15
   },
-  "with_fundamentals": 35
+  "with_fundamentals": 36
  },
  "sectors": {
-  "classified": 729,
-  "coverage": 85.0,
+  "classified": 734,
+  "coverage": 85.2,
   "industries": [
    {
     "above_pct": 100.0,
     "d_above": 0.0,
-    "leader_pct": 60.0,
-    "leaders": 3,
-    "median_ret": 0.5315,
+    "leader_pct": 66.7,
+    "leaders": 4,
+    "median_ret": 0.5583,
     "name": "Advertising Agencies",
-    "names": 5,
-    "score": 97.7,
+    "names": 6,
+    "score": 98.1,
     "sector": "Communication Services",
     "trigger_bars": 1,
     "watchlist": 3
@@ -2481,7 +2481,7 @@
     "median_ret": 0.0071,
     "name": "Telecom Services",
     "names": 6,
-    "score": 88.4,
+    "score": 88.0,
     "sector": "Communication Services",
     "trigger_bars": 1,
     "watchlist": 2
@@ -2494,7 +2494,7 @@
     "median_ret": -0.181,
     "name": "Software - Infrastructure",
     "names": 47,
-    "score": 82.4,
+    "score": 81.5,
     "sector": "Technology",
     "trigger_bars": 5,
     "watchlist": 19
@@ -2546,7 +2546,7 @@
     "median_ret": -0.0908,
     "name": "Credit Services",
     "names": 5,
-    "score": 73.1,
+    "score": 72.2,
     "sector": "Financial Services",
     "trigger_bars": 1,
     "watchlist": 1
@@ -2559,23 +2559,10 @@
     "median_ret": -0.2332,
     "name": "Engineering & Construction",
     "names": 6,
-    "score": 71.3,
+    "score": 70.4,
     "sector": "Industrials",
     "trigger_bars": 0,
     "watchlist": 3
-   },
-   {
-    "above_pct": 44.4,
-    "d_above": 11.1,
-    "leader_pct": 44.4,
-    "leaders": 4,
-    "median_ret": -0.2084,
-    "name": "Internet Content & Information",
-    "names": 9,
-    "score": 68.5,
-    "sector": "Communication Services",
-    "trigger_bars": 0,
-    "watchlist": 4
    },
    {
     "above_pct": 50.0,
@@ -2589,6 +2576,19 @@
     "sector": "Healthcare",
     "trigger_bars": 2,
     "watchlist": 1
+   },
+   {
+    "above_pct": 44.4,
+    "d_above": 11.1,
+    "leader_pct": 44.4,
+    "leaders": 4,
+    "median_ret": -0.2084,
+    "name": "Internet Content & Information",
+    "names": 9,
+    "score": 67.6,
+    "sector": "Communication Services",
+    "trigger_bars": 0,
+    "watchlist": 4
    },
    {
     "above_pct": 61.1,
@@ -2611,7 +2611,7 @@
     "median_ret": -0.2636,
     "name": "Aerospace & Defense",
     "names": 23,
-    "score": 64.8,
+    "score": 63.9,
     "sector": "Industrials",
     "trigger_bars": 0,
     "watchlist": 7
@@ -2624,7 +2624,7 @@
     "median_ret": -0.1189,
     "name": "Software - Application",
     "names": 38,
-    "score": 62.0,
+    "score": 61.1,
     "sector": "Technology",
     "trigger_bars": 10,
     "watchlist": 6
@@ -2643,19 +2643,6 @@
     "watchlist": 2
    },
    {
-    "above_pct": 60.0,
-    "d_above": 20.0,
-    "leader_pct": 20.0,
-    "leaders": 2,
-    "median_ret": -0.2841,
-    "name": "Specialty Industrial Machinery",
-    "names": 10,
-    "score": 59.3,
-    "sector": "Industrials",
-    "trigger_bars": 0,
-    "watchlist": 3
-   },
-   {
     "above_pct": 58.3,
     "d_above": 33.3,
     "leader_pct": 50.0,
@@ -2669,17 +2656,43 @@
     "watchlist": 4
    },
    {
-    "above_pct": 42.3,
-    "d_above": -14.7,
-    "leader_pct": 19.0,
+    "above_pct": 60.0,
+    "d_above": 20.0,
+    "leader_pct": 20.0,
+    "leaders": 2,
+    "median_ret": -0.2841,
+    "name": "Specialty Industrial Machinery",
+    "names": 10,
+    "score": 57.4,
+    "sector": "Industrials",
+    "trigger_bars": 0,
+    "watchlist": 3
+   },
+   {
+    "above_pct": 42.1,
+    "d_above": -14.6,
+    "leader_pct": 18.9,
     "leaders": 31,
     "median_ret": -0.1722,
     "name": "Biotechnology",
-    "names": 163,
-    "score": 55.6,
+    "names": 164,
+    "score": 54.6,
     "sector": "Healthcare",
     "trigger_bars": 15,
     "watchlist": 25
+   },
+   {
+    "above_pct": 33.3,
+    "d_above": 11.1,
+    "leader_pct": 22.2,
+    "leaders": 2,
+    "median_ret": -0.18,
+    "name": "Specialty Chemicals",
+    "names": 9,
+    "score": 53.7,
+    "sector": "Basic Materials",
+    "trigger_bars": 1,
+    "watchlist": 0
    },
    {
     "above_pct": 37.5,
@@ -2689,7 +2702,7 @@
     "median_ret": -0.1034,
     "name": "Specialty Retail",
     "names": 8,
-    "score": 51.9,
+    "score": 50.5,
     "sector": "Consumer Cyclical",
     "trigger_bars": 0,
     "watchlist": 1
@@ -2702,7 +2715,7 @@
     "median_ret": -0.1271,
     "name": "Diagnostics & Research",
     "names": 6,
-    "score": 50.9,
+    "score": 50.0,
     "sector": "Healthcare",
     "trigger_bars": 2,
     "watchlist": 1
@@ -2715,7 +2728,7 @@
     "median_ret": -0.2953,
     "name": "Semiconductors",
     "names": 29,
-    "score": 45.4,
+    "score": 43.5,
     "sector": "Technology",
     "trigger_bars": 2,
     "watchlist": 9
@@ -2728,7 +2741,7 @@
     "median_ret": -0.0652,
     "name": "Apparel Retail",
     "names": 7,
-    "score": 44.4,
+    "score": 42.6,
     "sector": "Consumer Cyclical",
     "trigger_bars": 0,
     "watchlist": 1
@@ -2741,7 +2754,7 @@
     "median_ret": -0.2302,
     "name": "Medical Care Facilities",
     "names": 5,
-    "score": 41.7,
+    "score": 39.8,
     "sector": "Healthcare",
     "trigger_bars": 0,
     "watchlist": 0
@@ -2754,35 +2767,22 @@
     "median_ret": -0.4143,
     "name": "Other Industrial Metals & Mining",
     "names": 17,
-    "score": 38.0,
+    "score": 37.0,
     "sector": "Basic Materials",
     "trigger_bars": 0,
     "watchlist": 1
-   },
-   {
-    "above_pct": 25.0,
-    "d_above": 12.5,
-    "leader_pct": 12.5,
-    "leaders": 1,
-    "median_ret": -0.2408,
-    "name": "Oil & Gas Equipment & Services",
-    "names": 8,
-    "score": 34.7,
-    "sector": "Energy",
-    "trigger_bars": 0,
-    "watchlist": 0
    }
   ],
-  "liquid": 858,
+  "liquid": 861,
   "sectors": [
    {
-    "above_pct": 69.0,
-    "d_above": 10.3,
-    "leader_pct": 58.6,
-    "leaders": 17,
-    "median_ret": 0.0319,
+    "above_pct": 70.0,
+    "d_above": 10.0,
+    "leader_pct": 60.0,
+    "leaders": 18,
+    "median_ret": 0.0682,
     "name": "Communication Services",
-    "names": 29,
+    "names": 30,
     "score": 97.0,
     "trigger_bars": 5,
     "watchlist": 14
@@ -2812,18 +2812,6 @@
     "watchlist": 4
    },
    {
-    "above_pct": 40.6,
-    "d_above": -12.4,
-    "leader_pct": 19.8,
-    "leaders": 43,
-    "median_ret": -0.1632,
-    "name": "Healthcare",
-    "names": 217,
-    "score": 69.7,
-    "trigger_bars": 23,
-    "watchlist": 37
-   },
-   {
     "above_pct": 46.2,
     "d_above": 0.5,
     "leader_pct": 26.7,
@@ -2836,6 +2824,18 @@
     "watchlist": 51
    },
    {
+    "above_pct": 40.2,
+    "d_above": -12.3,
+    "leader_pct": 20.1,
+    "leaders": 44,
+    "median_ret": -0.1632,
+    "name": "Healthcare",
+    "names": 219,
+    "score": 66.7,
+    "trigger_bars": 23,
+    "watchlist": 37
+   },
+   {
     "above_pct": 71.4,
     "d_above": 28.6,
     "leader_pct": 14.3,
@@ -2846,6 +2846,18 @@
     "score": 57.6,
     "trigger_bars": 0,
     "watchlist": 3
+   },
+   {
+    "above_pct": 31.2,
+    "d_above": 16.7,
+    "leader_pct": 20.8,
+    "leaders": 10,
+    "median_ret": -0.3845,
+    "name": "Basic Materials",
+    "names": 48,
+    "score": 45.5,
+    "trigger_bars": 1,
+    "watchlist": 4
    },
    {
     "above_pct": 26.3,
@@ -2872,25 +2884,13 @@
     "watchlist": 5
    },
    {
-    "above_pct": 29.8,
-    "d_above": 14.9,
-    "leader_pct": 19.1,
-    "leaders": 9,
-    "median_ret": -0.399,
-    "name": "Basic Materials",
-    "names": 47,
-    "score": 36.4,
-    "trigger_bars": 1,
-    "watchlist": 4
-   },
-   {
-    "above_pct": 20.9,
+    "above_pct": 20.5,
     "d_above": 2.3,
-    "leader_pct": 11.6,
+    "leader_pct": 11.4,
     "leaders": 5,
-    "median_ret": -0.394,
+    "median_ret": -0.391,
     "name": "Financial Services",
-    "names": 43,
+    "names": 44,
     "score": 21.2,
     "trigger_bars": 2,
     "watchlist": 4
@@ -2903,7 +2903,7 @@
     "median_ret": -0.3936,
     "name": "Real Estate",
     "names": 11,
-    "score": 15.2,
+    "score": 9.1,
     "trigger_bars": 0,
     "watchlist": 0
    }
@@ -2914,18 +2914,18 @@
   "breakouts_ok": 0,
   "breakouts_wide": 0,
   "leaders": {
-   "1m": 194,
-   "3m": 50,
-   "6m": 15
+   "1m": 197,
+   "3m": 51,
+   "6m": 16
   },
-  "liquid": 858,
-  "qualified_today": 158,
-  "symbols_with_data": 5622,
-  "watchlist": 162
+  "liquid": 861,
+  "qualified_today": 159,
+  "symbols_with_data": 5884,
+  "watchlist": 163
  },
  "title": "US",
  "trigger_bars": {
-  "count": 394,
+  "count": 395,
   "items": [
    {
     "adr_pct": 5.18,
@@ -3852,6 +3852,39 @@
     "stop": 201.76,
     "symbol": "PI",
     "vol_ratio": 0.39
+   },
+   {
+    "adr_pct": 28.31,
+    "avg_value": "$13.6M",
+    "avg_value_raw": 13600063.0,
+    "below_high_pct": 89.4,
+    "buy_above": 11.99,
+    "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:CCTG",
+    "close": 11.99,
+    "flag": false,
+    "ma": "10 EMA",
+    "name": "CCSC Technology International Holdings…",
+    "ours": "leader",
+    "returns": {
+     "1m": 1.0117,
+     "3m": 0.1419,
+     "6m": -0.2304
+    },
+    "risk_pct": 5.39,
+    "risk_vs_adr": 0.19,
+    "score": 6,
+    "sector": "",
+    "signs": [
+     "inside bar",
+     "tightest of recent bars",
+     "low volume 0.0×",
+     "strong close",
+     "range under half an ADR",
+     "2+ key averages"
+    ],
+    "stop": 11.34,
+    "symbol": "CCTG",
+    "vol_ratio": 0.0
    },
    {
     "adr_pct": 8.49,
@@ -6033,38 +6066,6 @@
     "stop": 43.09,
     "symbol": "G",
     "vol_ratio": 0.27
-   },
-   {
-    "adr_pct": 3.8,
-    "avg_value": "$15.3M",
-    "avg_value_raw": 15290249.0,
-    "below_high_pct": 33.4,
-    "buy_above": 32.63,
-    "chart": "https://www.tradingview.com/chart/?symbol=NYSE:CDRE",
-    "close": 32.49,
-    "flag": false,
-    "ma": "10 EMA",
-    "name": "Cadre Holdings, Inc.",
-    "ours": "",
-    "returns": {
-     "1m": 0.0723,
-     "3m": 0.2201,
-     "6m": 0.1595
-    },
-    "risk_pct": 1.67,
-    "risk_vs_adr": 0.44,
-    "score": 5,
-    "sector": "",
-    "signs": [
-     "tightest of recent bars",
-     "low volume 0.3×",
-     "strong close",
-     "range under half an ADR",
-     "2+ key averages"
-    ],
-    "stop": 32.09,
-    "symbol": "CDRE",
-    "vol_ratio": 0.31
    }
   ]
  },
@@ -6336,7 +6337,7 @@
    "name": "Orchestra BioMed Holdings, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 94.0,
+    "momentum": 93.0,
     "multibagger": 86.0,
     "score": 78.0,
     "setup": 45.0,
@@ -6444,7 +6445,7 @@
    "name": "Freedom Holding Corp.",
    "rating": {
     "fundamentals": null,
-    "momentum": 85.0,
+    "momentum": 84.0,
     "multibagger": 64.0,
     "score": 77.0,
     "setup": 45.0,
@@ -6624,7 +6625,7 @@
    "name": "Avita Medical, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 99.0,
+    "momentum": 98.0,
     "multibagger": 52.0,
     "score": 76.0,
     "setup": 45.0,
@@ -6660,7 +6661,7 @@
    "name": "Zscaler, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 95.0,
+    "momentum": 94.0,
     "multibagger": 18.0,
     "score": 76.0,
     "setup": 80.0,
@@ -6732,7 +6733,7 @@
    "name": "Angel Studios, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 82.0,
+    "momentum": 81.0,
     "multibagger": 83.0,
     "score": 75.0,
     "setup": 43.0,
@@ -6840,7 +6841,7 @@
    "name": "Dianthus Therapeutics, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 76.0,
+    "momentum": 75.0,
     "multibagger": 46.0,
     "score": 74.0,
     "setup": 84.0,
@@ -7294,42 +7295,6 @@
    "vol_ratio": 0.23
   },
   {
-   "adr_pct": 9.59,
-   "avg_value": "$30.4M",
-   "avg_value_raw": 30408110.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:QMCO",
-   "close": 20.86,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Quantum Corporation",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 73.0,
-    "multibagger": 54.0,
-    "score": 68.0,
-    "setup": 69.0,
-    "trend": 83.0,
-    "volatility": 57.0
-   },
-   "returns": {
-    "1m": 0.5271,
-    "3m": -0.2008,
-    "6m": 0.7906
-   },
-   "risk_pct": 11.24,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 19.35,
-   "symbol": "QMCO",
-   "to_trigger_pct": 4.51,
-   "trigger": 21.8,
-   "vol_ratio": 0.53
-  },
-  {
    "adr_pct": 5.41,
    "avg_value": "$5.1M",
    "avg_value_raw": 5063444.0,
@@ -7366,6 +7331,42 @@
    "vol_ratio": 0.4
   },
   {
+   "adr_pct": 9.59,
+   "avg_value": "$30.4M",
+   "avg_value_raw": 30408110.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:QMCO",
+   "close": 20.86,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Quantum Corporation",
+   "rating": {
+    "fundamentals": null,
+    "momentum": 73.0,
+    "multibagger": 54.0,
+    "score": 68.0,
+    "setup": 69.0,
+    "trend": 83.0,
+    "volatility": 57.0
+   },
+   "returns": {
+    "1m": 0.5271,
+    "3m": -0.2008,
+    "6m": 0.7906
+   },
+   "risk_pct": 11.24,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 19.35,
+   "symbol": "QMCO",
+   "to_trigger_pct": 4.51,
+   "trigger": 21.8,
+   "vol_ratio": 0.53
+  },
+  {
    "adr_pct": 6.24,
    "avg_value": "$2.1B",
    "avg_value_raw": 2111096944.0,
@@ -7380,7 +7381,7 @@
    "name": "Cloudflare, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 87.0,
+    "momentum": 86.0,
     "multibagger": 22.0,
     "score": 68.0,
     "setup": 43.0,
@@ -7400,42 +7401,6 @@
    "to_trigger_pct": 0.85,
    "trigger": 400.31,
    "vol_ratio": 0.19
-  },
-  {
-   "adr_pct": 12.44,
-   "avg_value": "$17.9M",
-   "avg_value_raw": 17862080.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:CHPT",
-   "close": 12.75,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "ChargePoint Holdings, Inc.",
-   "rating": {
-    "fundamentals": 19.0,
-    "momentum": 94.0,
-    "multibagger": 70.0,
-    "score": 67.0,
-    "setup": 44.0,
-    "trend": 100.0,
-    "volatility": 76.0
-   },
-   "returns": {
-    "1m": 0.3844,
-    "3m": 0.3549,
-    "6m": 1.289
-   },
-   "risk_pct": 8.03,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 12.6,
-   "symbol": "CHPT",
-   "to_trigger_pct": 7.45,
-   "trigger": 13.7,
-   "vol_ratio": 0.4
   },
   {
    "adr_pct": 6.07,
@@ -7507,6 +7472,42 @@
    "symbol": "RBLX",
    "to_trigger_pct": 2.59,
    "trigger": 79.62,
+   "vol_ratio": 0.4
+  },
+  {
+   "adr_pct": 12.44,
+   "avg_value": "$17.9M",
+   "avg_value_raw": 17862080.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:CHPT",
+   "close": 12.75,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "ChargePoint Holdings, Inc.",
+   "rating": {
+    "fundamentals": 19.0,
+    "momentum": 94.0,
+    "multibagger": 65.0,
+    "score": 66.0,
+    "setup": 44.0,
+    "trend": 100.0,
+    "volatility": 76.0
+   },
+   "returns": {
+    "1m": 0.3844,
+    "3m": 0.3549,
+    "6m": 1.289
+   },
+   "risk_pct": 8.03,
+   "risk_wide": false,
+   "setup_age": 0,
+   "stop": 12.6,
+   "symbol": "CHPT",
+   "to_trigger_pct": 7.45,
+   "trigger": 13.7,
    "vol_ratio": 0.4
   },
   {
@@ -7812,7 +7813,7 @@
    "name": "The RealReal, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 83.0,
+    "momentum": 82.0,
     "multibagger": 56.0,
     "score": 65.0,
     "setup": 62.0,
@@ -7978,6 +7979,42 @@
    "vol_ratio": 0.44
   },
   {
+   "adr_pct": 5.06,
+   "avg_value": "$152.9M",
+   "avg_value_raw": 152920196.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:NAVN",
+   "close": 32.7,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Navan, Inc.",
+   "rating": {
+    "fundamentals": 48.0,
+    "momentum": 91.0,
+    "multibagger": 15.0,
+    "score": 64.0,
+    "setup": 77.0,
+    "trend": 100.0,
+    "volatility": 38.0
+   },
+   "returns": {
+    "1m": 0.2562,
+    "3m": 0.5188,
+    "6m": 0.433
+   },
+   "risk_pct": 5.64,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 32.13,
+   "symbol": "NAVN",
+   "to_trigger_pct": 4.13,
+   "trigger": 34.05,
+   "vol_ratio": 0.28
+  },
+  {
    "adr_pct": 7.53,
    "avg_value": "$27.1M",
    "avg_value_raw": 27147366.0,
@@ -8012,42 +8049,6 @@
    "to_trigger_pct": 5.0,
    "trigger": 35.67,
    "vol_ratio": 0.29
-  },
-  {
-   "adr_pct": 5.06,
-   "avg_value": "$152.9M",
-   "avg_value_raw": 152920196.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:NAVN",
-   "close": 32.7,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": false
-   },
-   "name": "Navan, Inc.",
-   "rating": {
-    "fundamentals": 48.0,
-    "momentum": 92.0,
-    "multibagger": 15.0,
-    "score": 64.0,
-    "setup": 77.0,
-    "trend": 100.0,
-    "volatility": 38.0
-   },
-   "returns": {
-    "1m": 0.2562,
-    "3m": 0.5188,
-    "6m": 0.433
-   },
-   "risk_pct": 5.64,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 32.13,
-   "symbol": "NAVN",
-   "to_trigger_pct": 4.13,
-   "trigger": 34.05,
-   "vol_ratio": 0.28
   },
   {
    "adr_pct": 5.95,
@@ -8316,7 +8317,7 @@
    "name": "Frequency Electronics, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 85.0,
+    "momentum": 84.0,
     "multibagger": 43.0,
     "score": 62.0,
     "setup": 50.0,
@@ -8568,7 +8569,7 @@
    "name": "Gray Media, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 97.0,
+    "momentum": 96.0,
     "multibagger": 13.0,
     "score": 61.0,
     "setup": 49.0,
@@ -8640,7 +8641,7 @@
    "name": "Protalix BioTherapeutics, Inc. (DE)",
    "rating": {
     "fundamentals": null,
-    "momentum": 91.0,
+    "momentum": 90.0,
     "multibagger": 34.0,
     "score": 61.0,
     "setup": 38.0,
@@ -8856,7 +8857,7 @@
    "name": "Hemab Therapeutics Holdings, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 90.0,
+    "momentum": 89.0,
     "multibagger": 57.0,
     "score": 59.0,
     "setup": 45.0,
@@ -8914,42 +8915,6 @@
    "vol_ratio": 0.34
   },
   {
-   "adr_pct": 5.26,
-   "avg_value": "$216.5M",
-   "avg_value_raw": 216461526.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:CLF",
-   "close": 13.65,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Cleveland-Cliffs Inc.",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 84.0,
-    "multibagger": 12.0,
-    "score": 59.0,
-    "setup": 42.0,
-    "trend": 100.0,
-    "volatility": 52.0
-   },
-   "returns": {
-    "1m": 0.2231,
-    "3m": 0.1309,
-    "6m": 0.3719
-   },
-   "risk_pct": 2.19,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 13.38,
-   "symbol": "CLF",
-   "to_trigger_pct": 0.22,
-   "trigger": 13.68,
-   "vol_ratio": 0.39
-  },
-  {
    "adr_pct": 5.18,
    "avg_value": "$81.8M",
    "avg_value_raw": 81777720.0,
@@ -8966,7 +8931,7 @@
     "fundamentals": null,
     "momentum": 85.0,
     "multibagger": 13.0,
-    "score": 59.0,
+    "score": 58.0,
     "setup": 42.0,
     "trend": 100.0,
     "volatility": 49.0
@@ -8984,6 +8949,42 @@
    "to_trigger_pct": 7.48,
    "trigger": 217.51,
    "vol_ratio": 0.34
+  },
+  {
+   "adr_pct": 5.26,
+   "avg_value": "$216.5M",
+   "avg_value_raw": 216461526.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:CLF",
+   "close": 13.65,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Cleveland-Cliffs Inc.",
+   "rating": {
+    "fundamentals": null,
+    "momentum": 84.0,
+    "multibagger": 12.0,
+    "score": 58.0,
+    "setup": 42.0,
+    "trend": 100.0,
+    "volatility": 52.0
+   },
+   "returns": {
+    "1m": 0.2231,
+    "3m": 0.1309,
+    "6m": 0.3719
+   },
+   "risk_pct": 2.19,
+   "risk_wide": false,
+   "setup_age": 0,
+   "stop": 13.38,
+   "symbol": "CLF",
+   "to_trigger_pct": 0.22,
+   "trigger": 13.68,
+   "vol_ratio": 0.39
   },
   {
    "adr_pct": 6.61,
@@ -9145,8 +9146,8 @@
    "rating": {
     "fundamentals": 59.0,
     "momentum": 84.0,
-    "multibagger": 11.0,
-    "score": 57.0,
+    "multibagger": 10.0,
+    "score": 56.0,
     "setup": 37.0,
     "trend": 100.0,
     "volatility": 46.0
@@ -9274,42 +9275,6 @@
    "vol_ratio": 0.38
   },
   {
-   "adr_pct": 5.31,
-   "avg_value": "$583.0M",
-   "avg_value_raw": 582990813.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:FFIV",
-   "close": 450.1,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "F5, Inc.",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 76.0,
-    "multibagger": 2.0,
-    "score": 56.0,
-    "setup": 52.0,
-    "trend": 83.0,
-    "volatility": 61.0
-   },
-   "returns": {
-    "1m": 0.401,
-    "3m": 0.0,
-    "6m": 0.1409
-   },
-   "risk_pct": 6.07,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 449.2,
-   "symbol": "FFIV",
-   "to_trigger_pct": 6.25,
-   "trigger": 478.25,
-   "vol_ratio": 0.19
-  },
-  {
    "adr_pct": 7.39,
    "avg_value": "$1.9B",
    "avg_value_raw": 1893675847.0,
@@ -9344,6 +9309,42 @@
    "to_trigger_pct": 14.68,
    "trigger": 295.19,
    "vol_ratio": 0.37
+  },
+  {
+   "adr_pct": 5.31,
+   "avg_value": "$583.0M",
+   "avg_value_raw": 582990813.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:FFIV",
+   "close": 450.1,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "F5, Inc.",
+   "rating": {
+    "fundamentals": null,
+    "momentum": 75.0,
+    "multibagger": 2.0,
+    "score": 56.0,
+    "setup": 52.0,
+    "trend": 83.0,
+    "volatility": 61.0
+   },
+   "returns": {
+    "1m": 0.401,
+    "3m": 0.0,
+    "6m": 0.1409
+   },
+   "risk_pct": 6.07,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 449.2,
+   "symbol": "FFIV",
+   "to_trigger_pct": 6.25,
+   "trigger": 478.25,
+   "vol_ratio": 0.19
   },
   {
    "adr_pct": 8.61,
@@ -9936,7 +9937,7 @@
    "name": "Super Micro Computer, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 53.0,
+    "momentum": 52.0,
     "multibagger": 23.0,
     "score": 51.0,
     "setup": 68.0,
@@ -9974,7 +9975,7 @@
     "fundamentals": null,
     "momentum": 66.0,
     "multibagger": 19.0,
-    "score": 51.0,
+    "score": 50.0,
     "setup": 72.0,
     "trend": 33.0,
     "volatility": 50.0
@@ -9992,6 +9993,42 @@
    "to_trigger_pct": 4.83,
    "trigger": 98.91,
    "vol_ratio": 0.25
+  },
+  {
+   "adr_pct": 5.36,
+   "avg_value": "$3.6M",
+   "avg_value_raw": 3641619.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:MGN",
+   "close": 5.23,
+   "flag": true,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": false
+   },
+   "name": "Megan Holdings Limited",
+   "rating": {
+    "fundamentals": 25.0,
+    "momentum": 46.0,
+    "multibagger": 29.0,
+    "score": 50.0,
+    "setup": 100.0,
+    "trend": 33.0,
+    "volatility": 52.0
+   },
+   "returns": {
+    "1m": 0.3042,
+    "3m": 0.3836,
+    "6m": -0.9754
+   },
+   "risk_pct": 8.25,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 5.23,
+   "symbol": "MGN",
+   "to_trigger_pct": 8.99,
+   "trigger": 5.7,
+   "vol_ratio": 0.0
   },
   {
    "adr_pct": 8.8,
@@ -10080,7 +10117,7 @@
    "name": "Centuri Holdings, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 75.0,
+    "momentum": 74.0,
     "multibagger": 17.0,
     "score": 49.0,
     "setup": 34.0,
@@ -10656,7 +10693,7 @@
    "name": "Tyra Biosciences, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 66.0,
+    "momentum": 65.0,
     "multibagger": 21.0,
     "score": 45.0,
     "setup": 58.0,
@@ -10712,6 +10749,42 @@
    "to_trigger_pct": 13.08,
    "trigger": 179.1,
    "vol_ratio": 0.26
+  },
+  {
+   "adr_pct": 6.57,
+   "avg_value": "$69.0M",
+   "avg_value_raw": 68980958.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:INIO",
+   "close": 15.97,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "INNIO N.V.",
+   "rating": {
+    "fundamentals": null,
+    "momentum": 36.0,
+    "multibagger": 60.0,
+    "score": 45.0,
+    "setup": 22.0,
+    "trend": 33.0,
+    "volatility": 83.0
+   },
+   "returns": {
+    "1m": 0.2238,
+    "3m": -0.2133,
+    "6m": -0.5717
+   },
+   "risk_pct": 3.56,
+   "risk_wide": false,
+   "setup_age": 0,
+   "stop": 15.57,
+   "symbol": "INIO",
+   "to_trigger_pct": 1.13,
+   "trigger": 16.15,
+   "vol_ratio": 0.32
   },
   {
    "adr_pct": 5.11,
@@ -10800,7 +10873,7 @@
    "name": "Lincoln Educational Services Corporation",
    "rating": {
     "fundamentals": null,
-    "momentum": 54.0,
+    "momentum": 53.0,
     "multibagger": 35.0,
     "score": 44.0,
     "setup": 43.0,
@@ -10874,7 +10947,7 @@
     "fundamentals": null,
     "momentum": 49.0,
     "multibagger": 50.0,
-    "score": 44.0,
+    "score": 43.0,
     "setup": 21.0,
     "trend": 33.0,
     "volatility": 71.0
@@ -10944,7 +11017,7 @@
    "name": "One Stop Systems, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 25.0,
+    "momentum": 24.0,
     "multibagger": 82.0,
     "score": 43.0,
     "setup": 18.0,
@@ -11000,42 +11073,6 @@
    "to_trigger_pct": 4.87,
    "trigger": 84.62,
    "vol_ratio": 0.33
-  },
-  {
-   "adr_pct": 6.57,
-   "avg_value": "$69.0M",
-   "avg_value_raw": 68980958.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:INIO",
-   "close": 15.97,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "INNIO N.V.",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 36.0,
-    "multibagger": 50.0,
-    "score": 43.0,
-    "setup": 22.0,
-    "trend": 33.0,
-    "volatility": 83.0
-   },
-   "returns": {
-    "1m": 0.2238,
-    "3m": -0.2133,
-    "6m": -0.5717
-   },
-   "risk_pct": 3.56,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 15.57,
-   "symbol": "INIO",
-   "to_trigger_pct": 1.13,
-   "trigger": 16.15,
-   "vol_ratio": 0.32
   },
   {
    "adr_pct": 5.97,
@@ -11304,7 +11341,7 @@
    "name": "Groupon, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 35.0,
+    "momentum": 34.0,
     "multibagger": 63.0,
     "score": 42.0,
     "setup": 15.0,
