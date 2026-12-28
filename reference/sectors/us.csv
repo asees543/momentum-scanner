@@ -145,7 +145,7 @@ ASAN,Technology,Software - Application,2026-11-24,ok
 ASC,Industrials,Marine Shipping,2026-11-24,ok
 ASM,Basic Materials,Other Precious Metals & Mining,2026-11-24,ok
 ASMB,Healthcare,Biotechnology,2026-11-24,ok
-ASPE,,,2026-11-27,none
+ASPE,,,2026-12-28,none
 ASPI,Basic Materials,Specialty Chemicals,2026-11-24,ok
 ASPN,Basic Materials,Specialty Chemicals,2026-11-24,ok
 ASST,Financial Services,Asset Management,2026-11-24,ok
@@ -196,10 +196,11 @@ BB,Technology,Software - Infrastructure,2026-11-24,ok
 BBAI,Technology,Information Technology Services,2026-11-24,ok
 BBAR,Financial Services,Banks - Regional,2026-12-25,ok
 BBNX,Healthcare,Medical Devices,2026-11-24,ok
-BBTX,,,2026-11-27,none
+BBTX,,,2026-12-28,none
 BBW,Consumer Cyclical,Specialty Retail,2026-11-24,ok
 BBWI,,,2026-11-27,none
 BCAX,Healthcare,Biotechnology,2026-11-24,ok
+BDAI,,,2026-12-28,none
 BDC,Technology,Communication Equipment,2026-11-24,ok
 BDRX,,,2026-12-18,none
 BDSX,Healthcare,Diagnostics & Research,2026-11-24,ok
@@ -1338,7 +1339,7 @@ SHOO,Consumer Cyclical,Footwear & Accessories,2026-11-24,ok
 SHOP,Technology,Software - Application,2026-11-24,ok
 SI,,,2026-12-24,none
 SIBN,Healthcare,Medical Devices,2026-11-24,ok
-SIDU,,,2026-11-27,none
+SIDU,,,2026-12-28,none
 SIF,,,2026-12-22,none
 SIG,,,2026-11-30,none
 SILC,Technology,Communication Equipment,2026-11-24,ok
@@ -1380,6 +1381,7 @@ SPCX,Industrials,Aerospace & Defense,2026-11-24,ok
 SPHL,Consumer Cyclical,Residential Construction,2026-11-24,ok
 SPHR,Communication Services,Entertainment,2026-11-24,ok
 SPIR,Industrials,Specialty Business Services,2026-11-24,ok
+SPPL,,,2026-12-28,none
 SPRB,Healthcare,Biotechnology,2026-11-24,ok
 SPRY,Healthcare,Biotechnology,2026-11-24,ok
 SPT,Technology,Software - Application,2026-11-24,ok
@@ -1660,7 +1662,7 @@ YMAT,Basic Materials,Specialty Chemicals,2026-11-24,ok
 YOU,Technology,Software - Application,2026-11-24,ok
 YPF,,,2026-11-25,none
 YSS,Industrials,Aerospace & Defense,2026-11-24,ok
-YSWY,,,2026-11-27,none
+YSWY,,,2026-12-28,none
 YSXT,,,2026-12-10,none
 ZBAO,,,2026-12-22,none
 ZBIO,Healthcare,Biotechnology,2026-11-24,ok
