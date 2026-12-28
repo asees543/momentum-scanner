@@ -116,6 +116,7 @@ BONFIG.NS,Industrials,Specialty Industrial Machinery,2026-12-24,ok
 BOROLTD.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
 BORORENEW.NS,Technology,Solar,2026-11-24,ok
 BOSCH-HCIL.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
+BOSCHLTD.NS,Consumer Cyclical,Auto Parts,2026-12-28,ok
 BPLPHARMA.NS,,,2026-11-24,none
 BRIGADE.NS,,,2026-11-26,none
 BSOFT.NS,Technology,Information Technology Services,2026-11-24,ok
@@ -212,7 +213,8 @@ FEDFINA.NS,Financial Services,Credit Services,2026-11-24,ok
 FIEMIND.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
 FILATEX.NS,Consumer Cyclical,Textile Manufacturing,2026-11-24,ok
 FINCABLES.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
-FIRSTCRY.NS,,,2026-11-24,none
+FINEORG.NS,Basic Materials,Specialty Chemicals,2026-12-28,ok
+FIRSTCRY.NS,Consumer Cyclical,Internet Retail,2026-12-28,ok
 FIVESTAR.NS,Financial Services,Credit Services,2026-11-24,ok
 FORCEMOT.NS,Consumer Cyclical,Auto Manufacturers,2026-11-24,ok
 FRACTAL.NS,Technology,Software - Infrastructure,2026-11-24,ok
@@ -231,8 +233,10 @@ GANDHAR.NS,Energy,Oil & Gas Refining & Marketing,2026-11-24,ok
 GANECOS.NS,Consumer Cyclical,Textile Manufacturing,2026-11-24,ok
 GANESHCP.NS,Consumer Defensive,Packaged Foods,2026-11-24,ok
 GARUDA.NS,Industrials,Engineering & Construction,2026-11-24,ok
+GCSL.NS,Financial Services,Capital Markets,2026-12-28,ok
 GENESYS.NS,Technology,Software - Application,2026-11-24,ok
 GERMAN.NS,Basic Materials,Steel,2026-11-24,ok
+GESHIP.NS,Industrials,Marine Shipping,2026-12-28,ok
 GHCLTEXTIL.NS,Consumer Cyclical,Textile Manufacturing,2026-11-24,ok
 GKSL.NS,Healthcare,Medical Care Facilities,2026-11-24,ok
 GLASSWALL.NS,Industrials,Engineering & Construction,2026-11-24,ok
@@ -255,7 +259,7 @@ GREENPLY.NS,Basic Materials,Lumber & Wood Production,2026-11-24,ok
 GRINDWELL.NS,Industrials,Building Products & Equipment,2026-11-24,ok
 GRSE.NS,Industrials,Aerospace & Defense,2026-11-24,ok
 GRWRHITECH.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
-GSPCROP.NS,,,2026-11-26,none
+GSPCROP.NS,Basic Materials,Agricultural Inputs,2026-12-28,ok
 GSPLTRANS.NS,,,2026-11-24,none
 GUFICBIO.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 GUJALKALI.NS,Basic Materials,Chemicals,2026-11-24,ok
@@ -385,6 +389,7 @@ LAXMIDENTL.NS,Healthcare,Medical Instruments & Supplies,2026-12-10,ok
 LCCPROJECT.NS,Industrials,Infrastructure Operations,2026-11-24,ok
 LCL.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 LEAPIND.NS,Industrials,Integrated Freight & Logistics,2026-11-24,ok
+LINCOLN.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-28,ok
 LINDEINDIA.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 LMW.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 LODHA.NS,Real Estate,Real Estate - Development,2026-11-24,ok
@@ -482,6 +487,7 @@ PARASHLTH.NS,Healthcare,Medical Care Facilities,2026-11-27,ok
 PARKHOSPS.NS,Healthcare,Medical Care Facilities,2026-11-24,ok
 PATANJALI.NS,Consumer Defensive,Packaged Foods,2026-12-15,ok
 PAUSHAKLTD.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
+PCBL.NS,Basic Materials,Specialty Chemicals,2026-12-28,ok
 PDSL.NS,Industrials,Specialty Business Services,2026-11-24,ok
 PENIND.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 PERMAGN.NS,,,2026-11-24,none
@@ -590,6 +596,7 @@ SBCL.NS,Industrials,Metal Fabrication,2026-11-24,ok
 SCHNEIDER.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 SCI.NS,Industrials,Marine Shipping,2026-11-24,ok
 SEAMECLTD.NS,Industrials,Marine Shipping,2026-11-24,ok
+SEDEMAC.NS,Consumer Cyclical,Auto Parts,2026-12-28,ok
 SEIL.NS,Consumer Defensive,Education & Training Services,2026-12-24,ok
 SEJALLTD.NS,Industrials,Building Products & Equipment,2026-11-24,ok
 SENORES.NS,Healthcare,Drug Manufacturers - General,2026-11-24,ok
@@ -691,7 +698,7 @@ TECHNOE.NS,Industrials,Engineering & Construction,2026-11-24,ok
 TEGA.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 TEJASNET.NS,,,2026-12-21,none
 TEMPSENS.NS,Technology,Scientific & Technical Instruments,2026-11-24,ok
-TENNIND.NS,,,2026-11-24,none
+TENNIND.NS,Consumer Cyclical,Auto Parts,2026-12-28,ok
 TEXINFRA.NS,Real Estate,Real Estate Services,2026-11-24,ok
 TEXRAIL.NS,Industrials,Railroads,2026-11-24,ok
 TFCILTD.NS,Financial Services,Credit Services,2026-11-24,ok
@@ -718,7 +725,7 @@ TTKHLTCARE.NS,,,2026-11-24,none
 TTKPRESTIG.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-24,ok
 TVSELECT.NS,Technology,Computer Hardware,2026-11-24,ok
 TVSHLTD.NS,,,2026-11-24,none
-TVSSCS.NS,,,2026-11-24,none
+TVSSCS.NS,Industrials,Integrated Freight & Logistics,2026-12-28,ok
 UDS.NS,Industrials,Specialty Business Services,2026-11-24,ok
 UNICHEMLAB.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-18,ok
 UNIMECH.NS,Industrials,Aerospace & Defense,2026-11-24,ok
