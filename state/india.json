@@ -1,9 +1,9 @@
 {
-  "active_count": 2462,
-  "as_of": "2026-12-28",
+  "active_count": 2461,
+  "as_of": "2026-12-29",
   "breakouts": [],
   "market": "india",
-  "updated_at": "2026-12-28T12:33:07+00:00",
+  "updated_at": "2026-12-29T12:32:44+00:00",
   "watchlist": {
     "AARTIPHARM.NS": {
       "first_seen": "2026-12-23",
@@ -13,17 +13,9 @@
       "first_seen": "2026-12-17",
       "trigger": 594.9
     },
-    "ARIS.NS": {
-      "first_seen": "2026-12-16",
-      "trigger": 220.97
-    },
-    "BAJAJHCARE.NS": {
-      "first_seen": "2026-12-24",
-      "trigger": 498.0
-    },
-    "BBOX.NS": {
-      "first_seen": "2026-12-16",
-      "trigger": 1157.85
+    "BLS.NS": {
+      "first_seen": "2026-12-29",
+      "trigger": 298.56
     },
     "BLSE.NS": {
       "first_seen": "2026-12-28",
@@ -37,6 +29,10 @@
       "first_seen": "2026-12-17",
       "trigger": 362.0
     },
+    "COHANCE.NS": {
+      "first_seen": "2026-12-29",
+      "trigger": 630.0
+    },
     "DATAPATTNS.NS": {
       "first_seen": "2026-12-23",
       "trigger": 5390.0
@@ -44,10 +40,6 @@
     "FAZE3Q.NS": {
       "first_seen": "2026-12-22",
       "trigger": 715.95
-    },
-    "FORCEMOT.NS": {
-      "first_seen": "2026-12-28",
-      "trigger": 27100.0
     },
     "GMMPFAUDLR.NS": {
       "first_seen": "2026-12-16",
@@ -65,9 +57,9 @@
       "first_seen": "2026-12-28",
       "trigger": 562.05
     },
-    "ICIL.NS": {
-      "first_seen": "2026-12-18",
-      "trigger": 729.0
+    "HLEGLAS.NS": {
+      "first_seen": "2026-12-29",
+      "trigger": 556.4
     },
     "INDOMIM.NS": {
       "first_seen": "2026-12-28",
@@ -85,6 +77,10 @@
       "first_seen": "2026-12-21",
       "trigger": 228.76
     },
+    "KIRLPNU.NS": {
+      "first_seen": "2026-12-29",
+      "trigger": 777.0
+    },
     "KRISHNADEF.NS": {
       "first_seen": "2026-12-09",
       "trigger": 1599.0
@@ -93,17 +89,9 @@
       "first_seen": "2026-12-17",
       "trigger": 409.7
     },
-    "MMFL.NS": {
-      "first_seen": "2026-12-16",
-      "trigger": 749.7
-    },
     "NELCAST.NS": {
       "first_seen": "2026-12-17",
       "trigger": 221.95
-    },
-    "ORCHPHARMA.NS": {
-      "first_seen": "2026-12-24",
-      "trigger": 1176.75
     },
     "PARAGMILK.NS": {
       "first_seen": "2026-12-24",
@@ -137,10 +125,6 @@
       "first_seen": "2026-12-21",
       "trigger": 1028.0
     },
-    "SHUKRAMED.NS": {
-      "first_seen": "2026-12-23",
-      "trigger": 112.45
-    },
     "SPAL.NS": {
       "first_seen": "2026-12-23",
       "trigger": 258.9
@@ -152,11 +136,9 @@
     "UNIMECH.NS": {
       "first_seen": "2026-12-23",
       "trigger": 2126.0
-    },
-    "URBANCO.NS": {
-      "first_seen": "2026-12-22",
-      "trigger": 208.9
     }
   },
-  "wide_breakouts": []
+  "wide_breakouts": [
+    "BAJAJHCARE.NS"
+  ]
 }
