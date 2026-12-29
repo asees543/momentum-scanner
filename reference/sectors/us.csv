@@ -9,7 +9,7 @@ ABEO,Healthcare,Biotechnology,2026-11-24,ok
 ABR,Real Estate,REIT - Mortgage,2026-11-24,ok
 ABSI,Healthcare,Biotechnology,2026-11-24,ok
 ABTC,Financial Services,Capital Markets,2026-11-24,ok
-ABUS,,,2026-11-24,none
+ABUS,,,2026-12-29,none
 ABVX,Healthcare,Biotechnology,2026-11-24,ok
 ABX,Financial Services,Insurance - Life,2026-11-24,ok
 ACAD,Healthcare,Biotechnology,2026-11-24,ok
@@ -555,6 +555,7 @@ FEIM,Technology,Communication Equipment,2026-11-24,ok
 FENC,Healthcare,Biotechnology,2026-11-24,ok
 FET,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 FF,Basic Materials,Specialty Chemicals,2026-11-24,ok
+FFAI,,,2026-12-29,none
 FFIV,,,2026-12-11,none
 FFTT,,,2026-12-16,none
 FGL,,,2026-12-03,none
@@ -898,6 +899,7 @@ LYNX,Industrials,Aerospace & Defense,2026-11-24,ok
 LYTS,Industrials,Business Equipment & Supplies,2026-11-24,ok
 LZ,Industrials,Specialty Business Services,2026-11-24,ok
 M,,,2026-12-02,none
+MAAS,,,2026-12-29,none
 MAGN,,,2026-11-24,none
 MAIR,Industrials,Building Products & Equipment,2026-11-24,ok
 MAMA,Consumer Defensive,Packaged Foods,2026-11-24,ok
@@ -930,6 +932,7 @@ MGNI,,,2026-11-24,none
 MGTX,Healthcare,Biotechnology,2026-11-24,ok
 MH,Consumer Defensive,Education & Training Services,2026-11-24,ok
 MIR,Industrials,Specialty Industrial Machinery,2026-11-24,ok
+MIRA,,,2026-12-29,none
 MITK,Technology,Software - Application,2026-11-24,ok
 MITT,,,2026-12-18,none
 MKSI,Technology,Scientific & Technical Instruments,2026-11-24,ok
@@ -1177,7 +1180,7 @@ PRGS,,,2026-12-18,none
 PRIM,Industrials,Engineering & Construction,2026-11-24,ok
 PRKS,Consumer Cyclical,Leisure,2026-11-24,ok
 PRLB,Industrials,Metal Fabrication,2026-11-24,ok
-PRM,,,2026-11-27,none
+PRM,,,2026-12-29,none
 PRME,Healthcare,Biotechnology,2026-11-24,ok
 PRTA,Healthcare,Biotechnology,2026-11-24,ok
 PS,Financial Services,Asset Management,2026-11-24,ok
@@ -1251,6 +1254,7 @@ REPL,Healthcare,Biotechnology,2026-11-24,ok
 RES,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 RETO,,,2026-11-27,none
 REZI,Industrials,Industrial Distribution,2026-11-24,ok
+RFIL,,,2026-12-29,none
 RGNX,Healthcare,Biotechnology,2026-11-24,ok
 RGP,,,2026-12-24,none
 RGR,Industrials,Aerospace & Defense,2026-11-24,ok
@@ -1316,12 +1320,14 @@ SE,,,2026-11-25,none
 SEAT,Communication Services,Internet Content & Information,2026-11-24,ok
 SECZ,Technology,Software - Application,2026-11-24,ok
 SEDG,Technology,Solar,2026-11-24,ok
+SEED,,,2026-12-29,none
 SEGG,Consumer Cyclical,Gambling,2026-11-24,ok
 SEI,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 SENEA,Consumer Defensive,Packaged Foods,2026-11-24,ok
 SENS,Healthcare,Medical Devices,2026-11-24,ok
 SEPN,Healthcare,Biotechnology,2026-11-24,ok
 SERV,Industrials,Integrated Freight & Logistics,2026-11-24,ok
+SES,,,2026-12-29,none
 SEZL,Financial Services,Credit Services,2026-11-24,ok
 SFIX,Consumer Cyclical,Apparel Retail,2026-11-24,ok
 SFM,Consumer Defensive,Grocery Stores,2026-11-24,ok
