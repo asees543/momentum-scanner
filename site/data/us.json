@@ -242,7 +242,7 @@
     "trigger": null
    }
   ],
-  "ours": 230,
+  "ours": 231,
   "passing": 30,
   "rule": "above 21 EMA, 50 & 200 SMA, ADR above 4%, 50-day value above $250.0M"
  },
@@ -2645,8 +2645,8 @@
   "with_fundamentals": 25
  },
  "sectors": {
-  "classified": 678,
-  "coverage": 83.9,
+  "classified": 682,
+  "coverage": 84.3,
   "industries": [
    {
     "above_pct": 100.0,
@@ -2669,7 +2669,7 @@
     "median_ret": 0.1175,
     "name": "Entertainment",
     "names": 5,
-    "score": 95.2,
+    "score": 96.3,
     "sector": "Communication Services",
     "trigger_bars": 2,
     "watchlist": 3
@@ -2682,7 +2682,7 @@
     "median_ret": 0.2753,
     "name": "Restaurants",
     "names": 7,
-    "score": 83.3,
+    "score": 84.7,
     "sector": "Consumer Cyclical",
     "trigger_bars": 2,
     "watchlist": 0
@@ -2695,23 +2695,10 @@
     "median_ret": -0.1066,
     "name": "Communication Equipment",
     "names": 14,
-    "score": 81.9,
+    "score": 83.3,
     "sector": "Technology",
     "trigger_bars": 1,
     "watchlist": 6
-   },
-   {
-    "above_pct": 60.0,
-    "d_above": -20.0,
-    "leader_pct": 20.0,
-    "leaders": 1,
-    "median_ret": 0.1759,
-    "name": "Credit Services",
-    "names": 5,
-    "score": 79.5,
-    "sector": "Financial Services",
-    "trigger_bars": 1,
-    "watchlist": 1
    },
    {
     "above_pct": 46.7,
@@ -2721,7 +2708,7 @@
     "median_ret": 0.0266,
     "name": "Medical Devices",
     "names": 15,
-    "score": 79.0,
+    "score": 79.6,
     "sector": "Healthcare",
     "trigger_bars": 4,
     "watchlist": 6
@@ -2734,7 +2721,7 @@
     "median_ret": -0.169,
     "name": "Engineering & Construction",
     "names": 6,
-    "score": 78.1,
+    "score": 78.7,
     "sector": "Industrials",
     "trigger_bars": 0,
     "watchlist": 2
@@ -2747,7 +2734,7 @@
     "median_ret": -0.0295,
     "name": "Telecom Services",
     "names": 5,
-    "score": 77.1,
+    "score": 77.3,
     "sector": "Communication Services",
     "trigger_bars": 0,
     "watchlist": 1
@@ -2760,10 +2747,23 @@
     "median_ret": -0.2521,
     "name": "Software - Infrastructure",
     "names": 44,
-    "score": 75.7,
+    "score": 76.4,
     "sector": "Technology",
     "trigger_bars": 8,
     "watchlist": 13
+   },
+   {
+    "above_pct": 50.0,
+    "d_above": -33.3,
+    "leader_pct": 16.7,
+    "leaders": 1,
+    "median_ret": 0.0284,
+    "name": "Credit Services",
+    "names": 6,
+    "score": 72.7,
+    "sector": "Financial Services",
+    "trigger_bars": 1,
+    "watchlist": 1
    },
    {
     "above_pct": 44.4,
@@ -2773,7 +2773,7 @@
     "median_ret": -0.349,
     "name": "Computer Hardware",
     "names": 18,
-    "score": 65.2,
+    "score": 66.2,
     "sector": "Technology",
     "trigger_bars": 0,
     "watchlist": 3
@@ -2786,7 +2786,7 @@
     "median_ret": -0.2053,
     "name": "Internet Content & Information",
     "names": 9,
-    "score": 65.2,
+    "score": 66.2,
     "sector": "Communication Services",
     "trigger_bars": 2,
     "watchlist": 3
@@ -2799,7 +2799,7 @@
     "median_ret": -0.089,
     "name": "Software - Application",
     "names": 36,
-    "score": 61.9,
+    "score": 63.0,
     "sector": "Technology",
     "trigger_bars": 8,
     "watchlist": 6
@@ -2812,7 +2812,7 @@
     "median_ret": -0.3299,
     "name": "Specialty Industrial Machinery",
     "names": 9,
-    "score": 59.0,
+    "score": 61.1,
     "sector": "Industrials",
     "trigger_bars": 0,
     "watchlist": 2
@@ -2825,7 +2825,7 @@
     "median_ret": -0.4749,
     "name": "Electrical Equipment & Parts",
     "names": 12,
-    "score": 58.1,
+    "score": 58.8,
     "sector": "Industrials",
     "trigger_bars": 0,
     "watchlist": 4
@@ -2838,7 +2838,7 @@
     "median_ret": -0.2861,
     "name": "Aerospace & Defense",
     "names": 22,
-    "score": 57.1,
+    "score": 57.4,
     "sector": "Industrials",
     "trigger_bars": 1,
     "watchlist": 6
@@ -2851,7 +2851,7 @@
     "median_ret": -0.0444,
     "name": "Specialty Retail",
     "names": 8,
-    "score": 55.7,
+    "score": 56.0,
     "sector": "Consumer Cyclical",
     "trigger_bars": 1,
     "watchlist": 1
@@ -2864,7 +2864,7 @@
     "median_ret": -0.1761,
     "name": "Oil & Gas Equipment & Services",
     "names": 7,
-    "score": 54.3,
+    "score": 55.6,
     "sector": "Energy",
     "trigger_bars": 1,
     "watchlist": 0
@@ -2877,7 +2877,7 @@
     "median_ret": -0.1012,
     "name": "Health Information Services",
     "names": 6,
-    "score": 53.3,
+    "score": 54.2,
     "sector": "Healthcare",
     "trigger_bars": 0,
     "watchlist": 1
@@ -2890,36 +2890,10 @@
     "median_ret": -0.1761,
     "name": "Packaged Foods",
     "names": 5,
-    "score": 47.6,
+    "score": 48.6,
     "sector": "Consumer Defensive",
     "trigger_bars": 0,
     "watchlist": 1
-   },
-   {
-    "above_pct": 36.1,
-    "d_above": -11.6,
-    "leader_pct": 11.6,
-    "leaders": 18,
-    "median_ret": -0.165,
-    "name": "Biotechnology",
-    "names": 155,
-    "score": 46.7,
-    "sector": "Healthcare",
-    "trigger_bars": 13,
-    "watchlist": 19
-   },
-   {
-    "above_pct": 37.5,
-    "d_above": 18.8,
-    "leader_pct": 25.0,
-    "leaders": 4,
-    "median_ret": -0.3875,
-    "name": "Other Industrial Metals & Mining",
-    "names": 16,
-    "score": 46.7,
-    "sector": "Basic Materials",
-    "trigger_bars": 0,
-    "watchlist": 0
    },
    {
     "above_pct": 20.0,
@@ -2929,9 +2903,35 @@
     "median_ret": -0.1855,
     "name": "Medical Care Facilities",
     "names": 5,
-    "score": 46.7,
+    "score": 47.7,
     "sector": "Healthcare",
     "trigger_bars": 1,
+    "watchlist": 0
+   },
+   {
+    "above_pct": 36.3,
+    "d_above": -11.5,
+    "leader_pct": 12.1,
+    "leaders": 19,
+    "median_ret": -0.165,
+    "name": "Biotechnology",
+    "names": 157,
+    "score": 47.2,
+    "sector": "Healthcare",
+    "trigger_bars": 14,
+    "watchlist": 20
+   },
+   {
+    "above_pct": 37.5,
+    "d_above": 18.8,
+    "leader_pct": 25.0,
+    "leaders": 4,
+    "median_ret": -0.3875,
+    "name": "Other Industrial Metals & Mining",
+    "names": 16,
+    "score": 46.3,
+    "sector": "Basic Materials",
+    "trigger_bars": 0,
     "watchlist": 0
    },
    {
@@ -2942,7 +2942,7 @@
     "median_ret": -0.0487,
     "name": "Apparel Retail",
     "names": 7,
-    "score": 44.8,
+    "score": 45.4,
     "sector": "Consumer Cyclical",
     "trigger_bars": 1,
     "watchlist": 1
@@ -2955,7 +2955,7 @@
     "median_ret": -0.3354,
     "name": "Semiconductors",
     "names": 25,
-    "score": 41.4,
+    "score": 42.6,
     "sector": "Technology",
     "trigger_bars": 1,
     "watchlist": 4
@@ -2968,13 +2968,13 @@
     "median_ret": -0.3181,
     "name": "Specialty Chemicals",
     "names": 8,
-    "score": 40.5,
+    "score": 41.2,
     "sector": "Basic Materials",
     "trigger_bars": 0,
     "watchlist": 1
    }
   ],
-  "liquid": 808,
+  "liquid": 809,
   "sectors": [
    {
     "above_pct": 65.4,
@@ -2989,28 +2989,16 @@
     "watchlist": 10
    },
    {
-    "above_pct": 46.2,
-    "d_above": -6.4,
-    "leader_pct": 28.2,
+    "above_pct": 45.6,
+    "d_above": -6.3,
+    "leader_pct": 27.8,
     "leaders": 22,
-    "median_ret": -0.2513,
+    "median_ret": -0.2588,
     "name": "Industrials",
-    "names": 78,
+    "names": 79,
     "score": 72.7,
     "trigger_bars": 7,
     "watchlist": 18
-   },
-   {
-    "above_pct": 35.3,
-    "d_above": 0.0,
-    "leader_pct": 17.6,
-    "leaders": 3,
-    "median_ret": -0.0497,
-    "name": "Consumer Defensive",
-    "names": 17,
-    "score": 72.7,
-    "trigger_bars": 2,
-    "watchlist": 1
    },
    {
     "above_pct": 57.1,
@@ -3037,16 +3025,28 @@
     "watchlist": 34
    },
    {
-    "above_pct": 35.1,
-    "d_above": -11.4,
-    "leader_pct": 12.9,
-    "leaders": 26,
+    "above_pct": 35.3,
+    "d_above": 0.0,
+    "leader_pct": 17.6,
+    "leaders": 3,
+    "median_ret": -0.0497,
+    "name": "Consumer Defensive",
+    "names": 17,
+    "score": 71.2,
+    "trigger_bars": 2,
+    "watchlist": 1
+   },
+   {
+    "above_pct": 35.3,
+    "d_above": -11.3,
+    "leader_pct": 13.2,
+    "leaders": 27,
     "median_ret": -0.1613,
     "name": "Healthcare",
-    "names": 202,
-    "score": 60.6,
-    "trigger_bars": 20,
-    "watchlist": 28
+    "names": 204,
+    "score": 62.1,
+    "trigger_bars": 21,
+    "watchlist": 29
    },
    {
     "above_pct": 24.1,
@@ -3080,19 +3080,19 @@
     "median_ret": -0.3875,
     "name": "Basic Materials",
     "names": 42,
-    "score": 36.4,
+    "score": 33.3,
     "trigger_bars": 0,
     "watchlist": 2
    },
    {
-    "above_pct": 19.5,
-    "d_above": -4.9,
-    "leader_pct": 7.3,
+    "above_pct": 19.0,
+    "d_above": -7.1,
+    "leader_pct": 7.1,
     "leaders": 3,
-    "median_ret": -0.3921,
+    "median_ret": -0.3716,
     "name": "Financial Services",
-    "names": 41,
-    "score": 15.2,
+    "names": 42,
+    "score": 18.2,
     "trigger_bars": 2,
     "watchlist": 4
    },
@@ -3115,13 +3115,13 @@
   "breakouts_ok": 1,
   "breakouts_wide": 0,
   "leaders": {
-   "1m": 167,
-   "3m": 46,
-   "6m": 15
+   "1m": 168,
+   "3m": 47,
+   "6m": 16
   },
-  "liquid": 808,
+  "liquid": 809,
   "qualified_today": 85,
-  "symbols_with_data": 5717,
+  "symbols_with_data": 5880,
   "watchlist": 119
  },
  "title": "US",
@@ -3488,7 +3488,7 @@
     "risk_pct": 2.51,
     "risk_vs_adr": 0.24,
     "score": 3,
-    "sector": "",
+    "sector": "Healthcare",
     "signs": [
      "low volume 0.2×",
      "strong close",
@@ -6322,7 +6322,7 @@
    "name": "Lattice Semiconductor Corporation",
    "rating": {
     "fundamentals": null,
-    "momentum": 89.0,
+    "momentum": 88.0,
     "multibagger": 41.0,
     "score": 81.0,
     "setup": 97.0,
@@ -6792,7 +6792,7 @@
     "fundamentals": null,
     "momentum": 92.0,
     "multibagger": 28.0,
-    "score": 76.0,
+    "score": 75.0,
     "setup": 69.0,
     "trend": 100.0,
     "volatility": 86.0
@@ -6826,9 +6826,9 @@
    "name": "SailPoint, Inc.",
    "rating": {
     "fundamentals": 41.0,
-    "momentum": 93.0,
+    "momentum": 92.0,
     "multibagger": 22.0,
-    "score": 75.0,
+    "score": 74.0,
     "setup": 89.0,
     "trend": 100.0,
     "volatility": 90.0
@@ -7042,7 +7042,7 @@
    "name": "Freedom Holding Corp.",
    "rating": {
     "fundamentals": null,
-    "momentum": 82.0,
+    "momentum": 81.0,
     "multibagger": 62.0,
     "score": 73.0,
     "setup": 45.0,
@@ -7762,7 +7762,7 @@
    "name": "RxSight, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 92.0,
+    "momentum": 91.0,
     "multibagger": 80.0,
     "score": 67.0,
     "setup": 43.0,
@@ -7942,7 +7942,7 @@
    "name": "Alamar Biosciences, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 82.0,
+    "momentum": 81.0,
     "multibagger": 48.0,
     "score": 66.0,
     "setup": 57.0,
@@ -8230,7 +8230,7 @@
    "name": "HawkEye 360, Inc.",
    "rating": {
     "fundamentals": 66.0,
-    "momentum": 85.0,
+    "momentum": 84.0,
     "multibagger": 26.0,
     "score": 62.0,
     "setup": 97.0,
@@ -8878,7 +8878,7 @@
    "name": "SOLV Energy, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 75.0,
+    "momentum": 74.0,
     "multibagger": 9.0,
     "score": 54.0,
     "setup": 66.0,
@@ -9238,9 +9238,9 @@
    "name": "AeroVironment, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 59.0,
+    "momentum": 58.0,
     "multibagger": 32.0,
-    "score": 52.0,
+    "score": 51.0,
     "setup": 76.0,
     "trend": 33.0,
     "volatility": 47.0
@@ -9490,7 +9490,7 @@
    "name": "Csquare, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 68.0,
+    "momentum": 67.0,
     "multibagger": 0.0,
     "score": 48.0,
     "setup": 73.0,
@@ -9526,7 +9526,7 @@
    "name": "Ramaco Resources, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 42.0,
+    "momentum": 41.0,
     "multibagger": 95.0,
     "score": 48.0,
     "setup": 18.0,
@@ -10246,7 +10246,7 @@
    "name": "INNIO N.V.",
    "rating": {
     "fundamentals": null,
-    "momentum": 35.0,
+    "momentum": 34.0,
     "multibagger": 35.0,
     "score": 38.0,
     "setup": 20.0,

@@ -237,7 +237,7 @@ BLDR,Industrials,Building Products & Equipment,2026-11-24,ok
 BLLN,Healthcare,Diagnostics & Research,2026-11-24,ok
 BLMN,Consumer Cyclical,Restaurants,2026-11-24,ok
 BLSH,Technology,Software - Infrastructure,2026-11-24,ok
-BLSM,,,2026-11-30,none
+BLSM,Healthcare,Biotechnology,2026-12-30,ok
 BLTE,Healthcare,Biotechnology,2026-11-24,ok
 BLZE,Technology,Software - Infrastructure,2026-11-24,ok
 BMA,,,2026-11-30,none
@@ -563,7 +563,7 @@ FICO,Technology,Software - Application,2026-11-24,ok
 FIG,Technology,Software - Application,2026-11-24,ok
 FIGR,Financial Services,Capital Markets,2026-11-24,ok
 FIGS,Consumer Cyclical,Apparel Manufacturing,2026-11-24,ok
-FINV,,,2026-11-30,none
+FINV,Financial Services,Credit Services,2026-12-30,ok
 FIP,Industrials,Conglomerates,2026-11-24,ok
 FIRY,Communication Services,Electronic Gaming & Multimedia,2026-11-24,ok
 FISN,,,2026-12-07,none
@@ -855,7 +855,7 @@ LFTO,Communication Services,Advertising Agencies,2026-11-24,ok
 LFUS,Technology,Electronic Components,2026-11-24,ok
 LGIH,Consumer Cyclical,Residential Construction,2026-11-24,ok
 LGN,Industrials,Engineering & Construction,2026-11-24,ok
-LICN,,,2026-11-30,none
+LICN,Industrials,Specialty Business Services,2026-12-30,ok
 LIDR,,,2026-12-16,none
 LIF,Technology,Software - Application,2026-11-24,ok
 LIFE,Financial Services,Insurance Brokers,2026-11-24,ok
@@ -1360,7 +1360,7 @@ SKYA,Technology,Software - Infrastructure,2026-11-24,ok
 SKYD,Communication Services,Entertainment,2026-11-24,ok
 SLDB,Healthcare,Biotechnology,2026-11-24,ok
 SLDP,Consumer Cyclical,Auto Parts,2026-11-24,ok
-SLGL,,,2026-11-30,none
+SLGL,Healthcare,Biotechnology,2026-12-30,ok
 SLM,,,2026-12-14,none
 SLS,Healthcare,Biotechnology,2026-11-24,ok
 SLTE,,,2026-12-22,none
