@@ -419,6 +419,7 @@ CVSA,Consumer Defensive,Education & Training Services,2026-11-24,ok
 CWH,Consumer Cyclical,Auto & Truck Dealerships,2026-11-24,ok
 CXW,Industrials,Security & Protection Services,2026-11-24,ok
 CYAB,Technology,Software - Infrastructure,2026-11-24,ok
+CYCU,,,2026-12-30,none
 CYD,Consumer Cyclical,Auto Manufacturers,2026-11-24,ok
 CYH,Healthcare,Medical Care Facilities,2026-11-24,ok
 CYPH,Financial Services,Asset Management,2026-11-24,ok
@@ -442,6 +443,7 @@ DDOG,Technology,Software - Application,2026-11-24,ok
 DELL,Technology,Computer Hardware,2026-11-24,ok
 DFDV,Financial Services,Asset Management,2026-11-24,ok
 DFH,Consumer Cyclical,Residential Construction,2026-11-24,ok
+DFLI,,,2026-12-30,none
 DFNS,,,2026-12-04,none
 DFTX,Healthcare,Biotechnology,2026-11-24,ok
 DGII,Technology,Communication Equipment,2026-11-24,ok
@@ -846,6 +848,7 @@ LBRT,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 LBRX,Healthcare,Biotechnology,2026-11-24,ok
 LCID,Consumer Cyclical,Auto Manufacturers,2026-11-24,ok
 LCLN,,,2026-11-25,none
+LE,,,2026-12-30,none
 LEGH,Consumer Cyclical,Residential Construction,2026-11-24,ok
 LEGN,Healthcare,Biotechnology,2026-11-24,ok
 LENZ,Healthcare,Biotechnology,2026-11-24,ok
@@ -898,6 +901,7 @@ LYFT,,,2026-11-24,none
 LYNX,Industrials,Aerospace & Defense,2026-11-24,ok
 LYTS,Industrials,Business Equipment & Supplies,2026-11-24,ok
 LZ,Industrials,Specialty Business Services,2026-11-24,ok
+LZM,,,2026-12-30,none
 M,,,2026-12-02,none
 MAAS,,,2026-12-29,none
 MAGN,,,2026-11-24,none
@@ -987,6 +991,7 @@ MYRG,Industrials,Engineering & Construction,2026-11-24,ok
 MYSE,,,2026-12-08,none
 NABL,,,2026-12-03,none
 NAMS,Healthcare,Biotechnology,2026-11-24,ok
+NANO,,,2026-12-30,none
 NATR,,,2026-12-02,none
 NAUT,Healthcare,Biotechnology,2026-11-24,ok
 NAVI,Financial Services,Credit Services,2026-11-24,ok
@@ -1629,6 +1634,7 @@ WRLD,Financial Services,Credit Services,2026-11-24,ok
 WS,Basic Materials,Steel,2026-11-24,ok
 WSC,Industrials,Rental & Leasing Services,2026-11-24,ok
 WT,,,2026-11-24,none
+WTF,,,2026-12-30,none
 WTI,Energy,Oil & Gas E&P,2026-11-24,ok
 WTTR,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
 WULF,Financial Services,Capital Markets,2026-11-24,ok
@@ -1662,6 +1668,7 @@ XXI,Consumer Defensive,Education & Training Services,2026-11-24,ok
 XZO,Financial Services,Insurance - Diversified,2026-11-24,ok
 YAAS,,,2026-12-14,none
 YARW,Healthcare,Biotechnology,2026-11-24,ok
+YDDL,,,2026-12-30,none
 YELP,Communication Services,Internet Content & Information,2026-11-24,ok
 YEXT,,,2026-12-09,none
 YMAT,Basic Materials,Specialty Chemicals,2026-11-24,ok
