@@ -262,7 +262,7 @@
     "trigger": null
    }
   ],
-  "ours": 195,
+  "ours": 196,
   "passing": 29,
   "rule": "above 21 EMA, 50 & 200 SMA, ADR above 4%, 50-day value above $250.0M"
  },
@@ -2116,11 +2116,11 @@
    "trend": 0.15,
    "volatility": 0.15
   },
-  "with_fundamentals": 20
+  "with_fundamentals": 22
  },
  "sectors": {
-  "classified": 663,
-  "coverage": 84.5,
+  "classified": 666,
+  "coverage": 84.7,
   "industries": [
    {
     "above_pct": 57.1,
@@ -2241,6 +2241,19 @@
    },
    {
     "above_pct": 37.5,
+    "d_above": 12.5,
+    "leader_pct": 12.5,
+    "leaders": 1,
+    "median_ret": -0.0638,
+    "name": "Specialty Retail",
+    "names": 8,
+    "score": 66.1,
+    "sector": "Consumer Cyclical",
+    "trigger_bars": 1,
+    "watchlist": 1
+   },
+   {
+    "above_pct": 37.5,
     "d_above": -3.1,
     "leader_pct": 15.6,
     "leaders": 5,
@@ -2251,19 +2264,6 @@
     "sector": "Technology",
     "trigger_bars": 2,
     "watchlist": 4
-   },
-   {
-    "above_pct": 37.5,
-    "d_above": 12.5,
-    "leader_pct": 12.5,
-    "leaders": 1,
-    "median_ret": -0.0638,
-    "name": "Specialty Retail",
-    "names": 8,
-    "score": 65.6,
-    "sector": "Consumer Cyclical",
-    "trigger_bars": 1,
-    "watchlist": 1
    },
    {
     "above_pct": 20.0,
@@ -2331,19 +2331,6 @@
     "watchlist": 0
    },
    {
-    "above_pct": 14.3,
-    "d_above": 0.0,
-    "leader_pct": 14.3,
-    "leaders": 1,
-    "median_ret": -0.0959,
-    "name": "Apparel Retail",
-    "names": 7,
-    "score": 52.1,
-    "sector": "Consumer Cyclical",
-    "trigger_bars": 0,
-    "watchlist": 1
-   },
-   {
     "above_pct": 37.5,
     "d_above": 0.0,
     "leader_pct": 12.5,
@@ -2351,23 +2338,36 @@
     "median_ret": -0.3369,
     "name": "Specialty Chemicals",
     "names": 8,
-    "score": 49.0,
+    "score": 49.5,
     "sector": "Basic Materials",
     "trigger_bars": 0,
     "watchlist": 0
    },
    {
-    "above_pct": 27.7,
-    "d_above": -15.1,
-    "leader_pct": 10.1,
-    "leaders": 16,
-    "median_ret": -0.1775,
+    "above_pct": 28.1,
+    "d_above": -15.0,
+    "leader_pct": 10.6,
+    "leaders": 17,
+    "median_ret": -0.1774,
     "name": "Biotechnology",
-    "names": 159,
-    "score": 47.9,
+    "names": 160,
+    "score": 49.0,
     "sector": "Healthcare",
-    "trigger_bars": 4,
-    "watchlist": 15
+    "trigger_bars": 5,
+    "watchlist": 16
+   },
+   {
+    "above_pct": 12.5,
+    "d_above": 0.0,
+    "leader_pct": 12.5,
+    "leaders": 1,
+    "median_ret": -0.1118,
+    "name": "Apparel Retail",
+    "names": 8,
+    "score": 49.0,
+    "sector": "Consumer Cyclical",
+    "trigger_bars": 0,
+    "watchlist": 1
    },
    {
     "above_pct": 28.6,
@@ -2390,7 +2390,7 @@
     "median_ret": -0.3926,
     "name": "Other Industrial Metals & Mining",
     "names": 16,
-    "score": 39.6,
+    "score": 40.1,
     "sector": "Basic Materials",
     "trigger_bars": 1,
     "watchlist": 1
@@ -2416,7 +2416,7 @@
     "median_ret": -0.3545,
     "name": "Semiconductors",
     "names": 24,
-    "score": 38.0,
+    "score": 38.5,
     "sector": "Technology",
     "trigger_bars": 1,
     "watchlist": 4
@@ -2448,7 +2448,7 @@
     "watchlist": 0
    }
   ],
-  "liquid": 785,
+  "liquid": 786,
   "sectors": [
    {
     "above_pct": 56.0,
@@ -2482,21 +2482,21 @@
     "median_ret": -0.2922,
     "name": "Industrials",
     "names": 75,
-    "score": 69.7,
+    "score": 66.7,
     "trigger_bars": 3,
     "watchlist": 17
    },
    {
-    "above_pct": 29.1,
+    "above_pct": 29.4,
     "d_above": -12.3,
-    "leader_pct": 10.8,
-    "leaders": 22,
-    "median_ret": -0.1766,
+    "leader_pct": 11.3,
+    "leaders": 23,
+    "median_ret": -0.1764,
     "name": "Healthcare",
-    "names": 203,
-    "score": 60.6,
-    "trigger_bars": 9,
-    "watchlist": 23
+    "names": 204,
+    "score": 63.6,
+    "trigger_bars": 10,
+    "watchlist": 24
    },
    {
     "above_pct": 31.2,
@@ -2511,28 +2511,28 @@
     "watchlist": 1
    },
    {
-    "above_pct": 21.1,
-    "d_above": -5.3,
-    "leader_pct": 8.8,
-    "leaders": 5,
-    "median_ret": -0.1674,
-    "name": "Consumer Cyclical",
-    "names": 57,
-    "score": 54.5,
-    "trigger_bars": 4,
-    "watchlist": 5
-   },
-   {
-    "above_pct": 33.3,
-    "d_above": 13.3,
+    "above_pct": 37.5,
+    "d_above": 18.8,
     "leader_pct": 0.0,
     "leaders": 0,
-    "median_ret": -0.284,
+    "median_ret": -0.2705,
     "name": "Energy",
-    "names": 15,
-    "score": 50.0,
+    "names": 16,
+    "score": 53.0,
     "trigger_bars": 0,
     "watchlist": 3
+   },
+   {
+    "above_pct": 20.7,
+    "d_above": -5.2,
+    "leader_pct": 8.6,
+    "leaders": 5,
+    "median_ret": -0.1818,
+    "name": "Consumer Cyclical",
+    "names": 58,
+    "score": 51.5,
+    "trigger_bars": 4,
+    "watchlist": 5
    },
    {
     "above_pct": 20.0,
@@ -2589,13 +2589,13 @@
   "breakouts_ok": 1,
   "breakouts_wide": 1,
   "leaders": {
-   "1m": 124,
-   "3m": 39,
-   "6m": 14
+   "1m": 125,
+   "3m": 40,
+   "6m": 15
   },
-  "liquid": 785,
+  "liquid": 786,
   "qualified_today": 56,
-  "symbols_with_data": 5710,
+  "symbols_with_data": 5881,
   "watchlist": 99
  },
  "title": "US",
@@ -2924,7 +2924,7 @@
     "risk_pct": 11.22,
     "risk_vs_adr": 0.6,
     "score": 2,
-    "sector": "",
+    "sector": "Healthcare",
     "signs": [
      "low volume 0.7×",
      "2+ key averages"
@@ -5835,7 +5835,7 @@
    "name": "Beta Bionics, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 89.0,
+    "momentum": 88.0,
     "multibagger": 71.0,
     "score": 80.0,
     "setup": 50.0,
@@ -5965,42 +5965,6 @@
    "vol_ratio": 0.5
   },
   {
-   "adr_pct": 11.38,
-   "avg_value": "$21.5M",
-   "avg_value_raw": 21480865.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:SILC",
-   "close": 48.49,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Silicom Ltd",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 75.0,
-    "multibagger": 79.0,
-    "score": 77.0,
-    "setup": 65.0,
-    "trend": 83.0,
-    "volatility": 88.0
-   },
-   "returns": {
-    "1m": 0.8557,
-    "3m": -0.0606,
-    "6m": 0.0976
-   },
-   "risk_pct": 11.06,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 48.02,
-   "symbol": "SILC",
-   "to_trigger_pct": 11.34,
-   "trigger": 53.99,
-   "vol_ratio": 0.47
-  },
-  {
    "adr_pct": 9.41,
    "avg_value": "$5.9M",
    "avg_value_raw": 5868538.0,
@@ -6017,7 +5981,7 @@
     "fundamentals": null,
     "momentum": 94.0,
     "multibagger": 71.0,
-    "score": 77.0,
+    "score": 76.0,
     "setup": 89.0,
     "trend": 50.0,
     "volatility": 69.0
@@ -6073,6 +6037,42 @@
    "vol_ratio": 0.57
   },
   {
+   "adr_pct": 11.38,
+   "avg_value": "$21.5M",
+   "avg_value_raw": 21480865.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:SILC",
+   "close": 48.49,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Silicom Ltd",
+   "rating": {
+    "fundamentals": null,
+    "momentum": 75.0,
+    "multibagger": 68.0,
+    "score": 75.0,
+    "setup": 65.0,
+    "trend": 83.0,
+    "volatility": 88.0
+   },
+   "returns": {
+    "1m": 0.8557,
+    "3m": -0.0606,
+    "6m": 0.0976
+   },
+   "risk_pct": 11.06,
+   "risk_wide": false,
+   "setup_age": 0,
+   "stop": 48.02,
+   "symbol": "SILC",
+   "to_trigger_pct": 11.34,
+   "trigger": 53.99,
+   "vol_ratio": 0.47
+  },
+  {
    "adr_pct": 11.97,
    "avg_value": "$234.2M",
    "avg_value_raw": 234171076.0,
@@ -6087,7 +6087,7 @@
    "name": "Quantinuum Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 74.0,
+    "momentum": 73.0,
     "multibagger": 96.0,
     "score": 75.0,
     "setup": 97.0,
@@ -6375,7 +6375,7 @@
    "name": "Hemab Therapeutics Holdings, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 90.0,
+    "momentum": 89.0,
     "multibagger": 91.0,
     "score": 71.0,
     "setup": 84.0,
@@ -7061,7 +7061,7 @@
     "fundamentals": null,
     "momentum": 56.0,
     "multibagger": 78.0,
-    "score": 65.0,
+    "score": 64.0,
     "setup": 86.0,
     "trend": 33.0,
     "volatility": 64.0
@@ -7311,7 +7311,7 @@
    "name": "Parabilis Medicines, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 86.0,
+    "momentum": 85.0,
     "multibagger": 23.0,
     "score": 62.0,
     "setup": 68.0,
@@ -7403,42 +7403,6 @@
    "to_trigger_pct": 3.07,
    "trigger": 480.14,
    "vol_ratio": 0.58
-  },
-  {
-   "adr_pct": 5.79,
-   "avg_value": "$6.4M",
-   "avg_value_raw": 6418749.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:USNA",
-   "close": 18.83,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "USANA Health Sciences, Inc.",
-   "rating": {
-    "fundamentals": 0.0,
-    "momentum": 80.0,
-    "multibagger": 35.0,
-    "score": 60.0,
-    "setup": 83.0,
-    "trend": 67.0,
-    "volatility": 83.0
-   },
-   "returns": {
-    "1m": 0.4507,
-    "3m": 0.3205,
-    "6m": -0.1331
-   },
-   "risk_pct": 4.45,
-   "risk_wide": false,
-   "setup_age": 0,
-   "stop": 18.03,
-   "symbol": "USNA",
-   "to_trigger_pct": 0.21,
-   "trigger": 18.87,
-   "vol_ratio": 0.34
   },
   {
    "adr_pct": 6.08,
@@ -7547,6 +7511,42 @@
    "to_trigger_pct": 4.48,
    "trigger": 6.88,
    "vol_ratio": 0.99
+  },
+  {
+   "adr_pct": 5.79,
+   "avg_value": "$6.4M",
+   "avg_value_raw": 6418749.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:USNA",
+   "close": 18.83,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "USANA Health Sciences, Inc.",
+   "rating": {
+    "fundamentals": 0.0,
+    "momentum": 80.0,
+    "multibagger": 32.0,
+    "score": 60.0,
+    "setup": 83.0,
+    "trend": 67.0,
+    "volatility": 83.0
+   },
+   "returns": {
+    "1m": 0.4507,
+    "3m": 0.3205,
+    "6m": -0.1331
+   },
+   "risk_pct": 4.45,
+   "risk_wide": false,
+   "setup_age": 0,
+   "stop": 18.03,
+   "symbol": "USNA",
+   "to_trigger_pct": 0.21,
+   "trigger": 18.87,
+   "vol_ratio": 0.34
   },
   {
    "adr_pct": 8.88,
@@ -7673,7 +7673,7 @@
     "fundamentals": null,
     "momentum": 86.0,
     "multibagger": 49.0,
-    "score": 57.0,
+    "score": 56.0,
     "setup": 43.0,
     "trend": 50.0,
     "volatility": 50.0
@@ -7743,7 +7743,7 @@
    "name": "RoboStrategy, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 44.0,
+    "momentum": 43.0,
     "multibagger": 82.0,
     "score": 55.0,
     "setup": 53.0,
@@ -7799,42 +7799,6 @@
    "to_trigger_pct": 9.36,
    "trigger": 9.0,
    "vol_ratio": 0.57
-  },
-  {
-   "adr_pct": 5.1,
-   "avg_value": "$8.5M",
-   "avg_value_raw": 8501893.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:EDHL",
-   "close": 8.18,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": true,
-    "6m": true
-   },
-   "name": "Everbright Digital Holding Limited",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 96.0,
-    "multibagger": 33.0,
-    "score": 55.0,
-    "setup": 34.0,
-    "trend": 83.0,
-    "volatility": 21.0
-   },
-   "returns": {
-    "1m": 0.1409,
-    "3m": 0.5037,
-    "6m": 1.1082
-   },
-   "risk_pct": 17.31,
-   "risk_wide": true,
-   "setup_age": 1,
-   "stop": 7.69,
-   "symbol": "EDHL",
-   "to_trigger_pct": 13.69,
-   "trigger": 9.3,
-   "vol_ratio": 5.17
   },
   {
    "adr_pct": 5.05,
@@ -8233,6 +8197,42 @@
    "vol_ratio": 0.6
   },
   {
+   "adr_pct": 5.1,
+   "avg_value": "$8.5M",
+   "avg_value_raw": 8501893.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:EDHL",
+   "close": 8.18,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": true,
+    "6m": true
+   },
+   "name": "Everbright Digital Holding Limited",
+   "rating": {
+    "fundamentals": 25.0,
+    "momentum": 96.0,
+    "multibagger": 33.0,
+    "score": 50.0,
+    "setup": 34.0,
+    "trend": 83.0,
+    "volatility": 21.0
+   },
+   "returns": {
+    "1m": 0.1409,
+    "3m": 0.5037,
+    "6m": 1.1082
+   },
+   "risk_pct": 17.31,
+   "risk_wide": true,
+   "setup_age": 1,
+   "stop": 7.69,
+   "symbol": "EDHL",
+   "to_trigger_pct": 13.69,
+   "trigger": 9.3,
+   "vol_ratio": 5.17
+  },
+  {
    "adr_pct": 6.51,
    "avg_value": "$7.8M",
    "avg_value_raw": 7791020.0,
@@ -8267,42 +8267,6 @@
    "to_trigger_pct": 6.7,
    "trigger": 2.23,
    "vol_ratio": 0.58
-  },
-  {
-   "adr_pct": 5.01,
-   "avg_value": "$3.2M",
-   "avg_value_raw": 3249557.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:CLW",
-   "close": 17.4,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "Clearwater Paper Corporation",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 72.0,
-    "multibagger": 15.0,
-    "score": 49.0,
-    "setup": 49.0,
-    "trend": 67.0,
-    "volatility": 33.0
-   },
-   "returns": {
-    "1m": -0.0192,
-    "3m": -0.1416,
-    "6m": 0.1006
-   },
-   "risk_pct": 8.54,
-   "risk_wide": true,
-   "setup_age": 0,
-   "stop": 17.34,
-   "symbol": "CLW",
-   "to_trigger_pct": 8.97,
-   "trigger": 18.96,
-   "vol_ratio": 0.32
   },
   {
    "adr_pct": 5.67,
@@ -8427,7 +8391,7 @@
    "name": "Corcept Therapeutics Incorporated",
    "rating": {
     "fundamentals": null,
-    "momentum": 55.0,
+    "momentum": 54.0,
     "multibagger": 11.0,
     "score": 46.0,
     "setup": 58.0,
@@ -8557,6 +8521,42 @@
    "vol_ratio": 0.48
   },
   {
+   "adr_pct": 5.01,
+   "avg_value": "$3.2M",
+   "avg_value_raw": 3249557.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NYSE:CLW",
+   "close": 17.4,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "Clearwater Paper Corporation",
+   "rating": {
+    "fundamentals": 16.0,
+    "momentum": 72.0,
+    "multibagger": 15.0,
+    "score": 44.0,
+    "setup": 49.0,
+    "trend": 67.0,
+    "volatility": 33.0
+   },
+   "returns": {
+    "1m": -0.0192,
+    "3m": -0.1416,
+    "6m": 0.1006
+   },
+   "risk_pct": 8.54,
+   "risk_wide": true,
+   "setup_age": 0,
+   "stop": 17.34,
+   "symbol": "CLW",
+   "to_trigger_pct": 8.97,
+   "trigger": 18.96,
+   "vol_ratio": 0.32
+  },
+  {
    "adr_pct": 5.78,
    "avg_value": "$10.0M",
    "avg_value_raw": 9962924.0,
@@ -8679,7 +8679,7 @@
    "name": "DPC Holdings PLC",
    "rating": {
     "fundamentals": 65.0,
-    "momentum": 61.0,
+    "momentum": 60.0,
     "multibagger": 18.0,
     "score": 39.0,
     "setup": 16.0,
@@ -8967,7 +8967,7 @@
    "name": "Seagate Technology Holdings PLC",
    "rating": {
     "fundamentals": null,
-    "momentum": 46.0,
+    "momentum": 45.0,
     "multibagger": 19.0,
     "score": 37.0,
     "setup": 14.0,
