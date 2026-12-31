@@ -61,6 +61,7 @@ ARROWGREEN.NS,Consumer Cyclical,Packaging & Containers,2026-12-16,ok
 ARTEMISMED.NS,,,2026-11-24,none
 ARVINDFASN.NS,Consumer Cyclical,Apparel Retail,2026-11-24,ok
 ARVSMART.NS,Real Estate,Real Estate - Development,2026-12-22,ok
+ASALCBR.NS,Consumer Defensive,Beverages - Wineries & Distilleries,2026-12-31,ok
 ASHAPURMIN.NS,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
 ASHOKA.NS,,,2026-11-24,none
 ASIANENE.NS,Energy,Oil & Gas Equipment & Services,2026-11-24,ok
@@ -69,6 +70,7 @@ ASTEC.NS,Basic Materials,Agricultural Inputs,2026-11-24,ok
 ASTRAMICRO.NS,Technology,Communication Equipment,2026-11-24,ok
 ATHERENERG.NS,Consumer Cyclical,Auto Manufacturers,2026-11-24,ok
 ATLANTAELE.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
+ATULAUTO.NS,Consumer Cyclical,Auto Manufacturers,2026-12-31,ok
 AUGMONT.NS,Consumer Cyclical,Luxury Goods,2026-11-24,ok
 AURIONPRO.NS,Technology,Software - Application,2026-11-24,ok
 AURUM.NS,Real Estate,Real Estate Services,2026-11-24,ok
@@ -94,12 +96,14 @@ BANCOINDIA.NS,Consumer Cyclical,Auto Parts,2026-12-11,ok
 BBL.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 BBOX.NS,Technology,Software - Application,2026-11-24,ok
 BECTORFOOD.NS,Consumer Defensive,Packaged Foods,2026-11-24,ok
+BELRISE.NS,Consumer Cyclical,Auto Parts,2026-12-31,ok
 BEML.NS,Industrials,Conglomerates,2026-11-24,ok
 BEPL.NS,Basic Materials,Chemicals,2026-11-24,ok
 BETA.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 BFUTILITIE.NS,Industrials,Infrastructure Operations,2026-11-24,ok
 BHAGERIA.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 BHARATSE.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
+BHARATWIRE.NS,Basic Materials,Steel,2026-12-31,ok
 BIRLACABLE.NS,Technology,Communication Equipment,2026-11-24,ok
 BLACKBUCK.NS,Technology,Software - Application,2026-11-24,ok
 BLEL.NS,Basic Materials,Steel,2026-11-24,ok
@@ -173,6 +177,7 @@ DIACABS.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 DIFFNKG.NS,Industrials,Specialty Industrial Machinery,2026-12-23,ok
 DIVGIITTS.NS,Consumer Cyclical,Auto Parts,2026-11-24,ok
 DODLA.NS,Consumer Defensive,Food Distribution,2026-11-24,ok
+DOLPHIN.NS,Energy,Oil & Gas Equipment & Services,2026-12-31,ok
 DOMS.NS,Industrials,Business Equipment & Supplies,2026-12-02,ok
 DREDGECORP.NS,Industrials,Engineering & Construction,2026-11-24,ok
 DSSL.NS,Technology,Information Technology Services,2026-12-24,ok
@@ -216,6 +221,7 @@ FINCABLES.NS,Industrials,Electrical Equipment & Parts,2026-11-24,ok
 FINEORG.NS,Basic Materials,Specialty Chemicals,2026-12-28,ok
 FIRSTCRY.NS,Consumer Cyclical,Internet Retail,2026-12-28,ok
 FIVESTAR.NS,Financial Services,Credit Services,2026-11-24,ok
+FOODLINK.NS,Industrials,Specialty Business Services,2026-12-31,ok
 FORCEMOT.NS,Consumer Cyclical,Auto Manufacturers,2026-11-24,ok
 FRACTAL.NS,Technology,Software - Infrastructure,2026-11-24,ok
 FREDUN.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
@@ -235,6 +241,7 @@ GANESHCP.NS,Consumer Defensive,Packaged Foods,2026-11-24,ok
 GARUDA.NS,Industrials,Engineering & Construction,2026-11-24,ok
 GCSL.NS,Financial Services,Capital Markets,2026-12-28,ok
 GENESYS.NS,Technology,Software - Application,2026-11-24,ok
+GENUSPOWER.NS,Industrials,Electrical Equipment & Parts,2026-12-31,ok
 GERMAN.NS,Basic Materials,Steel,2026-11-24,ok
 GESHIP.NS,Industrials,Marine Shipping,2026-12-28,ok
 GHCLTEXTIL.NS,Consumer Cyclical,Textile Manufacturing,2026-11-24,ok
@@ -267,6 +274,7 @@ GUJTHEM.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 GVPIL.NS,Industrials,Engineering & Construction,2026-11-24,ok
 GVT&D.NS,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 GYFTR.NS,Industrials,Specialty Business Services,2026-11-24,ok
+HALDYNGL.NS,Consumer Cyclical,Packaging & Containers,2026-12-31,ok
 HAPPYFORGE.NS,Industrials,Metal Fabrication,2026-11-24,ok
 HARIOMPIPE.NS,Basic Materials,Steel,2026-11-24,ok
 HARSHA.NS,,,2026-12-29,none
@@ -720,6 +728,7 @@ TIMETECHNO.NS,Consumer Cyclical,Packaging & Containers,2026-11-24,ok
 TIMEX.NS,Consumer Cyclical,Luxury Goods,2026-11-24,ok
 TINNARUBR.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 TIPSMUSIC.NS,Communication Services,Entertainment,2026-11-24,ok
+TIRUMALCHM.NS,Basic Materials,Specialty Chemicals,2026-12-31,ok
 TITAGARH.NS,Industrials,Railroads,2026-11-24,ok
 TNPETRO.NS,Basic Materials,Specialty Chemicals,2026-11-24,ok
 TONBO.NS,Industrials,Aerospace & Defense,2026-12-24,ok
@@ -769,7 +778,7 @@ WAAREERTL.NS,Industrials,Engineering & Construction,2026-12-03,ok
 WABAG.NS,Industrials,Engineering & Construction,2026-11-24,ok
 WAKEFIT.NS,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-12-16,ok
 WALCHANNAG.NS,Industrials,Engineering & Construction,2026-11-24,ok
-WANBURY.NS,,,2026-11-24,none
+WANBURY.NS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-12-31,ok
 WELCORP.NS,Basic Materials,Steel,2026-11-24,ok
 WELENT.NS,Industrials,Engineering & Construction,2026-11-24,ok
 WELSPUNLIV.NS,Consumer Cyclical,Textile Manufacturing,2026-11-24,ok

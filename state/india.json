@@ -1,9 +1,9 @@
 {
-  "active_count": 2463,
-  "as_of": "2026-12-30",
+  "active_count": 2468,
+  "as_of": "2026-12-31",
   "breakouts": [],
   "market": "india",
-  "updated_at": "2026-12-30T12:33:02+00:00",
+  "updated_at": "2026-12-31T12:34:47+00:00",
   "watchlist": {
     "AARTIPHARM.NS": {
       "first_seen": "2026-12-23",
@@ -20,6 +20,10 @@
     "AVALON.NS": {
       "first_seen": "2026-12-30",
       "trigger": 2454.0
+    },
+    "BBOX.NS": {
+      "first_seen": "2026-12-31",
+      "trigger": 1157.85
     },
     "BLS.NS": {
       "first_seen": "2026-12-29",
@@ -57,6 +61,10 @@
       "first_seen": "2026-12-16",
       "trigger": 1651.0
     },
+    "GOKEX.NS": {
+      "first_seen": "2026-12-31",
+      "trigger": 985.0
+    },
     "GREAVESCOT.NS": {
       "first_seen": "2026-12-18",
       "trigger": 399.7
@@ -81,25 +89,41 @@
       "first_seen": "2026-12-24",
       "trigger": 343.77
     },
-    "KRISHNADEF.NS": {
-      "first_seen": "2026-12-09",
-      "trigger": 1599.0
-    },
     "MENONBE.NS": {
       "first_seen": "2026-12-17",
       "trigger": 409.7
+    },
+    "NELCAST.NS": {
+      "first_seen": "2026-12-31",
+      "trigger": 221.95
+    },
+    "ONIXSOLAR.NS": {
+      "first_seen": "2026-12-31",
+      "trigger": 328.0
     },
     "PARAS.NS": {
       "first_seen": "2026-12-23",
       "trigger": 1662.0
     },
+    "POLYMED.NS": {
+      "first_seen": "2026-12-31",
+      "trigger": 2010.4
+    },
     "PROTEAN.NS": {
       "first_seen": "2026-12-24",
       "trigger": 754.4
     },
+    "ROSSTECH.NS": {
+      "first_seen": "2026-12-31",
+      "trigger": 1795.0
+    },
     "SAFARI.NS": {
       "first_seen": "2026-12-28",
       "trigger": 1794.9
+    },
+    "SANATHAN.NS": {
+      "first_seen": "2026-12-31",
+      "trigger": 645.0
     },
     "SASKEN.NS": {
       "first_seen": "2026-12-22",
@@ -112,6 +136,10 @@
     "SHILPAMED.NS": {
       "first_seen": "2026-12-21",
       "trigger": 1028.0
+    },
+    "SPAL.NS": {
+      "first_seen": "2026-12-31",
+      "trigger": 258.9
     },
     "SUDEEPPHRM.NS": {
       "first_seen": "2026-12-22",
