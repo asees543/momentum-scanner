@@ -203,7 +203,7 @@
     "trigger": null
    }
   ],
-  "ours": 155,
+  "ours": 156,
   "passing": 23,
   "rule": "above 21 EMA, 50 & 200 SMA, ADR above 4%, 50-day value above $250.0M"
  },
@@ -1623,11 +1623,11 @@
    "trend": 0.15,
    "volatility": 0.15
   },
-  "with_fundamentals": 16
+  "with_fundamentals": 17
  },
  "sectors": {
-  "classified": 639,
-  "coverage": 83.5,
+  "classified": 642,
+  "coverage": 83.8,
   "industries": [
    {
     "above_pct": 80.0,
@@ -1955,7 +1955,7 @@
     "watchlist": 4
    }
   ],
-  "liquid": 765,
+  "liquid": 766,
   "sectors": [
    {
     "above_pct": 60.0,
@@ -1970,13 +1970,13 @@
     "watchlist": 9
    },
    {
-    "above_pct": 37.3,
-    "d_above": -7.5,
-    "leader_pct": 15.5,
+    "above_pct": 37.7,
+    "d_above": -6.8,
+    "leader_pct": 15.4,
     "leaders": 25,
-    "median_ret": -0.3493,
+    "median_ret": -0.3412,
     "name": "Technology",
-    "names": 161,
+    "names": 162,
     "score": 69.7,
     "trigger_bars": 12,
     "watchlist": 21
@@ -2001,19 +2001,19 @@
     "median_ret": -0.1753,
     "name": "Healthcare",
     "names": 196,
-    "score": 63.6,
+    "score": 66.7,
     "trigger_bars": 21,
     "watchlist": 20
    },
    {
-    "above_pct": 26.7,
-    "d_above": -6.7,
-    "leader_pct": 6.7,
+    "above_pct": 25.0,
+    "d_above": -6.2,
+    "leader_pct": 6.2,
     "leaders": 1,
-    "median_ret": -0.0683,
+    "median_ret": -0.0873,
     "name": "Consumer Defensive",
-    "names": 15,
-    "score": 63.6,
+    "names": 16,
+    "score": 57.6,
     "trigger_bars": 0,
     "watchlist": 2
    },
@@ -2030,6 +2030,18 @@
     "watchlist": 3
    },
    {
+    "above_pct": 18.2,
+    "d_above": -5.5,
+    "leader_pct": 7.3,
+    "leaders": 4,
+    "median_ret": -0.222,
+    "name": "Consumer Cyclical",
+    "names": 55,
+    "score": 51.5,
+    "trigger_bars": 3,
+    "watchlist": 3
+   },
+   {
     "above_pct": 20.0,
     "d_above": -20.0,
     "leader_pct": 20.0,
@@ -2040,18 +2052,6 @@
     "score": 48.5,
     "trigger_bars": 0,
     "watchlist": 1
-   },
-   {
-    "above_pct": 16.7,
-    "d_above": -5.6,
-    "leader_pct": 5.6,
-    "leaders": 3,
-    "median_ret": -0.2484,
-    "name": "Consumer Cyclical",
-    "names": 54,
-    "score": 45.5,
-    "trigger_bars": 3,
-    "watchlist": 3
    },
    {
     "above_pct": 28.6,
@@ -2073,7 +2073,7 @@
     "median_ret": -0.4256,
     "name": "Financial Services",
     "names": 42,
-    "score": 27.3,
+    "score": 24.2,
     "trigger_bars": 2,
     "watchlist": 4
    },
@@ -2096,13 +2096,13 @@
   "breakouts_ok": 0,
   "breakouts_wide": 0,
   "leaders": {
-   "1m": 87,
-   "3m": 39,
-   "6m": 12
+   "1m": 88,
+   "3m": 40,
+   "6m": 13
   },
-  "liquid": 765,
+  "liquid": 766,
   "qualified_today": 49,
-  "symbols_with_data": 5730,
+  "symbols_with_data": 5881,
   "watchlist": 92
  },
  "title": "US",
@@ -5742,7 +5742,7 @@
    "name": "Moderna, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 95.0,
+    "momentum": 94.0,
     "multibagger": 54.0,
     "score": 74.0,
     "setup": 70.0,
@@ -6102,7 +6102,7 @@
    "name": "Radware Ltd.",
    "rating": {
     "fundamentals": null,
-    "momentum": 96.0,
+    "momentum": 95.0,
     "multibagger": 28.0,
     "score": 69.0,
     "setup": 50.0,
@@ -6608,7 +6608,7 @@
     "fundamentals": null,
     "momentum": 93.0,
     "multibagger": 5.0,
-    "score": 65.0,
+    "score": 64.0,
     "setup": 50.0,
     "trend": 100.0,
     "volatility": 70.0
@@ -6786,7 +6786,7 @@
    "name": "AEVEX Corp.",
    "rating": {
     "fundamentals": 66.0,
-    "momentum": 78.0,
+    "momentum": 77.0,
     "multibagger": 50.0,
     "score": 62.0,
     "setup": 90.0,
@@ -7183,8 +7183,8 @@
    "rating": {
     "fundamentals": 66.0,
     "momentum": 84.0,
-    "multibagger": 16.0,
-    "score": 57.0,
+    "multibagger": 18.0,
+    "score": 58.0,
     "setup": 88.0,
     "trend": 33.0,
     "volatility": 38.0
@@ -7960,6 +7960,42 @@
    "vol_ratio": 0.63
   },
   {
+   "adr_pct": 7.7,
+   "avg_value": "$5.6M",
+   "avg_value_raw": 5607929.0,
+   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:OSS",
+   "close": 5.79,
+   "flag": false,
+   "leader": {
+    "1m": true,
+    "3m": false,
+    "6m": false
+   },
+   "name": "One Stop Systems, Inc.",
+   "rating": {
+    "fundamentals": 51.0,
+    "momentum": 26.0,
+    "multibagger": 63.0,
+    "score": 44.0,
+    "setup": null,
+    "trend": 33.0,
+    "volatility": 52.0
+   },
+   "returns": {
+    "1m": 0.1744,
+    "3m": -0.3761,
+    "6m": -0.631
+   },
+   "risk_pct": 11.71,
+   "risk_wide": true,
+   "setup_age": 2,
+   "stop": 5.73,
+   "symbol": "OSS",
+   "to_trigger_pct": 12.09,
+   "trigger": 6.49,
+   "vol_ratio": 0.48
+  },
+  {
    "adr_pct": 6.02,
    "avg_value": "$55.9M",
    "avg_value_raw": 55865353.0,
@@ -8068,42 +8104,6 @@
    "vol_ratio": 0.63
   },
   {
-   "adr_pct": 7.7,
-   "avg_value": "$5.6M",
-   "avg_value_raw": 5607929.0,
-   "chart": "https://www.tradingview.com/chart/?symbol=NASDAQ:OSS",
-   "close": 5.79,
-   "flag": false,
-   "leader": {
-    "1m": true,
-    "3m": false,
-    "6m": false
-   },
-   "name": "One Stop Systems, Inc.",
-   "rating": {
-    "fundamentals": null,
-    "momentum": 26.0,
-    "multibagger": 63.0,
-    "score": 42.0,
-    "setup": null,
-    "trend": 33.0,
-    "volatility": 52.0
-   },
-   "returns": {
-    "1m": 0.1744,
-    "3m": -0.3761,
-    "6m": -0.631
-   },
-   "risk_pct": 11.71,
-   "risk_wide": true,
-   "setup_age": 2,
-   "stop": 5.73,
-   "symbol": "OSS",
-   "to_trigger_pct": 12.09,
-   "trigger": 6.49,
-   "vol_ratio": 0.48
-  },
-  {
    "adr_pct": 6.82,
    "avg_value": "$24.4M",
    "avg_value_raw": 24350756.0,
@@ -8118,7 +8118,7 @@
    "name": "Qfin Holdings, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 47.0,
+    "momentum": 46.0,
     "multibagger": 58.0,
     "score": 42.0,
     "setup": 40.0,
@@ -8407,8 +8407,8 @@
    "rating": {
     "fundamentals": null,
     "momentum": 61.0,
-    "multibagger": 5.0,
-    "score": 31.0,
+    "multibagger": 11.0,
+    "score": 32.0,
     "setup": 17.0,
     "trend": 33.0,
     "volatility": 34.0
@@ -8442,7 +8442,7 @@
    "name": "Rivian Automotive, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 58.0,
+    "momentum": 57.0,
     "multibagger": 1.0,
     "score": 29.0,
     "setup": 16.0,
