@@ -300,7 +300,7 @@ CCB,Financial Services,Banks - Regional,2026-11-24,ok
 CCCC,Healthcare,Biotechnology,2026-11-24,ok
 CCOI,Communication Services,Telecom Services,2026-11-24,ok
 CCSI,Technology,Software - Infrastructure,2026-11-24,ok
-CCTG,,,2026-12-03,none
+CCTG,,,2027-01-02,none
 CD,,,2026-12-11,none
 CDE,Basic Materials,Gold,2026-11-24,ok
 CDNA,Healthcare,Diagnostics & Research,2026-11-24,ok
@@ -636,7 +636,7 @@ GH,Healthcare,Diagnostics & Research,2026-11-24,ok
 GHM,Industrials,Specialty Industrial Machinery,2026-11-24,ok
 GHRS,Healthcare,Biotechnology,2026-11-24,ok
 GILT,Technology,Communication Equipment,2026-11-24,ok
-GIXI,,,2026-12-03,none
+GIXI,,,2027-01-02,none
 GKOS,Healthcare,Medical Devices,2026-11-24,ok
 GLAS,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-24,ok
 GLBE,,,2026-11-25,none
@@ -773,7 +773,7 @@ IOVA,Healthcare,Biotechnology,2026-11-24,ok
 IP,,,2026-12-08,none
 IPGP,Technology,Semiconductor Equipment & Materials,2026-11-24,ok
 IPX,Basic Materials,Other Industrial Metals & Mining,2026-11-24,ok
-IQMX,,,2026-12-03,none
+IQMX,,,2027-01-02,none
 IRD,Healthcare,Biotechnology,2026-11-24,ok
 IREN,Financial Services,Capital Markets,2026-11-24,ok
 IRLA,Healthcare,Biotechnology,2026-11-24,ok
@@ -993,7 +993,7 @@ MYGN,Healthcare,Diagnostics & Research,2026-11-24,ok
 MYND,,,2026-12-08,none
 MYRG,Industrials,Engineering & Construction,2026-11-24,ok
 MYSE,,,2026-12-08,none
-NABL,,,2026-12-03,none
+NABL,,,2027-01-02,none
 NAMS,Healthcare,Biotechnology,2026-11-24,ok
 NANO,,,2026-12-30,none
 NATR,,,2026-12-02,none
@@ -1148,7 +1148,7 @@ PESI,Industrials,Waste Management,2026-11-24,ok
 PGEN,Healthcare,Biotechnology,2026-11-24,ok
 PGY,Technology,Software - Infrastructure,2026-11-24,ok
 PHAT,Healthcare,Biotechnology,2026-11-24,ok
-PHR,,,2026-12-03,none
+PHR,,,2027-01-02,none
 PI,Technology,Semiconductors,2026-11-24,ok
 PICS,Technology,Software - Infrastructure,2026-11-24,ok
 PINS,Communication Services,Internet Content & Information,2026-12-24,ok
@@ -1234,7 +1234,7 @@ QUBT,Technology,Computer Hardware,2026-11-24,ok
 QUIT,Healthcare,Biotechnology,2026-11-24,ok
 QURE,Healthcare,Biotechnology,2026-11-24,ok
 QVCG,,,2026-12-08,none
-QXL,,,2026-12-03,none
+QXL,,,2027-01-02,none
 QXO,Industrials,Industrial Distribution,2026-11-24,ok
 RAL,Technology,Electronic Components,2026-11-24,ok
 RAPP,Healthcare,Biotechnology,2026-11-24,ok
@@ -1387,6 +1387,7 @@ SNDK,Technology,Computer Hardware,2026-11-24,ok
 SNDX,Healthcare,Biotechnology,2026-11-24,ok
 SNEX,Financial Services,Capital Markets,2026-11-24,ok
 SNOW,Technology,Software - Application,2026-11-24,ok
+SNTI,,,2027-01-02,none
 SOFI,Financial Services,Credit Services,2026-11-24,ok
 SONO,Technology,Consumer Electronics,2026-11-24,ok
 SOPH,Healthcare,Health Information Services,2026-11-24,ok

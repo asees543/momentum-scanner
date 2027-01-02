@@ -1627,7 +1627,7 @@
  },
  "sectors": {
   "classified": 645,
-  "coverage": 83.9,
+  "coverage": 83.8,
   "industries": [
    {
     "above_pct": 80.0,
@@ -1955,7 +1955,7 @@
     "watchlist": 0
    }
   ],
-  "liquid": 769,
+  "liquid": 770,
   "sectors": [
    {
     "above_pct": 60.0,
@@ -2100,7 +2100,7 @@
    "3m": 40,
    "6m": 13
   },
-  "liquid": 769,
+  "liquid": 770,
   "qualified_today": 49,
   "symbols_with_data": 5881,
   "watchlist": 92
@@ -7926,7 +7926,7 @@
    "name": "X-Energy, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 44.0,
+    "momentum": 45.0,
     "multibagger": 98.0,
     "score": 46.0,
     "setup": 12.0,
@@ -8106,7 +8106,7 @@
    "name": "Qfin Holdings, Inc.",
    "rating": {
     "fundamentals": null,
-    "momentum": 46.0,
+    "momentum": 47.0,
     "multibagger": 58.0,
     "score": 42.0,
     "setup": 40.0,
@@ -8250,7 +8250,7 @@
    "name": "DPC Holdings PLC",
    "rating": {
     "fundamentals": 65.0,
-    "momentum": 59.0,
+    "momentum": 60.0,
     "multibagger": 18.0,
     "score": 39.0,
     "setup": 12.0,
@@ -8395,8 +8395,8 @@
    "rating": {
     "fundamentals": null,
     "momentum": 61.0,
-    "multibagger": 11.0,
-    "score": 32.0,
+    "multibagger": 5.0,
+    "score": 31.0,
     "setup": 17.0,
     "trend": 33.0,
     "volatility": 34.0
